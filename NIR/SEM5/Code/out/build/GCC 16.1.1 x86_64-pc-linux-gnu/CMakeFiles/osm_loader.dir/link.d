@@ -18,15 +18,15 @@ osm_loader: \
   CMakeFiles/osm_loader.dir/src/roadclassifier.cpp.o \
   CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o \
   /usr/lib/libgdal.so \
-  /usr/lib/libQt6Network.so.6.11.2 \
-  /usr/lib/libQt6Sql.so.6.11.2 \
-  /usr/lib/libQt6OpenGLWidgets.so.6.11.2 \
-  /usr/lib/libQt6Widgets.so.6.11.2 \
-  /usr/lib/libQt6OpenGL.so.6.11.2 \
-  /usr/lib/libQt6Gui.so.6.11.2 \
+  /usr/lib/libQt6Network.so.6.12.0 \
+  /usr/lib/libQt6Sql.so.6.12.0 \
+  /usr/lib/libQt6OpenGLWidgets.so.6.12.0 \
+  /usr/lib/libQt6Widgets.so.6.12.0 \
+  /usr/lib/libQt6OpenGL.so.6.12.0 \
+  /usr/lib/libQt6Gui.so.6.12.0 \
   /usr/lib/libGLX.so \
   /usr/lib/libOpenGL.so \
-  /usr/lib/libQt6Core.so.6.11.2 \
+  /usr/lib/libQt6Core.so.6.12.0 \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libstdc++.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/libm.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/libm.so \
@@ -67,8 +67,8 @@ osm_loader: \
   /usr/lib32/libxml2.so.16 \
   /usr/lib/libxml2.so.16 \
   /usr/lib/libcryptopp.so.8 \
-  /usr/lib32/libcrypto.so.3 \
-  /usr/lib/libcrypto.so.3 \
+  /usr/lib32/libcrypto.so.4 \
+  /usr/lib/libcrypto.so.4 \
   /usr/lib32/liblzma.so.5 \
   /usr/lib/liblzma.so.5 \
   /usr/lib/libdeflate.so.0 \
@@ -107,7 +107,6 @@ osm_loader: \
   /usr/lib/libproxy.so.1 \
   /usr/lib/libproxy.so.1 \
   /usr/lib/libEGL.so.1 \
-  /usr/lib/libfontconfig.so.1 \
   /usr/lib/libX11.so.6 \
   /usr/lib/libglib-2.0.so.0 \
   /usr/lib/libQt6DBus.so.6 \
@@ -115,6 +114,7 @@ osm_loader: \
   /usr/lib/libharfbuzz.so.0 \
   /usr/lib/libmd4c.so.0 \
   /usr/lib/libfreetype.so.6 \
+  /usr/lib/libfontconfig.so.1 \
   /usr/lib32/libGLdispatch.so.0 \
   /usr/lib/libGLdispatch.so.0 \
   /usr/lib/liburing.so.2 \
@@ -142,8 +142,8 @@ osm_loader: \
   /usr/lib/libssh2.so.1 \
   /usr/lib32/libpsl.so.5 \
   /usr/lib/libpsl.so.5 \
-  /usr/lib32/libssl.so.3 \
-  /usr/lib/libssl.so.3 \
+  /usr/lib32/libssl.so.4 \
+  /usr/lib/libssl.so.4 \
   /usr/lib/libltdl.so.7 \
   /usr/lib32/libbrotlienc.so.1 \
   /usr/lib/libbrotlienc.so.1 \
@@ -156,7 +156,7 @@ osm_loader: \
   /usr/lib/librttopo.so.1 \
   /usr/lib/libfreexl.so.1 \
   /usr/lib/libgeos.so.3.15.0 \
-  /usr/lib/libjbig.so.2.1 \
+  /usr/lib/libjbig.so.2.2 \
   /usr/lib/libwebp.so.7 \
   /usr/lib32/libkrb5.so.3 \
   /usr/lib/libkrb5.so.3 \
@@ -238,23 +238,23 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 
 /usr/lib/libgdal.so:
 
-/usr/lib/libQt6Network.so.6.11.2:
+/usr/lib/libQt6Network.so.6.12.0:
 
-/usr/lib/libQt6Sql.so.6.11.2:
+/usr/lib/libQt6Sql.so.6.12.0:
 
-/usr/lib/libQt6OpenGLWidgets.so.6.11.2:
+/usr/lib/libQt6OpenGLWidgets.so.6.12.0:
 
-/usr/lib/libQt6Widgets.so.6.11.2:
+/usr/lib/libQt6Widgets.so.6.12.0:
 
-/usr/lib/libQt6OpenGL.so.6.11.2:
+/usr/lib/libQt6OpenGL.so.6.12.0:
 
-/usr/lib/libQt6Gui.so.6.11.2:
+/usr/lib/libQt6Gui.so.6.12.0:
 
 /usr/lib/libGLX.so:
 
 /usr/lib/libOpenGL.so:
 
-/usr/lib/libQt6Core.so.6.11.2:
+/usr/lib/libQt6Core.so.6.12.0:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/libstdc++.so:
 
@@ -336,9 +336,9 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 
 /usr/lib/libcryptopp.so.8:
 
-/usr/lib32/libcrypto.so.3:
+/usr/lib32/libcrypto.so.4:
 
-/usr/lib/libcrypto.so.3:
+/usr/lib/libcrypto.so.4:
 
 /usr/lib32/liblzma.so.5:
 
@@ -416,8 +416,6 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 
 /usr/lib/libEGL.so.1:
 
-/usr/lib/libfontconfig.so.1:
-
 /usr/lib/libX11.so.6:
 
 /usr/lib/libglib-2.0.so.0:
@@ -431,6 +429,8 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 /usr/lib/libmd4c.so.0:
 
 /usr/lib/libfreetype.so.6:
+
+/usr/lib/libfontconfig.so.1:
 
 /usr/lib32/libGLdispatch.so.0:
 
@@ -486,9 +486,9 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 
 /usr/lib/libpsl.so.5:
 
-/usr/lib32/libssl.so.3:
+/usr/lib32/libssl.so.4:
 
-/usr/lib/libssl.so.3:
+/usr/lib/libssl.so.4:
 
 /usr/lib/libltdl.so.7:
 
@@ -514,7 +514,7 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 
 /usr/lib/libgeos.so.3.15.0:
 
-/usr/lib/libjbig.so.2.1:
+/usr/lib/libjbig.so.2.2:
 
 /usr/lib/libwebp.so.7:
 
