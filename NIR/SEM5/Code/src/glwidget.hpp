@@ -25,7 +25,6 @@ public:
   void setDEM(const DEMData &data);
   void setFeatures(const QVector<OSMFeature> &newFeatures);
 
-  // Совместимость с FeatureDispatcher.
   void addBuildingFeature(const OSMFeature &feature);
   void addRoadFeature(const OSMFeature &feature);
   void addRoadAreaFeature(const OSMFeature &feature);
