@@ -183,7 +183,7 @@ bool DEMReader::loadDem(const QString &fileName, DEMData &out) {
   }
 
   // Gaussian Blur.
-  constexpr float smoothingSigma = 1.2f;
+  constexpr float smoothingSigma = 6.0f;
 
   smoothElevation(result.elevation, width, height, smoothingSigma);
 

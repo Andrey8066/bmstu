@@ -30,9 +30,10 @@ private slots:
   void onLoadOsmJsonButtonClicked();
   void onSaveProjectButtonClicked();
   void onOpenProjectButtonClicked();
-
+  void onDemButtonClicked();
   void onRoadCategoryChanged();
   void onBuildGraphClicked();
+  void demLoaderFinished(QString fileName);
 
 private:
   void loadOSMFeatures(const QJsonArray &elements);

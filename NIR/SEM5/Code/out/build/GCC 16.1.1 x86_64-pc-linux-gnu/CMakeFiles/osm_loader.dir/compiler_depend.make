@@ -349,6 +349,7 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
   /usr/include/qt6/QtCore/qbasicatomic.h \
   /usr/include/qt6/QtCore/qbasictimer.h \
   /usr/include/qt6/QtCore/qbindingstorage.h \
+  /usr/include/qt6/QtCore/qbitarray.h \
   /usr/include/qt6/QtCore/qbytearray.h \
   /usr/include/qt6/QtCore/qbytearrayalgorithms.h \
   /usr/include/qt6/QtCore/qbytearraylist.h \
@@ -1012,86 +1013,26 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
   /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
   /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake \
   /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/limits.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
-  /usr/share/cmake/Modules/CMakeCXXCompiler.cmake.in \
-  /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp \
   /usr/share/cmake/Modules/CMakeCXXInformation.cmake \
   /usr/share/cmake/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake \
   /usr/share/cmake/Modules/CMakeCommonLanguageInclude.cmake \
-  /usr/share/cmake/Modules/CMakeCompilerIdDetection.cmake \
-  /usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake \
-  /usr/share/cmake/Modules/CMakeDetermineCompiler.cmake \
-  /usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake \
-  /usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake \
-  /usr/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake \
-  /usr/share/cmake/Modules/CMakeDetermineSystem.cmake \
-  /usr/share/cmake/Modules/CMakeFindBinUtils.cmake \
   /usr/share/cmake/Modules/CMakeFindDependencyMacro.cmake \
   /usr/share/cmake/Modules/CMakeGenericSystem.cmake \
   /usr/share/cmake/Modules/CMakeInitializeConfigs.cmake \
   /usr/share/cmake/Modules/CMakeLanguageInformation.cmake \
-  /usr/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake \
-  /usr/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake \
-  /usr/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake \
-  /usr/share/cmake/Modules/CMakeSystem.cmake.in \
   /usr/share/cmake/Modules/CMakeSystemSpecificInformation.cmake \
   /usr/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake \
-  /usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake \
-  /usr/share/cmake/Modules/CMakeTestCompilerCommon.cmake \
   /usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake \
   /usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake \
   /usr/share/cmake/Modules/CheckIncludeFileCXX.cmake \
   /usr/share/cmake/Modules/CheckLibraryExists.cmake \
-  /usr/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/AdaptiveCpp-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake \
   /usr/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
-  /usr/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake \
-  /usr/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/DPClang-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake \
   /usr/share/cmake/Modules/Compiler/GNU-CXX.cmake \
-  /usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake \
   /usr/share/cmake/Modules/Compiler/GNU.cmake \
-  /usr/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake \
-  /usr/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/PellesC-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake \
-  /usr/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake \
   /usr/share/cmake/Modules/FindGDAL.cmake \
   /usr/share/cmake/Modules/FindOpenGL.cmake \
   /usr/share/cmake/Modules/FindPackageHandleStandardArgs.cmake \
@@ -1101,20 +1042,16 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
   /usr/share/cmake/Modules/GNUInstallDirs.cmake \
   /usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake \
   /usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake \
-  /usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake \
-  /usr/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake \
   /usr/share/cmake/Modules/Internal/CheckCommon.cmake \
   /usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake \
   /usr/share/cmake/Modules/Internal/CheckFlagCommonConfig.cmake \
   /usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake \
-  /usr/share/cmake/Modules/Internal/FeatureTesting.cmake \
   /usr/share/cmake/Modules/Linker/GNU-CXX.cmake \
   /usr/share/cmake/Modules/Linker/GNU.cmake \
   /usr/share/cmake/Modules/MacroAddFileDependencies.cmake \
   /usr/share/cmake/Modules/Platform/Linker/GNU.cmake \
   /usr/share/cmake/Modules/Platform/Linker/Linux-GNU-CXX.cmake \
   /usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake \
-  /usr/share/cmake/Modules/Platform/Linux-Determine-CXX.cmake \
   /usr/share/cmake/Modules/Platform/Linux-GNU-CXX.cmake \
   /usr/share/cmake/Modules/Platform/Linux-GNU.cmake \
   /usr/share/cmake/Modules/Platform/Linux-Initialize.cmake \
@@ -9091,6 +9028,8 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 
 /usr/lib/libm.so:
 
+/usr/lib/crti.o:
+
 /usr/lib/Scrt1.o:
 
 /usr/lib32/libngtcp2.so.16:
@@ -9108,6 +9047,8 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 /usr/include/qt6/QtGui/qtextoption.h:
 
 /usr/include/qt6/QtGui/qpen.h:
+
+/usr/include/qt6/QtGui/qpainterpath.h:
 
 /usr/lib/libQt6Sql.so.6.12.0:
 
@@ -9133,7 +9074,11 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 
 /usr/include/qt6/QtWidgets/qpushbutton.h:
 
+/usr/include/qt6/QtWidgets/qmenu.h:
+
 /usr/include/qt6/QtWidgets/qlayoutitem.h:
+
+/usr/include/qt6/QtWidgets/qlayout.h:
 
 /usr/include/qt6/QtWidgets/qgridlayout.h:
 
@@ -9146,6 +9091,8 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 /usr/include/qt6/QtWidgets/qboxlayout.h:
 
 /usr/include/qt6/QtWidgets/qabstractbutton.h:
+
+/usr/include/qt6/QtWidgets/QToolButton:
 
 /usr/include/qt6/QtWidgets/QPushButton:
 
@@ -9162,6 +9109,8 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 /usr/include/qt6/QtCore/QSignalBlocker:
 
 /usr/include/qt6/QtCore/QFile:
+
+/usr/include/qt6/QtCore/qsettings.h:
 
 /usr/include/qt6/QtCore/qfiledevice.h:
 
@@ -9237,6 +9186,8 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 
 /usr/include/qt6/QtWidgets/QWidget:
 
+/usr/include/qt6/QtOpenGLWidgets/qtopenglwidgetsexports.h:
+
 /usr/include/qt6/QtOpenGL/qtopenglglobal.h:
 
 /usr/include/qt6/QtOpenGL/qtopenglexports.h:
@@ -9284,6 +9235,8 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 /usr/include/ogr_geomcoordinateprecision.h:
 
 /usr/include/ogr_feature.h:
+
+/usr/include/ogr_core.h:
 
 /usr/include/linux/stat.h:
 
@@ -9337,98 +9290,6 @@ CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
 
 /usr/include/c++/16/x86_64-pc-linux-gnu/bits/ctype_inline.h:
 
-/usr/include/c++/16/x86_64-pc-linux-gnu/bits/ctype_base.h:
-
-/usr/include/c++/16/sstream:
-
-/usr/include/c++/16/ostream:
-
-/usr/lib/libminizip.so.1:
-
-/usr/include/c++/16/math.h:
-
-/usr/include/c++/16/cwctype:
-
-/usr/include/c++/16/bits/ostream.tcc:
-
-/usr/lib32/libgmodule-2.0.so.0:
-
-/usr/include/qt6/QtWidgets/QHBoxLayout:
-
-/usr/include/c++/16/bits/locale_facets.tcc:
-
-/usr/include/c++/16/bits/locale_facets.h:
-
-/usr/include/c++/16/bits/istream.tcc:
-
-/usr/include/bits/wctype-wchar.h:
-
-/usr/include/bits/unistd_ext.h:
-
-/usr/lib/libOpenGL.so:
-
-/usr/include/bits/types/struct_statx.h:
-
-/usr/include/bits/struct_stat.h:
-
-/usr/include/bits/statx.h:
-
-/usr/include/bits/stat.h:
-
-/usr/include/bits/getopt_posix.h:
-
-/usr/include/bits/getopt_core.h:
-
-/usr/include/bits/confname.h:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/limits.h:
-
-/usr/include/qt6/QtCore/qtmocconstants.h:
-
-/usr/include/qt6/QtCore/qbitarray.h:
-
-/usr/include/math.h:
-
-/usr/include/c++/16/stdlib.h:
-
-/usr/include/bits/mathcalls-narrow.h:
-
-/usr/include/bits/mathcalls-helper-functions.h:
-
-/usr/include/bits/libm-simd-decl-stubs.h:
-
-/usr/include/bits/mathcalls-macros.h:
-
-/usr/include/bits/fp-logb.h:
-
-/usr/include/bits/fp-fast.h:
-
-/usr/include/bits/flt-eval-method.h:
-
-osm_loader_autogen/UVLADIE3JM/moc_roadgraphwindow.cpp:
-
-osm_loader_autogen/UVLADIE3JM/moc_opentopographyloader.cpp:
-
-osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
-
-/usr/share/cmake/Modules/Platform/Linux-GNU.cmake:
-
-/usr/share/cmake/Modules/Platform/Linux-GNU-CXX.cmake:
-
-/usr/lib/crti.o:
-
-/usr/share/cmake/Modules/Platform/Linux-Determine-CXX.cmake:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o:
-
-/usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake:
-
-/usr/share/cmake/Modules/Platform/Linker/Linux-GNU-CXX.cmake:
-
-/usr/share/cmake/Modules/Platform/Linker/GNU.cmake:
-
 /usr/include/string.h:
 
 /usr/include/stdlib.h:
@@ -9443,25 +9304,15 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 
 /usr/include/qt6/QtNetwork/qtcpsocket.h:
 
-/usr/include/bits/iscanonical.h:
-
-/usr/include/qt6/QtNetwork/qsslsocket.h:
-
 /usr/include/qt6/QtNetwork/qsslconfiguration.h:
-
-/usr/include/bits/posix_opt.h:
-
-/usr/share/cmake/Modules/Compiler/PellesC-DetermineCompiler.cmake:
-
-/usr/share/cmake/Modules/Platform/Linux.cmake:
-
-/usr/include/qt6/QtNetwork/qssl.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginTargets.cmake:
 
 /usr/include/qt6/QtNetwork/qnetworkaccessmanager.h:
 
 /usr/include/qt6/QtNetwork/QSslConfiguration:
+
+/usr/include/features-time64.h:
 
 /usr/include/qt6/QtGui/qtguiglobal.h:
 
@@ -9479,6 +9330,14 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 
 /usr/include/qt6/QtGui/qrgb.h:
 
+/usr/include/qt6/QtCore/qbitarray.h:
+
+/usr/include/qt6/QtWidgets/QMainWindow:
+
+/usr/bin/cmake:
+
+/usr/include/qt6/QtGui/qpolygon.h:
+
 /usr/include/gdal_priv.h:
 
 /usr/include/qt6/QtCore/qfunctionaltools_impl.h:
@@ -9486,6 +9345,8 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 /usr/lib/libcom_err.so.2:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginConfig.cmake:
+
+/usr/include/bits/getopt_posix.h:
 
 /usr/include/qt6/QtGui/qpixmap.h:
 
@@ -9511,15 +9372,15 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 
 /usr/include/c++/16/bits/stl_algobase.h:
 
-/usr/include/c++/16/bits/ostream_print.h:
-
-/usr/include/qt6/QtCore/qtversion.h:
-
 /usr/include/qt6/QtCore/qrect.h:
 
 /usr/include/qt6/QtCore/qttypetraits.h:
 
 /usr/include/qt6/QtCore/qversiontagging.h:
+
+/usr/include/cpl_conv.h:
+
+/usr/include/c++/16/list:
 
 /usr/include/bits/libc-header-start.h:
 
@@ -9534,10 +9395,6 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 /usr/include/qt6/QtCore/qtmetamacros.h:
 
 /usr/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:
-
-/usr/include/bits/types/struct_statx_timestamp.h:
-
-/usr/include/qt6/QtCore/qtformat_impl.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginTargets-relwithdebinfo.cmake:
 
@@ -9609,15 +9466,13 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 
 /usr/include/qt6/QtCore/qobject.h:
 
+/usr/include/qt6/QtCore/qnumeric.h:
+
 /usr/lib/cmake/Qt6Gui/Qt6QGifPluginTargets-relwithdebinfo.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginTargets.cmake:
 
-/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:
-
 /usr/include/qt6/QtCore/qmetatype.h:
-
-/usr/include/qt6/QtCore/qmetaobject.h:
 
 /usr/include/c++/16/filesystem:
 
@@ -9644,8 +9499,6 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 /usr/include/bits/stdint-uintn.h:
 
 /usr/include/qt6/QtGui/QAction:
-
-/usr/share/cmake/Modules/Compiler/MSVC-DetermineCompiler.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevTabletPluginTargets.cmake:
 
@@ -9686,6 +9539,8 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 /usr/lib/libodbc.so.2:
 
 /usr/include/c++/16/exception:
+
+/usr/include/bits/statx.h:
 
 /usr/include/qt6/QtCore/qdeadlinetimer.h:
 
@@ -9733,9 +9588,7 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginAdditionalTargetInfo.cmake:
 
-/usr/share/cmake/Modules/MacroAddFileDependencies.cmake:
-
-/usr/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginTargets-relwithdebinfo.cmake:
+/usr/include/qt6/QtCore/qmetaobject.h:
 
 /usr/include/qt6/QtCore/qatomic_cxx11.h:
 
@@ -9749,9 +9602,7 @@ osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 
 /usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsAdditionalTargetInfo.cmake:
 
-/usr/include/c++/16/bits/sstream.tcc:
-
-/usr/include/qt6/QtCore/qanystringview.h:
+/usr/share/cmake/Modules/Platform/Linux-GNU-CXX.cmake:
 
 /usr/include/qt6/QtCore/qalloc.h:
 
@@ -9795,8 +9646,6 @@ CMakeFiles/4.5.0/CMakeCXXCompiler.cmake:
 
 /usr/include/qt6/QtCore/QVariant:
 
-/usr/share/cmake/Modules/CMakeDetermineCompilerSupport.cmake:
-
 /usr/include/qt6/QtCore/QRect:
 
 /usr/include/qt6/QtCore/QJsonObject:
@@ -9805,15 +9654,15 @@ CMakeFiles/4.5.0/CMakeCXXCompiler.cmake:
 
 /usr/include/c++/16/vector:
 
+/usr/include/bits/mathcalls-macros.h:
+
+/usr/include/bits/fp-logb.h:
+
 /usr/include/qt6/QtWidgets/qtwidgets-config.h:
 
 /usr/include/c++/16/bits/stl_iterator.h:
 
 /usr/include/qt6/QtCore/qtypes.h:
-
-/usr/include/sys/types.h:
-
-/usr/share/cmake/Modules/Compiler/ARMCC-DetermineCompiler.cmake:
 
 /usr/include/qt6/QtCore/qatomic.h:
 
@@ -9825,6 +9674,8 @@ CMakeFiles/4.5.0/CMakeCXXCompiler.cmake:
 
 /usr/include/qt6/QtCore/qtversionchecks.h:
 
+/usr/include/errno.h:
+
 /usr/include/stdc-predef.h:
 
 /usr/lib/cmake/Qt6Network/Qt6NetworkVersionlessAliasTargets.cmake:
@@ -9834,6 +9685,14 @@ CMakeFiles/4.5.0/CMakeCXXCompiler.cmake:
 /usr/include/qt6/QtCore/qtconfigmacros.h:
 
 /usr/include/c++/16/bits/basic_string.tcc:
+
+/usr/lib/libngtcp2_crypto_ossl.so.0:
+
+/usr/include/c++/16/x86_64-pc-linux-gnu/bits/gthr.h:
+
+/usr/lib/libblkid.so.1:
+
+/usr/include/qt6/QtCore/qstdlibdetection.h:
 
 /usr/lib/cmake/Qt6Network/Qt6NetworkDependencies.cmake:
 
@@ -9877,10 +9736,6 @@ CMakeFiles/4.5.0/CMakeCXXCompiler.cmake:
 
 /usr/include/qt6/QtCore/qdebug.h:
 
-osm_loader_autogen/UVLADIE3JM/moc_osmdataloader.cpp:
-
-/usr/lib/cmake/Qt6Gui/Qt6QWaylandIviShellIntegrationPluginTargets.cmake:
-
 /usr/include/c++/16/tr1/legendre_function.tcc:
 
 /usr/lib/cmake/Qt6/QtPublicSbomRelationshipHelpers.cmake:
@@ -9915,11 +9770,19 @@ osm_loader_autogen/UVLADIE3JM/moc_osmdataloader.cpp:
 
 /usr/include/c++/16/bits/basic_string.h:
 
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h:
+
 /usr/include/qt6/QtCore/qtclasshelpermacros.h:
+
+/usr/include/c++/16/typeinfo:
+
+/usr/include/c++/16/x86_64-pc-linux-gnu/bits/atomic_word.h:
 
 /usr/include/ogr_refcountedptr.h:
 
 /usr/include/c++/16/bits/list.tcc:
+
+/usr/include/bits/libm-simd-decl-stubs.h:
 
 /usr/include/qt6/QtCore/qarraydatapointer.h:
 
@@ -9973,11 +9836,15 @@ CMakeFiles/osm_loader.dir/src/roadgraph.cpp.o:
 
 /usr/include/c++/16/cstddef:
 
+/usr/lib/cmake/Qt6Gui/Qt6QICNSPluginTargetsPrecheck.cmake:
+
 /usr/lib/cmake/Qt6Gui/Qt6VulkanServerBufferPluginConfig.cmake:
 
 /usr/include/c++/16/chrono:
 
 /usr/lib/cmake/Qt6/QtPublicFinalizerHelpers.cmake:
+
+osm_loader_autogen/UVLADIE3JM/moc_roadgraphwindow.cpp:
 
 /usr/include/c++/16/bits/uses_allocator_args.h:
 
@@ -9986,8 +9853,6 @@ CMakeFiles/osm_loader.dir/src/roadgraph.cpp.o:
 /usr/include/c++/16/pstl/glue_memory_defs.h:
 
 /usr/include/bits/types/timer_t.h:
-
-/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:
 
 /usr/include/c++/16/bits/ostream_insert.h:
 
@@ -10021,8 +9886,6 @@ CMakeFiles/osm_loader.dir/src/roadgraph.cpp.o:
 
 /usr/include/bits/types/struct_sched_param.h:
 
-/usr/share/cmake/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake:
-
 /usr/include/qt6/QtGui/qsurfaceformat.h:
 
 /usr/include/bits/types/mbstate_t.h:
@@ -10045,13 +9908,13 @@ CMakeFiles/osm_loader.dir/src/roadgraph.cpp.o:
 
 /usr/include/c++/16/string_view:
 
-/usr/share/cmake/Modules/Compiler/ADSP-DetermineCompiler.cmake:
-
 /usr/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginConfig.cmake:
 
 /usr/include/bits/types/__fpos64_t.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake:
+
+/usr/include/qt6/QtCore/qtaggedpointer.h:
 
 /usr/include/qt6/QtCore/qiodevice.h:
 
@@ -10097,9 +9960,7 @@ CMakeFiles/osm_loader.dir/src/roadgraph.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginAdditionalTargetInfo.cmake:
 
-/usr/share/cmake/Modules/Platform/Linux-Initialize.cmake:
-
-/usr/include/bits/stdlib-float.h:
+/usr/lib/cmake/Qt6Core/Qt6CoreTargets.cmake:
 
 /usr/include/bits/time64.h:
 
@@ -10108,10 +9969,6 @@ CMakeFiles/osm_loader.dir/src/roadgraph.cpp.o:
 /usr/include/bits/stdio_lim.h:
 
 /usr/include/c++/16/bits/stream_iterator.h:
-
-/usr/include/c++/16/istream:
-
-/usr/include/qt6/QtGui/qfontinfo.h:
 
 /usr/include/bits/types/error_t.h:
 
@@ -10134,16 +9991,6 @@ CMakeFiles/osm_loader.dir/src/roadgraph.cpp.o:
 /usr/lib/cmake/Qt6Gui/Qt6DrmEglServerBufferPluginAdditionalTargetInfo.cmake:
 
 /usr/include/bits/setjmp.h:
-
-/usr/include/bits/mathcalls.h:
-
-/usr/lib/cmake/Qt6Gui/Qt6QWaylandXdgShellIntegrationPluginTargetsPrecheck.cmake:
-
-/usr/include/qt6/QtWidgets/qabstractslider.h:
-
-/usr/include/c++/16/complex:
-
-/usr/include/bits/select.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6QTsLibPluginTargets-relwithdebinfo.cmake:
 
@@ -10199,6 +10046,8 @@ CMakeFiles/osm_loader.dir/src/roadgraph.cpp.o:
 
 /usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersionImpl.cmake:
 
+/usr/include/c++/16/bits/allocator.h:
+
 /usr/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginTargetsPrecheck.cmake:
 
 /usr/include/c++/16/pstl/execution_defs.h:
@@ -10228,10 +10077,6 @@ CMakeFiles/osm_loader.dir/src/roadgraph.cpp.o:
 /usr/include/c++/16/bits/std_function.h:
 
 /usr/include/c++/16/ext/type_traits.h:
-
-/usr/include/ogr_core.h:
-
-/usr/share/cmake/Modules/Compiler/TIClang-DetermineCompiler.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevMousePluginTargets-relwithdebinfo.cmake:
 
@@ -10308,8 +10153,6 @@ CMakeFiles/4.5.0/CMakeSystem.cmake:
 /usr/lib/libproxy/libpxbackend-1.0.so:
 
 /usr/lib/cmake/Qt6Network/Qt6QGlibNetworkInformationPluginTargets-relwithdebinfo.cmake:
-
-/usr/share/cmake/Modules/CMakeCompilerIdDetection.cmake:
 
 /usr/include/asm-generic/errno-base.h:
 
@@ -10405,8 +10248,6 @@ CMakeFiles/4.5.0/CMakeSystem.cmake:
 
 /usr/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginTargets.cmake:
 
-/usr/share/cmake/Modules/Internal/FeatureTesting.cmake:
-
 /usr/lib/cmake/Qt6Gui/Qt6QICOPluginTargets.cmake:
 
 /usr/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets-relwithdebinfo.cmake:
@@ -10416,6 +10257,8 @@ CMakeFiles/4.5.0/CMakeSystem.cmake:
 /usr/include/bits/types/FILE.h:
 
 /usr/include/qt6/QtGui/qicon.h:
+
+/usr/include/c++/16/bits/cpp_type_traits.h:
 
 /usr/include/qt6/QtCore/qxptype_traits.h:
 
@@ -10433,6 +10276,14 @@ osm_loader_autogen/moc_predefs.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginConfig.cmake:
 
+/usr/include/qt6/QtCore/QStandardPaths:
+
+/usr/include/c++/16/ios:
+
+/usr/include/qt6/QtCore/qtnoop.h:
+
+/usr/include/c++/16/ratio:
+
 /usr/lib/libGLX.so:
 
 /usr/lib/cmake/Qt6Sql/Qt6SqlTargetsPrecheck.cmake:
@@ -10440,6 +10291,8 @@ osm_loader_autogen/moc_predefs.h:
 /usr/include/c++/16/bits/stl_map.h:
 
 /usr/include/bits/endian.h:
+
+/usr/include/bits/fp-fast.h:
 
 /usr/include/qt6/QtCore/qcheckedint_impl.h:
 
@@ -10450,6 +10303,8 @@ osm_loader_autogen/moc_predefs.h:
 /usr/include/c++/16/bits/stl_set.h:
 
 /usr/include/qt6/QtCore/qsharedpointer.h:
+
+/usr/lib/cmake/Qt6/QtPublicSbomCpeHelpers.cmake:
 
 /usr/include/bits/time.h:
 
@@ -10462,8 +10317,6 @@ osm_loader_autogen/moc_predefs.h:
 /usr/include/qt6/QtCore/qiterable.h:
 
 /usr/include/qt6/QtNetwork/QNetworkRequest:
-
-/usr/share/cmake/Modules/Compiler/HP-CXX-DetermineCompiler.cmake:
 
 /usr/include/c++/16/bits/stdexcept_except.h:
 
@@ -10495,10 +10348,6 @@ osm_loader_autogen/moc_predefs.h:
 
 /usr/include/qt6/QtCore/qbytearray.h:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/syslimits.h:
-
-/usr/include/c++/16/bits/stl_heap.h:
-
 /usr/include/bits/types/clockid_t.h:
 
 /usr/lib/cmake/Qt6/QtInstallPaths.cmake:
@@ -10513,6 +10362,8 @@ osm_loader_autogen/moc_predefs.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6GuiConfigVersionImpl.cmake:
 
+/usr/include/bits/wctype-wchar.h:
+
 /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/opentopographyloader.hpp:
 
 /usr/include/qt6/QtCore/qtcoreexports.h:
@@ -10520,14 +10371,6 @@ osm_loader_autogen/moc_predefs.h:
 /usr/include/c++/16/bits/cxxabi_forced.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets-relwithdebinfo.cmake:
-
-/usr/include/features-time64.h:
-
-/usr/share/cmake/Modules/CMakeCXXCompiler.cmake.in:
-
-/usr/include/qt6/QtCore/qnumeric.h:
-
-/usr/share/cmake/Modules/Compiler/PathScale-DetermineCompiler.cmake:
 
 /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/roadgraph.hpp:
 
@@ -10593,6 +10436,10 @@ osm_loader_autogen/moc_predefs.h:
 
 /usr/lib/cmake/Qt6Core/Qt6CoreTargets-relwithdebinfo.cmake:
 
+CMakeFiles/osm_loader.dir/src/osmdataparser.cpp.o:
+
+/usr/include/c++/16/bits/chrono.h:
+
 /usr/include/c++/16/bits/cxxabi_init_exception.h:
 
 /usr/share/cmake/Modules/Linker/GNU-CXX.cmake:
@@ -10616,10 +10463,6 @@ osm_loader_autogen/moc_predefs.h:
 /usr/include/c++/16/bits/utility.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6QXcbGlxIntegrationPluginTargetsPrecheck.cmake:
-
-/usr/include/qt6/QtNetwork/QSslError:
-
-/usr/include/c++/16/bits/exception_defines.h:
 
 CMakeFiles/osm_loader.dir/src/osmclassifier.cpp.o:
 
@@ -10645,13 +10488,11 @@ CMakeFiles/osm_loader.dir/src/osmclassifier.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginAdditionalTargetInfo.cmake:
 
-/usr/share/cmake/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake:
-
 /usr/include/c++/16/bits/stdexcept_throwfwd.h:
 
-/usr/include/c++/16/bits/monostate.h:
+/usr/include/c++/16/sstream:
 
-/usr/share/cmake/Modules/Compiler/SCO-DetermineCompiler.cmake:
+/usr/include/c++/16/bits/monostate.h:
 
 /usr/include/c++/16/bits/invoke.h:
 
@@ -10662,6 +10503,8 @@ CMakeFiles/osm_loader.dir/src/osmclassifier.cpp.o:
 /usr/include/qt6/QtCore/qfunctionpointer.h:
 
 /usr/include/qt6/QtCore/QString:
+
+/usr/include/c++/16/bits/basic_ios.h:
 
 /usr/include/c++/16/map:
 
@@ -10697,6 +10540,8 @@ CMakeFiles/osm_loader.dir/src/osmclassifier.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QSvgPluginTargets.cmake:
 
+/usr/include/qt6/QtCore/qtmocconstants.h:
+
 /usr/include/c++/16/bits/codecvt.h:
 
 /usr/include/qt6/QtCore/qbytearrayview.h:
@@ -10720,8 +10565,6 @@ CMakeFiles/osm_loader.dir/src/osmclassifier.cpp.o:
 /usr/include/c++/16/cassert:
 
 /usr/lib/cmake/Qt6Network/Qt6NetworkTargetsPrecheck.cmake:
-
-/usr/share/cmake/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake:
 
 /usr/include/asm-generic/int-ll64.h:
 
@@ -10771,13 +10614,9 @@ CMakeFiles/osm_loader.dir/src/osmclassifier.cpp.o:
 
 /usr/include/qt6/QtGui/qtgui-config.h:
 
-/usr/include/bits/math-vector.h:
-
-/usr/include/qt6/QtCore/qjsonarray.h:
-
-/usr/include/c++/16/bits/stl_vector.h:
-
 /usr/include/c++/16/bits/streambuf.tcc:
+
+osm_loader_autogen/UVLADIE3JM/moc_mainwindow.cpp:
 
 /usr/lib/libgomp.so.1:
 
@@ -10790,6 +10629,8 @@ CMakeFiles/osm_loader.dir/src/osmclassifier.cpp.o:
 /usr/include/c++/16/bits/uniform_int_dist.h:
 
 /usr/lib/cmake/Qt6Sql/Qt6SqlAdditionalTargetInfo.cmake:
+
+/usr/include/c++/16/bits/ostream.tcc:
 
 /usr/include/c++/16/bits/unique_ptr.h:
 
@@ -10819,13 +10660,13 @@ CMakeFiles/osm_loader.dir/src/osmclassifier.cpp.o:
 
 /usr/include/linux/sched/types.h:
 
-/usr/lib/cmake/Qt6Gui/Qt6QICNSPluginTargetsPrecheck.cmake:
-
-/usr/share/cmake/Modules/Compiler/NVHPC-DetermineCompiler.cmake:
-
 /usr/include/qt6/QtCore/qmargins.h:
 
 /usr/lib/cmake/Qt6Sql/Qt6QSQLiteDriverPluginTargets-relwithdebinfo.cmake:
+
+/usr/lib/cmake/Qt6Gui/Qt6QEglFSKmsGbmIntegrationPluginTargets-relwithdebinfo.cmake:
+
+/usr/share/cmake/Modules/MacroAddFileDependencies.cmake:
 
 /usr/include/asm/bitsperlong.h:
 
@@ -10875,6 +10716,8 @@ CMakeFiles/osm_loader.dir/src/demreader.cpp.o:
 
 /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/osmclassifier.hpp:
 
+/usr/include/bits/confname.h:
+
 /usr/include/bits/types/struct_tm.h:
 
 /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/osmdataparser.hpp:
@@ -10909,6 +10752,8 @@ CMakeFiles/osm_loader.dir/src/demreader.cpp.o:
 
 /usr/include/c++/16/pstl/pstl_config.h:
 
+/usr/include/sys/types.h:
+
 /usr/include/wchar.h:
 
 /usr/lib/cmake/Qt6/FindWrapAtomic.cmake:
@@ -10916,6 +10761,10 @@ CMakeFiles/osm_loader.dir/src/demreader.cpp.o:
 /usr/lib/cmake/Qt6/FindWrapOpenGL.cmake:
 
 /usr/lib/cmake/Qt6/FindWrapVulkanHeaders.cmake:
+
+/usr/lib/cmake/Qt6Gui/Qt6QWaylandIviShellIntegrationPluginTargets.cmake:
+
+osm_loader_autogen/UVLADIE3JM/moc_osmdataloader.cpp:
 
 /usr/lib/cmake/Qt6/Qt6ConfigExtras.cmake:
 
@@ -10957,6 +10806,10 @@ CMakeFiles/osm_loader.dir/src/demreader.cpp.o:
 
 /usr/lib/cmake/Qt6/QtPublicSbomAttributionHelpers.cmake:
 
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o:
+
+/usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake:
+
 /usr/include/libintl.h:
 
 /usr/lib/cmake/Qt6/QtPublicSbomBuildToolHelpers.cmake:
@@ -10975,9 +10828,13 @@ CMakeFiles/osm_loader.dir/src/demreader.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QTiffPluginTargets-relwithdebinfo.cmake:
 
-/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:
+/usr/include/qt6/QtCore/qurl.h:
+
+/usr/lib/cmake/Qt6/QtPublicSbomGenerationHelpers.cmake:
 
 /usr/lib/cmake/Qt6/QtPublicSbomHelpers.cmake:
+
+/usr/include/c++/16/ostream:
 
 /usr/lib/cmake/Qt6/QtPublicSbomOpsHelpers.cmake:
 
@@ -10995,6 +10852,10 @@ CMakeFiles/osm_loader.dir/src/demreader.cpp.o:
 
 /usr/lib/cmake/Qt6/QtPublicTestHelpers.cmake:
 
+/usr/include/qt6/QtNetwork/qsslsocket.h:
+
+/usr/include/bits/iscanonical.h:
+
 /usr/lib/libspatialite.so.8:
 
 /usr/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake:
@@ -11006,6 +10867,8 @@ CMakeFiles/osm_loader.dir/src/demreader.cpp.o:
 /usr/lib/cmake/Qt6/QtPublicSbomGenerationCycloneDXHelpers.cmake:
 
 /usr/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake:
+
+/usr/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:
 
 /usr/lib/cmake/Qt6Core/Qt6CoreTargetsPrecheck.cmake:
 
@@ -11111,6 +10974,10 @@ CMakeFiles/osm_loader.dir/src/demreader.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6DrmEglServerBufferPluginTargets.cmake:
 
+/usr/include/bits/stdlib-float.h:
+
+/usr/share/cmake/Modules/Platform/Linux-Initialize.cmake:
+
 /usr/lib/cmake/Qt6Gui/Qt6DrmEglServerBufferPluginTargetsPrecheck.cmake:
 
 /usr/lib/libssl.so.4:
@@ -11130,6 +10997,8 @@ CMakeFiles/osm_loader.dir/src/demreader.cpp.o:
 /usr/include/c++/16/x86_64-pc-linux-gnu/bits/cpu_defines.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake:
+
+/usr/lib/cmake/Qt6Gui/Qt6GuiTargets-relwithdebinfo.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake:
 
@@ -11211,12 +11080,6 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Sql/Qt6SqlPlugins.cmake:
 
-/usr/lib/libblkid.so.1:
-
-/usr/include/qt6/QtCore/qstdlibdetection.h:
-
-/usr/share/cmake/Modules/Compiler/PGI-DetermineCompiler.cmake:
-
 /usr/lib/cmake/Qt6Gui/Qt6QPdfPluginAdditionalTargetInfo.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginTargets.cmake:
@@ -11226,10 +11089,6 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevTouchScreenPluginTargetsPrecheck.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QGifPluginAdditionalTargetInfo.cmake:
-
-/usr/include/qt6/QtCore/qsettings.h:
-
-/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QGifPluginConfig.cmake:
 
@@ -11263,13 +11122,11 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QWaylandFullScreenShellV1IntegrationPluginConfig.cmake:
 
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/limits.h:
+
 /usr/lib/cmake/Qt6Gui/Qt6QICOPluginConfig.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QICOPluginTargets-relwithdebinfo.cmake:
-
-/usr/include/qt6/QtCore/q20algorithm.h:
-
-/usr/lib/cmake/Qt6Gui/Qt6QICOPluginTargetsPrecheck.cmake:
 
 /usr/include/qt6/QtCore/qstandardpaths.h:
 
@@ -11325,6 +11182,8 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QWaylandWlShellIntegrationPluginTargetsPrecheck.cmake:
 
+/usr/include/c++/16/x86_64-pc-linux-gnu/bits/ctype_base.h:
+
 /usr/lib/cmake/Qt6Gui/Qt6QGtk3ThemePluginAdditionalTargetInfo.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginAdditionalTargetInfo.cmake:
@@ -11337,17 +11196,9 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginConfig.cmake:
 
-/usr/include/qt6/QtCore/qtaggedpointer.h:
-
-/usr/share/cmake/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake:
-
 /usr/lib/cmake/Qt6Gui/Qt6QOffscreenIntegrationPluginTargetsPrecheck.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QPdfPluginConfig.cmake:
-
-/usr/include/c++/16/bits/ostream.h:
-
-/usr/lib/cmake/Qt6Gui/Qt6QPdfPluginTargets-relwithdebinfo.cmake:
 
 /usr/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginAdditionalTargetInfo.cmake:
 
@@ -11359,13 +11210,11 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QPdfPluginTargetsPrecheck.cmake:
 
+/usr/include/bits/mathcalls-helper-functions.h:
+
 /usr/lib/cmake/Qt6Gui/Qt6QSvgIconPluginAdditionalTargetInfo.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfig.cmake:
-
-/usr/include/qt6/QtGui/qpainterpath.h:
-
-/usr/share/cmake/Modules/Compiler/Watcom-DetermineCompiler.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets-relwithdebinfo.cmake:
 
@@ -11377,6 +11226,8 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargetsPrecheck.cmake:
 
+/usr/include/math.h:
+
 /usr/include/gdalsubdatasetinfo.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6QSvgPluginAdditionalTargetInfo.cmake:
@@ -11385,7 +11236,9 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QTgaPluginAdditionalTargetInfo.cmake:
 
-/usr/share/cmake/Modules/Compiler/AdaptiveCpp-DetermineCompiler.cmake:
+/usr/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginTargetsPrecheck.cmake:
+
+/usr/lib/cmake/Qt6Gui/Qt6QTgaPluginTargets-relwithdebinfo.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6VulkanServerBufferPluginTargetsPrecheck.cmake:
 
@@ -11393,21 +11246,17 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QTiffPluginConfig.cmake:
 
-/usr/include/c++/16/bits/allocator.h:
-
-/usr/share/cmake/Modules/Compiler/Embarcadero-DetermineCompiler.cmake:
-
 /usr/lib/cmake/Qt6Gui/Qt6QTiffPluginTargets.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QTsLibPluginTargetsPrecheck.cmake:
-
-/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:
 
 /usr/include/bits/environments.h:
 
 /usr/include/qt6/QtNetwork/qtnetworkexports.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginAdditionalTargetInfo.cmake:
+
+/usr/lib/cmake/Qt6OpenGL/Qt6OpenGLConfigVersion.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QTuioTouchPluginConfig.cmake:
 
@@ -11433,6 +11282,10 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QVirtualKeyboardPluginAdditionalTargetInfo.cmake:
 
+/usr/include/qt6/QtCore/qtformat_impl.h:
+
+/usr/include/bits/types/struct_statx_timestamp.h:
+
 /usr/include/c++/16/cmath:
 
 /usr/include/c++/16/tr1/modified_bessel_func.tcc:
@@ -11444,8 +11297,6 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 /usr/lib/cmake/Qt6Gui/Qt6QVkKhrDisplayIntegrationPluginTargets-relwithdebinfo.cmake:
 
 /usr/lib/cmake/Qt6Sql/Qt6QIBaseDriverPluginTargets.cmake:
-
-/usr/share/cmake/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QVncIntegrationPluginAdditionalTargetInfo.cmake:
 
@@ -11489,10 +11340,6 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QWaylandFullScreenShellV1IntegrationPluginTargets-relwithdebinfo.cmake:
 
-/usr/include/qt6/QtCore/qtmochelpers.h:
-
-/usr/lib/cmake/Qt6Gui/Qt6QWaylandFullScreenShellV1IntegrationPluginTargetsPrecheck.cmake:
-
 /usr/lib/cmake/Qt6Gui/Qt6QWaylandIntegrationPluginTargetsPrecheck.cmake:
 
 /usr/include/c++/16/limits:
@@ -11518,12 +11365,6 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 /usr/lib/cmake/Qt6Gui/Qt6QWaylandQtShellIntegrationPluginTargetsPrecheck.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QWaylandWlShellIntegrationPluginConfig.cmake:
-
-/usr/include/c++/16/bits/basic_ios.h:
-
-/usr/share/cmake/Modules/Compiler/Clang-DetermineCompilerInternal.cmake:
-
-/usr/share/cmake/Modules/Compiler/OrangeC-DetermineCompiler.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6QWaylandWlShellIntegrationPluginTargets.cmake:
 
@@ -11553,6 +11394,8 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginConfig.cmake:
 
+/usr/share/cmake/Modules/Platform/Linker/GNU.cmake:
+
 /usr/lib/cmake/Qt6Gui/Qt6QXcbEglIntegrationPluginTargets.cmake:
 
 /usr/lib/cmake/Qt6Network/Qt6NetworkTargets-relwithdebinfo.cmake:
@@ -11571,9 +11414,9 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/lib/cmake/Qt6Network/Qt6NetworkConfig.cmake:
 
-/usr/include/errno.h:
+/usr/include/qt6/QtGui/qfontinfo.h:
 
-/usr/share/cmake/Modules/Internal/CMakeInspectCXXLinker.cmake:
+/usr/include/c++/16/istream:
 
 /usr/lib/cmake/Qt6Gui/Qt6QXcbIntegrationPluginAdditionalTargetInfo.cmake:
 
@@ -11592,6 +11435,8 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 /usr/lib/cmake/Qt6Gui/Qt6QXdgDesktopPortalThemePluginTargetsPrecheck.cmake:
 
 /usr/lib/cmake/Qt6Gui/Qt6ShmServerBufferPluginAdditionalTargetInfo.cmake:
+
+/usr/include/bits/struct_stat.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6ShmServerBufferPluginTargets-relwithdebinfo.cmake:
 
@@ -11623,6 +11468,10 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/share/cmake/Modules/FindPackageMessage.cmake:
 
+/usr/include/qt6/QtCore/qanystringview.h:
+
+/usr/include/c++/16/bits/sstream.tcc:
+
 /usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsVersionlessTargets.cmake:
 
 /usr/lib/cmake/Qt6Network/Qt6NetworkAdditionalTargetInfo.cmake:
@@ -11641,8 +11490,6 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 
 /usr/include/qt6/QtCore/QUrl:
 
-/usr/share/cmake/Modules/Compiler/XL-CXX-DetermineCompiler.cmake:
-
 /usr/lib/cmake/Qt6Network/Qt6QConnManNetworkInformationPluginTargets.cmake:
 
 /usr/lib/cmake/Qt6Network/Qt6QConnManNetworkInformationPluginTargetsPrecheck.cmake:
@@ -11650,6 +11497,14 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o:
 /usr/include/stdint.h:
 
 /usr/lib/cmake/Qt6Network/Qt6QGlibNetworkInformationPluginTargets.cmake:
+
+/usr/include/c++/16/bits/stl_heap.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/syslimits.h:
+
+/usr/lib/cmake/Qt6Gui/Qt6QPdfPluginTargets-relwithdebinfo.cmake:
+
+/usr/include/c++/16/bits/ostream.h:
 
 /usr/lib/cmake/Qt6Network/Qt6QGlibNetworkInformationPluginTargetsPrecheck.cmake:
 
@@ -11687,6 +11542,8 @@ osm_loader_autogen/mocs_compilation.cpp:
 
 /usr/lib/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginConfig.cmake:
 
+/usr/include/c++/16/bits/locale_facets.h:
+
 /usr/include/c++/16/ext/aligned_buffer.h:
 
 /usr/lib/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginTargets-relwithdebinfo.cmake:
@@ -11698,6 +11555,8 @@ osm_loader_autogen/mocs_compilation.cpp:
 /usr/lib/cmake/Qt6Network/Qt6QTlsBackendOpenSSLPluginTargets.cmake:
 
 /usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:
+
+/usr/share/cmake/Modules/Platform/Linker/Linux-GNU-CXX.cmake:
 
 /usr/lib/cmake/Qt6OpenGL/Qt6OpenGLConfig.cmake:
 
@@ -11721,7 +11580,9 @@ osm_loader_autogen/mocs_compilation.cpp:
 
 /usr/lib/cmake/Qt6OpenGL/Qt6OpenGLTargetsPrecheck.cmake:
 
-/usr/share/cmake/Modules/Compiler/ARMClang-DetermineCompiler.cmake:
+/usr/lib/libminizip.so.1:
+
+/usr/include/c++/16/math.h:
 
 /usr/lib/cmake/Qt6OpenGL/Qt6OpenGLVersionlessAliasTargets.cmake:
 
@@ -11745,19 +11606,15 @@ osm_loader_autogen/mocs_compilation.cpp:
 
 /usr/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginConfig.cmake:
 
-/usr/include/qt6/QtWidgets/qmenu.h:
-
-/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:
-
 /usr/lib/cmake/Qt6Sql/Qt6QMYSQLDriverPluginTargets.cmake:
 
 /usr/share/cmake/Modules/CheckCXXCompilerFlag.cmake:
 
 /usr/include/gdal_pam_multidim.h:
 
-/usr/include/c++/16/bits/basic_ios.tcc:
-
 /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/projectserializer.hpp:
+
+/usr/include/c++/16/bits/basic_ios.tcc:
 
 /usr/lib/cmake/Qt6Sql/Qt6QPSQLDriverPluginConfig.cmake:
 
@@ -11789,10 +11646,6 @@ osm_loader_autogen/mocs_compilation.cpp:
 
 /usr/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake:
 
-/usr/include/qt6/QtGui/qpolygon.h:
-
-/usr/share/cmake/Modules/Compiler/Borland-DetermineCompiler.cmake:
-
 /usr/lib/cmake/Qt6Widgets/Qt6WidgetsMacros.cmake:
 
 /usr/lib/libnsl.so.3:
@@ -11817,67 +11670,19 @@ osm_loader_autogen/mocs_compilation.cpp:
 
 /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsDependencies.cmake:
 
-/usr/lib/cmake/Qt6OpenGL/Qt6OpenGLConfigVersion.cmake:
-
-/usr/share/cmake/Modules/Compiler/Cray-DetermineCompiler.cmake:
-
 /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake:
 
-/usr/include/cpl_conv.h:
-
-/usr/include/c++/16/list:
-
-/usr/share/cmake/Modules/Compiler/GHS-DetermineCompiler.cmake:
-
-/usr/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:
-
-/usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp:
-
 /usr/share/cmake/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake:
-
-/usr/share/cmake/Modules/CMakeDetermineCompiler.cmake:
-
-/usr/lib/cmake/Qt6/QtPublicSbomCpeHelpers.cmake:
-
-/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:
 
 /usr/share/cmake/Modules/CMakeInitializeConfigs.cmake:
 
 /usr/share/cmake/Modules/CMakeLanguageInformation.cmake:
-
-/usr/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginTargetsPrecheck.cmake:
-
-/usr/lib/cmake/Qt6Gui/Qt6QTgaPluginTargets-relwithdebinfo.cmake:
-
-/usr/share/cmake/Modules/CMakeParseImplicitIncludeInfo.cmake:
-
-/usr/share/cmake/Modules/CMakeParseImplicitLinkInfo.cmake:
-
-/usr/include/qt6/QtCore/qurl.h:
-
-/usr/lib/cmake/Qt6/QtPublicSbomGenerationHelpers.cmake:
-
-/usr/share/cmake/Modules/CMakeParseLibraryArchitecture.cmake:
-
-/usr/share/cmake/Modules/CMakeSystem.cmake.in:
-
-/usr/include/c++/16/typeinfo:
-
-/usr/include/c++/16/x86_64-pc-linux-gnu/bits/atomic_word.h:
-
-/usr/share/cmake/Modules/Compiler/Intel-DetermineCompiler.cmake:
 
 /usr/include/c++/16/array:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargetsPrecheck.cmake:
 
 /usr/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake:
-
-CMakeFiles/osm_loader.dir/src/osmdataparser.cpp.o:
-
-/usr/include/c++/16/bits/chrono.h:
-
-/usr/share/cmake/Modules/CMakeTestCompilerCommon.cmake:
 
 /usr/lib/libharfbuzz.so.0:
 
@@ -11887,79 +11692,15 @@ CMakeFiles/osm_loader.dir/src/osmdataparser.cpp.o:
 
 /usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake:
 
-/usr/share/cmake/Modules/Compiler/AppleClang-DetermineCompiler.cmake:
-
-/usr/include/qt6/QtOpenGLWidgets/qtopenglwidgetsexports.h:
-
-/usr/share/cmake/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake:
-
 /usr/include/qt6/QtCore/qbytearrayalgorithms.h:
 
 /usr/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake:
-
-/usr/share/cmake/Modules/Compiler/Clang-DetermineCompiler.cmake:
-
-/usr/include/qt6/QtCore/QStandardPaths:
-
-/usr/include/c++/16/ios:
-
-/usr/include/qt6/QtCore/qtnoop.h:
-
-/usr/include/c++/16/ratio:
-
-/usr/share/cmake/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake:
-
-/usr/include/c++/16/bits/cpp_type_traits.h:
-
-/usr/share/cmake/Modules/Compiler/IAR-DetermineCompiler.cmake:
-
-/usr/share/cmake/Modules/Compiler/CrayClang-DetermineCompiler.cmake:
-
-/usr/lib/cmake/Qt6Core/Qt6CoreTargets.cmake:
-
-/usr/share/cmake/Modules/Compiler/DPClang-DetermineCompiler.cmake:
-
-/usr/share/cmake/Modules/Compiler/Diab-DetermineCompiler.cmake:
-
-/usr/include/qt6/QtWidgets/QMainWindow:
-
-/usr/bin/cmake:
-
-/usr/share/cmake/Modules/Compiler/Fujitsu-DetermineCompiler.cmake:
-
-/usr/include/qt6/QtWidgets/qlayout.h:
-
-/usr/share/cmake/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake:
 
 /usr/include/qt6/QtCore/qcontiguouscache.h:
 
 /usr/include/qt6/QtCore/q20functional.h:
 
 /usr/share/cmake/Modules/Compiler/GNU-CXX.cmake:
-
-/usr/include/qt6/QtWidgets/QToolButton:
-
-/usr/share/cmake/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake:
-
-/usr/lib/cmake/Qt6Gui/Qt6GuiTargets-relwithdebinfo.cmake:
-
-/usr/share/cmake/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake:
-
-/usr/share/cmake/Modules/Compiler/NVIDIA-DetermineCompiler.cmake:
-
-/usr/share/cmake/Modules/Compiler/Renesas-DetermineCompiler.cmake:
-
-/usr/share/cmake/Modules/Compiler/TI-DetermineCompiler.cmake:
-
-/usr/share/cmake/Modules/Compiler/Tasking-DetermineCompiler.cmake:
-
-/usr/share/cmake/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake:
-
-/usr/lib/libngtcp2_crypto_ossl.so.0:
-
-/usr/include/c++/16/x86_64-pc-linux-gnu/bits/gthr.h:
-
-/usr/share/cmake/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake:
 
 /usr/share/cmake/Modules/FindGDAL.cmake:
 
@@ -11969,10 +11710,76 @@ CMakeFiles/osm_loader.dir/src/osmdataparser.cpp.o:
 
 /usr/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake:
 
+/usr/lib/cmake/Qt6Gui/Qt6QWaylandFullScreenShellV1IntegrationPluginTargetsPrecheck.cmake:
+
+/usr/include/qt6/QtCore/qtmochelpers.h:
+
 /usr/include/bits/uio_lim.h:
 
 /usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake:
 
-/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:
-
 /usr/share/cmake/Modules/Internal/CheckFlagCommonConfig.cmake:
+
+/usr/share/cmake/Modules/Platform/Linux-GNU.cmake:
+
+/usr/include/qt6/QtNetwork/qssl.h:
+
+/usr/share/cmake/Modules/Platform/Linux.cmake:
+
+osm_loader_autogen/UVLADIE3JM/moc_opentopographyloader.cpp:
+
+/usr/include/bits/flt-eval-method.h:
+
+/usr/include/qt6/QtCore/qjsonarray.h:
+
+/usr/include/c++/16/bits/stl_vector.h:
+
+/usr/include/bits/math-vector.h:
+
+/usr/include/bits/mathcalls-narrow.h:
+
+/usr/lib/cmake/Qt6Gui/Qt6QWaylandXdgShellIntegrationPluginTargetsPrecheck.cmake:
+
+/usr/include/bits/mathcalls.h:
+
+/usr/include/c++/16/stdlib.h:
+
+/usr/lib/cmake/Qt6Gui/Qt6QICOPluginTargetsPrecheck.cmake:
+
+/usr/include/qt6/QtCore/q20algorithm.h:
+
+/usr/include/c++/16/bits/exception_defines.h:
+
+/usr/include/qt6/QtNetwork/QSslError:
+
+/usr/include/bits/getopt_core.h:
+
+/usr/include/bits/posix_opt.h:
+
+/usr/include/bits/stat.h:
+
+/usr/lib/libOpenGL.so:
+
+/usr/include/bits/types/struct_statx.h:
+
+/usr/include/bits/unistd_ext.h:
+
+/usr/include/c++/16/bits/istream.tcc:
+
+/usr/lib32/libgmodule-2.0.so.0:
+
+/usr/include/qt6/QtWidgets/QHBoxLayout:
+
+/usr/include/c++/16/bits/locale_facets.tcc:
+
+/usr/include/qt6/QtCore/qtversion.h:
+
+/usr/include/c++/16/bits/ostream_print.h:
+
+/usr/include/qt6/QtWidgets/qabstractslider.h:
+
+/usr/include/bits/select.h:
+
+/usr/include/c++/16/complex:
+
+/usr/include/c++/16/cwctype:

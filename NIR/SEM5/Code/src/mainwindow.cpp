@@ -29,6 +29,7 @@
 #include <QPushButton>
 #include <QStandardPaths>
 #include <QWidget>
+#include <qhashfunctions.h>
 
 #define defaultLatitude 55.766863
 #define defaultLongitude 37.681677
@@ -43,6 +44,9 @@ MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent) {
   auto *formLayout = new QFormLayout();
 
   demLoader = new OpenTopographyLoader(this);
+  glWidget = new GLWidget(this);
+  loader = new OSMDataLoader("https://overpass-api.de/api/interpreter",
+                             defaultLatitude, defaultLongitude, 1000.0, this);
 
   // Широта
   latitudeInput = new QDoubleSpinBox(this);
@@ -78,9 +82,6 @@ MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent) {
   formLayout->addRow("Долгота:", longitudeInput);
   formLayout->addRow("Радиус:", radiusInput);
   formLayout->addRow("Время ожидания:", timeoutInput);
-
-  // OpenGL
-  glWidget = new GLWidget(this);
 
   // Кнопки
   loadButton = new QPushButton("Загрузить область", this);
@@ -120,65 +121,21 @@ MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent) {
           &MainWindow::onLoadOsmJsonButtonClicked);
 
   // DEM
-  connect(demButton, &QPushButton::clicked, this, [this]() {
-    const QString fileName = QFileDialog::getOpenFileName(
-        this, "Выбрать цифровую модель рельефа", QString(),
-        "DEM (*.tif *.tiff);;Все файлы (*)");
-
-    if (fileName.isEmpty())
-      return;
-
-    DEMData dem;
-
-    if (!DEMReader::loadDem(fileName, dem)) {
-      QMessageBox::warning(this, "Ошибка", "Не удалось загрузить DEM-файл.");
-      return;
-    }
-
-    qDebug() << "DEM:" << dem.width << "x" << dem.height;
-
-    qDebug() << "Высоты:" << dem.minElevation << "—" << dem.maxElevation;
-
-    glWidget->setDEM(dem);
-  });
+  connect(demButton, &QPushButton::clicked, this,
+          &MainWindow::onDemButtonClicked);
   connect(saveProjectButton, &QPushButton::clicked, this,
           &MainWindow::onSaveProjectButtonClicked);
 
   connect(openProjectButton, &QPushButton::clicked, this,
           &MainWindow::onOpenProjectButtonClicked);
 
-  // Overpass API
-  loader = new OSMDataLoader("https://overpass-api.de/api/interpreter",
-                             defaultLatitude, defaultLongitude, 1000.0, this);
-
   connect(loader, &OSMDataLoader::dataLoaded, this,
           [this](const QJsonArray &elements, const QString &queryType) {
             Q_UNUSED(queryType);
-
             loadOSMFeatures(elements);
           });
   connect(demLoader, &OpenTopographyLoader::downloadFinished, this,
-          [this](const QString &fileName) {
-            qDebug() << "[DEM] Начинаем чтение GeoTIFF";
-
-            DEMData dem;
-
-            if (!DEMReader::loadDem(fileName, dem)) {
-              QMessageBox::warning(this, "Ошибка DEM",
-                                   "Файл скачан, но не удалось прочитать DEM.");
-              return;
-            }
-
-            qDebug() << "[DEM] Размер:" << dem.width << "x" << dem.height;
-
-            qDebug() << "[DEM] Высоты:" << dem.minElevation << "—"
-                     << dem.maxElevation;
-
-            glWidget->setDEM(dem);
-
-            QMessageBox::information(
-                this, "DEM", "Цифровая модель рельефа успешно загружена.");
-          });
+          &MainWindow::demLoaderFinished);
 
   connect(demLoader, &OpenTopographyLoader::downloadError, this,
           [this](const QString &error) {
@@ -426,7 +383,48 @@ void MainWindow::onOpenProjectButtonClicked() {
   QMessageBox::information(this, "Открытие проекта",
                            "Проект успешно загружен.");
 }
+void MainWindow::onDemButtonClicked() {
+  const QString fileName = QFileDialog::getOpenFileName(
+      this, "Выбрать цифровую модель рельефа", QString(),
+      "DEM (*.tif *.tiff);;Все файлы (*)");
 
+  if (fileName.isEmpty())
+    return;
+
+  DEMData dem;
+
+  if (!DEMReader::loadDem(fileName, dem)) {
+    QMessageBox::warning(this, "Ошибка", "Не удалось загрузить DEM-файл.");
+    return;
+  }
+
+  qDebug() << "DEM:" << dem.width << "x" << dem.height;
+
+  qDebug() << "Высоты:" << dem.minElevation << "—" << dem.maxElevation;
+
+  glWidget->setDEM(dem);
+}
+void MainWindow::demLoaderFinished(QString fileName) {
+
+  qDebug() << "[DEM] Начинаем чтение GeoTIFF";
+
+  DEMData dem;
+
+  if (!DEMReader::loadDem(fileName, dem)) {
+    QMessageBox::warning(this, "Ошибка DEM",
+                         "Файл скачан, но не удалось прочитать DEM.");
+    return;
+  }
+
+  qDebug() << "[DEM] Размер:" << dem.width << "x" << dem.height;
+
+  qDebug() << "[DEM] Высоты:" << dem.minElevation << "—" << dem.maxElevation;
+
+  glWidget->setDEM(dem);
+
+  QMessageBox::information(this, "DEM",
+                           "Цифровая модель рельефа успешно загружена.");
+}
 void MainWindow::setupRoadMenu() {
   roadCategoryButton = new QToolButton(this);
   roadCategoryButton->setText("Все категории");
