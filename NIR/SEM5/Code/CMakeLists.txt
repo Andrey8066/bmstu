@@ -38,6 +38,7 @@ add_executable(osm_loader
     src/roadclassifier.hpp
     src/roadgraphwindow.cpp
     src/roadgraphwindow.hpp
+    src/scenedata.hpp
 )
 
 # Подключение Qt

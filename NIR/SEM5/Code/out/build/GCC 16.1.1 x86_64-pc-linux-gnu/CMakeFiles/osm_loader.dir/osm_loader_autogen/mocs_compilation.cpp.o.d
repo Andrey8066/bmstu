@@ -353,10 +353,9 @@ CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o: \
  /usr/include/qt6/QtCore/qjsonvalue.h /usr/include/qt6/QtCore/qobject.h \
  /usr/include/qt6/QtCore/qtypes.h \
  /home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC\ 16.1.1\ x86_64-pc-linux-gnu/osm_loader_autogen/UVLADIE3JM/../../../../../src/roadcategory.hpp \
- /home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC\ 16.1.1\ x86_64-pc-linux-gnu/osm_loader_autogen/UVLADIE3JM/../../../../../src/roadgraphbuilder.hpp \
  /home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC\ 16.1.1\ x86_64-pc-linux-gnu/osm_loader_autogen/UVLADIE3JM/../../../../../src/roadgraph.hpp \
- /usr/include/qt6/QtCore/QHash /usr/include/qt6/QtCore/QJsonArray \
- /usr/include/qt6/QtCore/qjsonarray.h \
+ /home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC\ 16.1.1\ x86_64-pc-linux-gnu/osm_loader_autogen/UVLADIE3JM/../../../../../src/scenedata.hpp \
+ /home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC\ 16.1.1\ x86_64-pc-linux-gnu/osm_loader_autogen/UVLADIE3JM/../../../../../src/demreader.hpp \
  /usr/include/qt6/QtWidgets/QMainWindow \
  /usr/include/qt6/QtWidgets/qmainwindow.h \
  /usr/include/qt6/QtWidgets/qtwidgetsglobal.h \

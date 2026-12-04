@@ -261,8 +261,16 @@ QString OSMDataLoader::buildOverpassQuery(const int &timeout,
         .arg(timeout);
   }
 
-  qWarning() << "Неизвестный тип запроса:" << queryType;
-  return QString();
+  else {
+    qWarning() << "Неизвестный тип запроса:" << queryType;
+    return QString(R"([out:json][timeout:%1];
+                   (
+                  nwr({{bbox}});
+                   );
+                   out geom;
+                   )")
+        .arg(timeout);
+  }
 }
 
 // Сохранение JSON в файл

@@ -2,7 +2,10 @@
 #include "osmdataparser.hpp"
 #include "osmclassifier.hpp"
 
+#include <QFile>
+#include <QJsonDocument>
 #include <QJsonObject>
+#include <QJsonParseError>
 #include <QJsonValue>
 #include <QString>
 
@@ -482,4 +485,72 @@ QVector<OSMFeature> OSMDataParser::parse(const QJsonArray &elements) {
   }
 
   return result;
+}
+
+bool OSMDataParser::loadFile(const QString &fileName, QVector<OSMFeature> &out,
+                             QString *error) {
+  out.clear();
+
+  QFile file(fileName);
+
+  if (!file.open(QIODevice::ReadOnly)) {
+    if (error)
+      *error = "Не удалось открыть файл OSM JSON.";
+
+    return false;
+  }
+
+  const QByteArray jsonData = file.readAll();
+  file.close();
+
+  QJsonParseError parseError;
+
+  const QJsonDocument document = QJsonDocument::fromJson(jsonData, &parseError);
+
+  if (parseError.error != QJsonParseError::NoError) {
+    if (error)
+      *error = parseError.errorString();
+
+    return false;
+  }
+
+  QJsonArray elements;
+
+  if (document.isArray()) {
+    elements = document.array();
+  } else if (document.isObject()) {
+    const QJsonObject root = document.object();
+
+    if (!root.value("elements").isArray()) {
+      if (error)
+        *error = "В JSON отсутствует массив elements.";
+
+      return false;
+    }
+
+    elements = root.value("elements").toArray();
+  } else {
+    if (error)
+      *error = "Некорректная структура OSM JSON.";
+
+    return false;
+  }
+
+  if (elements.isEmpty()) {
+    if (error)
+      *error = "В файле отсутствуют OSM-объекты.";
+
+    return false;
+  }
+
+  out = parse(elements);
+
+  if (out.isEmpty()) {
+    if (error)
+      *error = "Не удалось найти поддерживаемые OSM-объекты.";
+
+    return false;
+  }
+
+  return true;
 }

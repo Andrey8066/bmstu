@@ -408,10 +408,9 @@ CMakeFiles/osm_loader.dir/src/main.cpp.o: \
  /usr/include/qt6/QtCore/qjsonvalue.h /usr/include/qt6/QtCore/qobject.h \
  /usr/include/qt6/QtCore/qtypes.h \
  /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/roadcategory.hpp \
- /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/roadgraphbuilder.hpp \
  /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/roadgraph.hpp \
- /usr/include/qt6/QtCore/QHash /usr/include/qt6/QtCore/QJsonArray \
- /usr/include/qt6/QtCore/qjsonarray.h \
+ /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/scenedata.hpp \
+ /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/demreader.hpp \
  /usr/include/qt6/QtWidgets/QMainWindow \
  /usr/include/qt6/QtWidgets/qmainwindow.h \
  /usr/include/qt6/QtWidgets/qwidget.h /usr/include/qt6/QtGui/qaction.h \

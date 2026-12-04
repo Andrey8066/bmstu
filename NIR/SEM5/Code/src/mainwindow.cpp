@@ -7,7 +7,9 @@
 #include "osmdataparser.hpp"
 #include "projectserializer.hpp"
 #include "roadcategory.hpp"
+#include "roadgraphbuilder.hpp"
 #include "roadgraphwindow.hpp"
+#include "scenedata.hpp"
 
 #include <QAction>
 #include <QDebug>
@@ -21,7 +23,6 @@
 #include <QFileDialog>
 #include <QFormLayout>
 #include <QHBoxLayout>
-#include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QJsonParseError>
@@ -45,6 +46,7 @@ MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent) {
 
   demLoader = new OpenTopographyLoader(this);
   glWidget = new GLWidget(this);
+  glWidget->setSceneData(&sceneData);
   loader = new OSMDataLoader("https://overpass-api.de/api/interpreter",
                              defaultLatitude, defaultLongitude, 1000.0, this);
 
@@ -130,10 +132,7 @@ MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent) {
           &MainWindow::onOpenProjectButtonClicked);
 
   connect(loader, &OSMDataLoader::dataLoaded, this,
-          [this](const QJsonArray &elements, const QString &queryType) {
-            Q_UNUSED(queryType);
-            loadOSMFeatures(elements);
-          });
+          &MainWindow::onOsmDataLoaded);
   connect(demLoader, &OpenTopographyLoader::downloadFinished, this,
           &MainWindow::demLoaderFinished);
 
@@ -218,6 +217,7 @@ void MainWindow::onLoadButtonClicked() {
 }
 
 // Загрузка локального JSON
+
 void MainWindow::onLoadOsmJsonButtonClicked() {
   const QString fileName =
       QFileDialog::getOpenFileName(this, "Выбрать файл OSM JSON", QString(),
@@ -226,98 +226,76 @@ void MainWindow::onLoadOsmJsonButtonClicked() {
   if (fileName.isEmpty())
     return;
 
-  QFile file(fileName);
+  QVector<OSMFeature> loadedFeatures;
+  QString error;
 
-  if (!file.open(QIODevice::ReadOnly)) {
-    QMessageBox::warning(this, "Ошибка", "Не удалось открыть файл OSM JSON.");
-    return;
-  }
+  if (!OSMDataParser::loadFile(fileName, loadedFeatures, &error)) {
 
-  const QByteArray jsonData = file.readAll();
-  file.close();
-
-  QJsonParseError parseError;
-
-  const QJsonDocument document = QJsonDocument::fromJson(jsonData, &parseError);
-
-  if (parseError.error != QJsonParseError::NoError) {
-
-    QMessageBox::warning(this, "Ошибка JSON", parseError.errorString());
+    QMessageBox::warning(this, "Ошибка загрузки OSM", error);
 
     return;
   }
 
-  QJsonArray elements;
+  sceneData.features = std::move(loadedFeatures);
 
-  // Формат с корневым массивом
-  if (document.isArray()) {
+  glWidget->updateScene();
 
-    elements = document.array();
-  }
-  // Стандартный формат Overpass
-  else if (document.isObject()) {
-
-    const QJsonObject root = document.object();
-
-    if (!root.value("elements").isArray()) {
-
-      QMessageBox::warning(this, "Ошибка",
-                           "В JSON отсутствует массив elements.");
-
-      return;
-    }
-
-    elements = root.value("elements").toArray();
-  } else {
-
-    QMessageBox::warning(this, "Ошибка", "Некорректная структура OSM JSON.");
-
-    return;
-  }
-
-  if (elements.isEmpty()) {
-
-    QMessageBox::information(this, "Информация",
-                             "В файле отсутствуют OSM-объекты.");
-
-    return;
-  }
-
-  loadOSMFeatures(elements);
-}
-
-// Общая загрузка объектов OSM
-void MainWindow::loadOSMFeatures(const QJsonArray &elements) {
-  osmFeatures = OSMDataParser::parse(elements);
-
-  if (osmFeatures.isEmpty()) {
-    QMessageBox::information(this, "Информация",
-                             "Не удалось найти поддерживаемые OSM-объекты.");
-
-    return;
-  }
-
-  // Передаём исходные объекты в OpenGL
-  glWidget->setFeatures(osmFeatures);
-
-  // Выполняем классификацию один раз
+  // Классификация дорог
   RoadClassifier classifier;
 
-  classifiedRoads = classifier.classify(osmFeatures);
+  classifiedRoads = classifier.classify(sceneData.features);
 
   qDebug() << "[RoadClassifier]"
-           << "Всего объектов:" << osmFeatures.size()
+           << "Всего объектов:" << sceneData.features.size()
            << "Дорог:" << classifiedRoads.size();
 
   // Сбрасываем построенный граф
   roadGraph = RoadGraph();
 
-  // Сбрасываем фильтр на все категории
+  // Сбрасываем фильтр категорий
   {
     const QSignalBlocker blocker(roadCategoryMenu);
 
     allCategoriesAction->setChecked(true);
 
+    selectedCategories.clear();
+
+    for (int i = 0; i < categoryActions.size(); ++i) {
+      categoryActions[i]->setChecked(true);
+      selectedCategories.insert(i);
+    }
+  }
+
+  updateRoadMenuText();
+}
+
+// Общая загрузка объектов OSM
+void MainWindow::onOsmDataLoaded(const QJsonArray &elements,
+                                 const QString &queryType) {
+  Q_UNUSED(queryType);
+
+  QVector<OSMFeature> loadedFeatures = OSMDataParser::parse(elements);
+
+  if (loadedFeatures.isEmpty()) {
+    QMessageBox::information(this, "Информация",
+                             "Не удалось найти поддерживаемые OSM-объекты.");
+    return;
+  }
+
+  sceneData.features = std::move(loadedFeatures);
+
+  glWidget->updateScene();
+
+  RoadClassifier classifier;
+
+  classifiedRoads = classifier.classify(sceneData.features);
+
+  roadGraph = RoadGraph();
+
+  {
+    const QSignalBlocker blocker(roadCategoryMenu);
+
+    allCategoriesAction->setChecked(true);
     selectedCategories.clear();
 
     for (int i = 0; i < categoryActions.size(); ++i) {
@@ -344,7 +322,7 @@ void MainWindow::onSaveProjectButtonClicked() {
   QString error;
 
   const bool success =
-      ProjectSerializer::save(path, glWidget->getDEM(), glWidget->getFeatures(),
+      ProjectSerializer::save(path, sceneData.dem, sceneData.features,
                               glWidget->getVerticalScale(), &error);
 
   if (!success) {
@@ -363,26 +341,52 @@ void MainWindow::onOpenProjectButtonClicked() {
   if (fileName.isEmpty())
     return;
 
-  DEMData dem;
-  QVector<OSMFeature> features;
+  DEMData loadedDem;
+  QVector<OSMFeature> loadedFeatures;
+
   float verticalScale = 0.12f;
 
   QString error;
 
-  if (!ProjectSerializer::load(fileName, dem, features, verticalScale,
-                               &error)) {
+  if (!ProjectSerializer::load(fileName, loadedDem, loadedFeatures,
+                               verticalScale, &error)) {
+
     QMessageBox::warning(this, "Ошибка открытия проекта", error);
+
     return;
   }
 
-  // Сначала устанавливаем масштаб, затем данные сцены.
+  sceneData.dem = std::move(loadedDem);
+  sceneData.features = std::move(loadedFeatures);
+
   glWidget->setVerticalScale(verticalScale);
-  glWidget->setDEM(dem);
-  glWidget->setFeatures(features);
+  glWidget->updateScene();
+
+  // Пересчитываем классификацию дорог
+  RoadClassifier classifier;
+
+  classifiedRoads = classifier.classify(sceneData.features);
+
+  roadGraph = RoadGraph();
+
+  {
+    const QSignalBlocker blocker(roadCategoryMenu);
+
+    allCategoriesAction->setChecked(true);
+    selectedCategories.clear();
+
+    for (int i = 0; i < categoryActions.size(); ++i) {
+      categoryActions[i]->setChecked(true);
+      selectedCategories.insert(i);
+    }
+  }
+
+  updateRoadMenuText();
 
   QMessageBox::information(this, "Открытие проекта",
                            "Проект успешно загружен.");
 }
+
 void MainWindow::onDemButtonClicked() {
   const QString fileName = QFileDialog::getOpenFileName(
       this, "Выбрать цифровую модель рельефа", QString(),
@@ -391,40 +395,49 @@ void MainWindow::onDemButtonClicked() {
   if (fileName.isEmpty())
     return;
 
-  DEMData dem;
+  DEMData loadedDem;
 
-  if (!DEMReader::loadDem(fileName, dem)) {
+  if (!DEMReader::loadDem(fileName, loadedDem)) {
     QMessageBox::warning(this, "Ошибка", "Не удалось загрузить DEM-файл.");
+
     return;
   }
 
-  qDebug() << "DEM:" << dem.width << "x" << dem.height;
+  qDebug() << "DEM:" << loadedDem.width << "x" << loadedDem.height;
 
-  qDebug() << "Высоты:" << dem.minElevation << "—" << dem.maxElevation;
+  qDebug() << "Высоты:" << loadedDem.minElevation << "—"
+           << loadedDem.maxElevation;
 
-  glWidget->setDEM(dem);
+  sceneData.dem = std::move(loadedDem);
+
+  glWidget->updateScene();
 }
-void MainWindow::demLoaderFinished(QString fileName) {
 
+void MainWindow::demLoaderFinished(QString fileName) {
   qDebug() << "[DEM] Начинаем чтение GeoTIFF";
 
-  DEMData dem;
+  DEMData loadedDem;
 
-  if (!DEMReader::loadDem(fileName, dem)) {
+  if (!DEMReader::loadDem(fileName, loadedDem)) {
     QMessageBox::warning(this, "Ошибка DEM",
                          "Файл скачан, но не удалось прочитать DEM.");
+
     return;
   }
 
-  qDebug() << "[DEM] Размер:" << dem.width << "x" << dem.height;
+  qDebug() << "[DEM] Размер:" << loadedDem.width << "x" << loadedDem.height;
 
-  qDebug() << "[DEM] Высоты:" << dem.minElevation << "—" << dem.maxElevation;
+  qDebug() << "[DEM] Высоты:" << loadedDem.minElevation << "—"
+           << loadedDem.maxElevation;
 
-  glWidget->setDEM(dem);
+  sceneData.dem = std::move(loadedDem);
+
+  glWidget->updateScene();
 
   QMessageBox::information(this, "DEM",
                            "Цифровая модель рельефа успешно загружена.");
 }
+
 void MainWindow::setupRoadMenu() {
   roadCategoryButton = new QToolButton(this);
   roadCategoryButton->setText("Все категории");
