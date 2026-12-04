@@ -3,9 +3,9 @@
 
 #include "opentopographyloader.hpp"
 #include "roadclassifier.hpp"
-#include "roadgraphbuilder.hpp"
+#include "roadgraph.hpp"
+#include "scenedata.hpp"
 
-#include <QJsonArray>
 #include <QMainWindow>
 #include <QSet>
 #include <QVector>
@@ -34,10 +34,9 @@ private slots:
   void onRoadCategoryChanged();
   void onBuildGraphClicked();
   void demLoaderFinished(QString fileName);
+  void onOsmDataLoaded(const QJsonArray &elements, const QString &queryType);
 
 private:
-  void loadOSMFeatures(const QJsonArray &elements);
-
   void setupRoadMenu();
   void updateRoadMenuText();
   void updateRoadHighlight();
@@ -60,8 +59,7 @@ private:
   OSMDataLoader *loader = nullptr;
   OpenTopographyLoader *demLoader = nullptr;
 
-  // Исходные OSM-объекты
-  QVector<OSMFeature> osmFeatures;
+  SceneData sceneData;
 
   // Результат классификации
   QVector<RoadClassifier::ClassifiedRoad> classifiedRoads;

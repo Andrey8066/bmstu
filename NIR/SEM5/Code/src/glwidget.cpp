@@ -221,8 +221,8 @@ void GLWidget::initializeGL() {
 // Public setters
 // -----------------------------------------------------------------------------
 
-void GLWidget::setDEM(const DEMData &data) {
-  dem = data;
+void GLWidget::setSceneData(SceneData *data) {
+  sceneData = data;
 
   rebuildMesh();
   rebuildFeatureMesh();
@@ -230,26 +230,25 @@ void GLWidget::setDEM(const DEMData &data) {
   update();
 }
 
-void GLWidget::setFeatures(const QVector<OSMFeature> &newFeatures) {
-  features = newFeatures;
+void GLWidget::updateScene() {
+  if (!sceneData)
+    return;
 
-  qDebug() << "[GL] OSM features:" << features.size();
-
+  rebuildMesh();
   rebuildFeatureMesh();
 
   update();
 }
 
 void GLWidget::addFeature(const OSMFeature &feature) {
-  features.push_back(feature);
+  if (!sceneData)
+    return;
+
+  sceneData->features.push_back(feature);
 
   rebuildFeatureMesh();
   update();
 }
-
-const DEMData &GLWidget::getDEM() const { return dem; }
-
-const QVector<OSMFeature> &GLWidget::getFeatures() const { return features; }
 
 float GLWidget::getVerticalScale() const { return verticalScaleCoefficient; }
 
@@ -320,8 +319,8 @@ void GLWidget::rebuildMesh() {
   vertices.clear();
   meshReady = false;
 
-  const int width = dem.width;
-  const int height = dem.height;
+  const int width = sceneData->dem.width;
+  const int height = sceneData->dem.height;
 
   if (width < 2 || height < 2) {
     uploadTerrainBuffer();
@@ -331,14 +330,15 @@ void GLWidget::rebuildMesh() {
 
   const std::size_t required = static_cast<std::size_t>(width) * height;
 
-  if (dem.elevation.size() < required) {
+  if (sceneData->dem.elevation.size() < required) {
     qWarning() << "Invalid DEM elevation array";
     uploadTerrainBuffer();
     update();
     return;
   }
 
-  const float elevationRange = dem.maxElevation - dem.minElevation;
+  const float elevationRange =
+      sceneData->dem.maxElevation - sceneData->dem.minElevation;
 
   const TerrainSize terrainSize = calculateTerrainSize();
 
@@ -358,7 +358,7 @@ void GLWidget::rebuildMesh() {
 
   auto vertexAt = [&](int x, int y, Vertex &result) -> bool {
     const float elevation =
-        dem.elevation[static_cast<std::size_t>(y) * width + x];
+        sceneData->dem.elevation[static_cast<std::size_t>(y) * width + x];
 
     if (!std::isfinite(elevation))
       return false;
@@ -366,7 +366,7 @@ void GLWidget::rebuildMesh() {
     const float nx =
         (static_cast<float>(x) / (width - 1) - 0.5f) * terrainSize.width;
 
-    const double *gt = dem.geoTransform;
+    const double *gt = sceneData->dem.geoTransform;
 
     const float rowDirection = gt[5] < 0.0 ? -1.0f : 1.0f;
 
@@ -376,12 +376,13 @@ void GLWidget::rebuildMesh() {
 
     const float normalized =
         elevationRange > 0.0f
-            ? std::clamp((elevation - dem.minElevation) / elevationRange, 0.0f,
-                         1.0f)
+            ? std::clamp((elevation - sceneData->dem.minElevation) /
+                             elevationRange,
+                         0.0f, 1.0f)
             : 0.5f;
 
     const float vertical = elevationRange > 0.0f
-                               ? (elevation - dem.minElevation) *
+                               ? (elevation - sceneData->dem.minElevation) *
                                      (verticalScaleCoefficient / elevationRange)
                                : 0.0f;
 
@@ -460,8 +461,8 @@ void GLWidget::uploadTerrainBuffer() {
 
 bool GLWidget::sampleElevation(double pixelX, double pixelY,
                                float &elevation) const {
-  const int width = dem.width;
-  const int height = dem.height;
+  const int width = sceneData->dem.width;
+  const int height = sceneData->dem.height;
 
   if (width < 2 || height < 2)
     return false;
@@ -481,7 +482,7 @@ bool GLWidget::sampleElevation(double pixelX, double pixelY,
   const float fy = static_cast<float>(pixelY - y0);
 
   const auto at = [&](int x, int y) -> float {
-    return dem.elevation[static_cast<std::size_t>(y) * width + x];
+    return sceneData->dem.elevation[static_cast<std::size_t>(y) * width + x];
   };
 
   const float z00 = at(x0, y0); // a
@@ -506,13 +507,13 @@ bool GLWidget::sampleElevation(double pixelX, double pixelY,
 }
 
 bool GLWidget::geoToScene(const GeoPoint &point, ScenePoint &result) const {
-  const int width = dem.width;
-  const int height = dem.height;
+  const int width = sceneData->dem.width;
+  const int height = sceneData->dem.height;
 
   if (width < 2 || height < 2)
     return false;
 
-  const double *gt = dem.geoTransform;
+  const double *gt = sceneData->dem.geoTransform;
 
   const double determinant = gt[1] * gt[5] - gt[2] * gt[4];
 
@@ -542,7 +543,8 @@ bool GLWidget::geoToScene(const GeoPoint &point, ScenePoint &result) const {
                        (static_cast<float>(pixelY) / (height - 1) - 0.5f) *
                        terrainSize.height;
 
-  const float elevationRange = dem.maxElevation - dem.minElevation;
+  const float elevationRange =
+      sceneData->dem.maxElevation - sceneData->dem.minElevation;
 
   const float verticalScale = elevationRange > 0.0f
                                   ? verticalScaleCoefficient / elevationRange
@@ -550,7 +552,7 @@ bool GLWidget::geoToScene(const GeoPoint &point, ScenePoint &result) const {
 
   result.position = QVector2D(sceneX, sceneZ);
 
-  result.groundY = (elevation - dem.minElevation) * verticalScale;
+  result.groundY = (elevation - sceneData->dem.minElevation) * verticalScale;
 
   return true;
 }
@@ -649,7 +651,8 @@ void GLWidget::appendBuilding(const OSMFeature &feature) {
 
   const float baseY = groundSum / static_cast<float>(outerScene.size());
 
-  const float elevationRange = dem.maxElevation - dem.minElevation;
+  const float elevationRange =
+      sceneData->dem.maxElevation - sceneData->dem.minElevation;
 
   const float verticalScale = elevationRange > 0.0f
                                   ? verticalScaleCoefficient / elevationRange
@@ -814,7 +817,8 @@ void GLWidget::appendPolygon(const OSMFeature &feature, float heightOffset) {
   constexpr float bridgeHeightMeters = 5.0f;
   constexpr double bridgeRampLength = 20.0;
 
-  const float elevationRange = dem.maxElevation - dem.minElevation;
+  const float elevationRange =
+      sceneData->dem.maxElevation - sceneData->dem.minElevation;
 
   const float verticalScale = elevationRange > 0.0f
                                   ? verticalScaleCoefficient / elevationRange
@@ -966,10 +970,10 @@ void GLWidget::appendLine(const OSMFeature &feature, float widthMeters,
 
   const TerrainSize terrainSize = calculateTerrainSize();
 
-  const double *gt = dem.geoTransform;
+  const double *gt = sceneData->dem.geoTransform;
 
-  const double centerLat =
-      gt[3] + 0.5 * (dem.width - 1) * gt[4] + 0.5 * (dem.height - 1) * gt[5];
+  const double centerLat = gt[3] + 0.5 * (sceneData->dem.width - 1) * gt[4] +
+                           0.5 * (sceneData->dem.height - 1) * gt[5];
 
   const double metersPerDegreeLat = 111132.0;
 
@@ -977,12 +981,12 @@ void GLWidget::appendLine(const OSMFeature &feature, float widthMeters,
       111320.0 * std::cos(qDegreesToRadians(centerLat));
 
   const double physicalWidth =
-      std::hypot((dem.width - 1) * gt[1] * metersPerDegreeLon,
-                 (dem.width - 1) * gt[4] * metersPerDegreeLat);
+      std::hypot((sceneData->dem.width - 1) * gt[1] * metersPerDegreeLon,
+                 (sceneData->dem.width - 1) * gt[4] * metersPerDegreeLat);
 
   const double physicalHeight =
-      std::hypot((dem.height - 1) * gt[2] * metersPerDegreeLon,
-                 (dem.height - 1) * gt[5] * metersPerDegreeLat);
+      std::hypot((sceneData->dem.height - 1) * gt[2] * metersPerDegreeLon,
+                 (sceneData->dem.height - 1) * gt[5] * metersPerDegreeLat);
 
   const double maxPhysicalDimension = std::max(physicalWidth, physicalHeight);
 
@@ -995,8 +999,9 @@ void GLWidget::appendLine(const OSMFeature &feature, float widthMeters,
   constexpr float bridgeHeightMeters = 5.0f;
   constexpr float bridgeThicknessMeters = 0.35f;
 
-  // Вертикальный масштаб DEM.
-  const float elevationRange = dem.maxElevation - dem.minElevation;
+  // Вертикальный масштаб sceneData->dem.
+  const float elevationRange =
+      sceneData->dem.maxElevation - sceneData->dem.minElevation;
 
   const float verticalScale = elevationRange > 0.0f
                                   ? verticalScaleCoefficient / elevationRange
@@ -1046,24 +1051,26 @@ void GLWidget::appendLine(const OSMFeature &feature, float widthMeters,
   };
 
   auto getGroundY = [&](const QVector2D &pos, float &y) -> bool {
-    const double pixelX = (pos.x() / terrainSize.width + 0.5) * (dem.width - 1);
+    const double pixelX =
+        (pos.x() / terrainSize.width + 0.5) * (sceneData->dem.width - 1);
 
     const double pixelY =
         (0.5 - pos.y() / (rowDirection * terrainSize.height)) *
-        (dem.height - 1);
+        (sceneData->dem.height - 1);
 
     float elevation = 0.0f;
 
     if (!sampleElevation(pixelX, pixelY, elevation))
       return false;
 
-    const float elevationRange = dem.maxElevation - dem.minElevation;
+    const float elevationRange =
+        sceneData->dem.maxElevation - sceneData->dem.minElevation;
 
     const float verticalScale = elevationRange > 0.0f
                                     ? verticalScaleCoefficient / elevationRange
                                     : 0.001f;
 
-    y = (elevation - dem.minElevation) * verticalScale;
+    y = (elevation - sceneData->dem.minElevation) * verticalScale;
 
     return true;
   };
@@ -1106,10 +1113,10 @@ void GLWidget::appendLine(const OSMFeature &feature, float widthMeters,
 
   // Размер одного пикселя DEM в координатах сцены.
   const float pixelSizeX =
-      terrainSize.width / static_cast<float>(dem.width - 1);
+      terrainSize.width / static_cast<float>(sceneData->dem.width - 1);
 
   const float pixelSizeY =
-      terrainSize.height / static_cast<float>(dem.height - 1);
+      terrainSize.height / static_cast<float>(sceneData->dem.height - 1);
 
   // Максимальная длина одного участка дороги.
   // Чем резче рельеф, тем меньше должен быть этот шаг.
@@ -1268,10 +1275,10 @@ void GLWidget::appendPoint(const OSMFeature &feature, float sizeMeters,
 
   const TerrainSize terrainSize = calculateTerrainSize();
 
-  const double *gt = dem.geoTransform;
+  const double *gt = sceneData->dem.geoTransform;
 
-  const double centerLat =
-      gt[3] + 0.5 * (dem.width - 1) * gt[4] + 0.5 * (dem.height - 1) * gt[5];
+  const double centerLat = gt[3] + 0.5 * (sceneData->dem.width - 1) * gt[4] +
+                           0.5 * (sceneData->dem.height - 1) * gt[5];
 
   const double metersPerDegreeLat = 111132.0;
 
@@ -1279,12 +1286,12 @@ void GLWidget::appendPoint(const OSMFeature &feature, float sizeMeters,
       111320.0 * std::cos(qDegreesToRadians(centerLat));
 
   const double physicalWidth =
-      std::hypot((dem.width - 1) * gt[1] * metersPerDegreeLon,
-                 (dem.width - 1) * gt[4] * metersPerDegreeLat);
+      std::hypot((sceneData->dem.width - 1) * gt[1] * metersPerDegreeLon,
+                 (sceneData->dem.width - 1) * gt[4] * metersPerDegreeLat);
 
   const double physicalHeight =
-      std::hypot((dem.height - 1) * gt[2] * metersPerDegreeLon,
-                 (dem.height - 1) * gt[5] * metersPerDegreeLat);
+      std::hypot((sceneData->dem.height - 1) * gt[2] * metersPerDegreeLon,
+                 (sceneData->dem.height - 1) * gt[5] * metersPerDegreeLat);
 
   const double maxDimension = std::max(physicalWidth, physicalHeight);
 
@@ -1332,7 +1339,7 @@ void GLWidget::appendPoint(const OSMFeature &feature, float sizeMeters,
 void GLWidget::rebuildFeatureMesh() {
   featureVertices.clear();
 
-  if (dem.width < 2 || dem.height < 2) {
+  if (sceneData->dem.width < 2 || sceneData->dem.height < 2) {
     uploadFeatureBuffer();
     update();
     return;
@@ -1347,7 +1354,7 @@ void GLWidget::rebuildFeatureMesh() {
   int railways = 0;
   int other = 0;
 
-  for (const OSMFeature &feature : features) {
+  for (const OSMFeature &feature : sceneData->features) {
     if (feature.getGeometry().isEmpty())
       continue;
 
@@ -1620,24 +1627,24 @@ void GLWidget::wheelEvent(QWheelEvent *event) {
 GLWidget::TerrainSize GLWidget::calculateTerrainSize() const {
   TerrainSize result;
 
-  if (dem.width < 2 || dem.height < 2)
+  if (sceneData->dem.width < 2 || sceneData->dem.height < 2)
     return result;
 
-  const double *gt = dem.geoTransform;
+  const double *gt = sceneData->dem.geoTransform;
 
-  const double centerLat =
-      gt[3] + 0.5 * (dem.width - 1) * gt[4] + 0.5 * (dem.height - 1) * gt[5];
+  const double centerLat = gt[3] + 0.5 * (sceneData->dem.width - 1) * gt[4] +
+                           0.5 * (sceneData->dem.height - 1) * gt[5];
 
   const double metersPerDegreeLat = 111132.0;
 
   const double metersPerDegreeLon =
       111320.0 * std::cos(qDegreesToRadians(centerLat));
 
-  const double dxLon = (dem.width - 1) * gt[1];
-  const double dxLat = (dem.width - 1) * gt[4];
+  const double dxLon = (sceneData->dem.width - 1) * gt[1];
+  const double dxLat = (sceneData->dem.width - 1) * gt[4];
 
-  const double dyLon = (dem.height - 1) * gt[2];
-  const double dyLat = (dem.height - 1) * gt[5];
+  const double dyLon = (sceneData->dem.height - 1) * gt[2];
+  const double dyLat = (sceneData->dem.height - 1) * gt[5];
 
   const double physicalWidth =
       std::hypot(dxLon * metersPerDegreeLon, dxLat * metersPerDegreeLat);

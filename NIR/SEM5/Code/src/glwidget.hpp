@@ -1,8 +1,7 @@
 
 #pragma once
 
-#include "demreader.hpp"
-#include "osmfeature.hpp"
+#include "scenedata.hpp"
 
 #include <QMatrix4x4>
 #include <QOpenGLBuffer>
@@ -22,8 +21,8 @@ public:
   explicit GLWidget(QWidget *parent = nullptr);
   ~GLWidget() override;
 
-  void setDEM(const DEMData &data);
-  void setFeatures(const QVector<OSMFeature> &newFeatures);
+  void setSceneData(SceneData *data);
+  void updateScene();
 
   void addBuildingFeature(const OSMFeature &feature);
   void addRoadFeature(const OSMFeature &feature);
@@ -131,8 +130,7 @@ private:
   std::vector<Vertex> vertices;
   std::vector<Vertex> featureVertices;
 
-  DEMData dem;
-  QVector<OSMFeature> features;
+  SceneData *sceneData = nullptr;
 
   bool meshReady = false;
   bool shaderReady = false;

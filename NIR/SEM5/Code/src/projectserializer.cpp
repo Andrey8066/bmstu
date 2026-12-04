@@ -307,9 +307,13 @@ bool ProjectSerializer::save(const QString &fileName, const DEMData &dem,
 
   out << static_cast<quint32>(features.size());
 
-  for (const OSMFeature &feature : features) {
+  for (int i = 0; i < features.size(); ++i) {
+    const OSMFeature &feature = features[i];
+
     if (!writeFeature(out, feature)) {
-      setError(error, "Ошибка записи одного из OSM-объектов.");
+      setError(error, QString("Ошибка записи OSM-объекта #%1 (ID: %2).")
+                          .arg(i)
+                          .arg(feature.getId()));
       return false;
     }
   }
