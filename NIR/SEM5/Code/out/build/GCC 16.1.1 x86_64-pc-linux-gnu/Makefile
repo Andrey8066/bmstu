@@ -190,6 +190,30 @@ osm_loader_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/osm_loader.dir/build.make CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.s
 .PHONY : osm_loader_autogen/mocs_compilation.cpp.s
 
+src/coordinatetransformer.o: src/coordinatetransformer.cpp.o
+.PHONY : src/coordinatetransformer.o
+
+# target to build an object file
+src/coordinatetransformer.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/osm_loader.dir/build.make CMakeFiles/osm_loader.dir/src/coordinatetransformer.cpp.o
+.PHONY : src/coordinatetransformer.cpp.o
+
+src/coordinatetransformer.i: src/coordinatetransformer.cpp.i
+.PHONY : src/coordinatetransformer.i
+
+# target to preprocess a source file
+src/coordinatetransformer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/osm_loader.dir/build.make CMakeFiles/osm_loader.dir/src/coordinatetransformer.cpp.i
+.PHONY : src/coordinatetransformer.cpp.i
+
+src/coordinatetransformer.s: src/coordinatetransformer.cpp.s
+.PHONY : src/coordinatetransformer.s
+
+# target to generate assembly for a file
+src/coordinatetransformer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/osm_loader.dir/build.make CMakeFiles/osm_loader.dir/src/coordinatetransformer.cpp.s
+.PHONY : src/coordinatetransformer.cpp.s
+
 src/demreader.o: src/demreader.cpp.o
 .PHONY : src/demreader.o
 
@@ -540,6 +564,9 @@ help:
 	@echo "... osm_loader_autogen/mocs_compilation.o"
 	@echo "... osm_loader_autogen/mocs_compilation.i"
 	@echo "... osm_loader_autogen/mocs_compilation.s"
+	@echo "... src/coordinatetransformer.o"
+	@echo "... src/coordinatetransformer.i"
+	@echo "... src/coordinatetransformer.s"
 	@echo "... src/demreader.o"
 	@echo "... src/demreader.i"
 	@echo "... src/demreader.s"

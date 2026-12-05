@@ -3,6 +3,8 @@ osm_loader_autogen/timestamp: \
 	/home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC\ 16.1.1\ x86_64-pc-linux-gnu/CMakeFiles/4.5.0/CMakeCXXCompiler.cmake \
 	/home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC\ 16.1.1\ x86_64-pc-linux-gnu/CMakeFiles/4.5.0/CMakeSystem.cmake \
 	/home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC\ 16.1.1\ x86_64-pc-linux-gnu/osm_loader_autogen/moc_predefs.h \
+	/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/coordinatetransformer.cpp \
+	/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/coordinatetransformer.hpp \
 	/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/demreader.cpp \
 	/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/demreader.hpp \
 	/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/featuredispatcher.cpp \

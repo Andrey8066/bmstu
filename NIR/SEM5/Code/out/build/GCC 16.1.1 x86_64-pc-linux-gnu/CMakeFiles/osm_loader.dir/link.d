@@ -17,6 +17,7 @@ osm_loader: \
   CMakeFiles/osm_loader.dir/src/roadgraphbuilder.cpp.o \
   CMakeFiles/osm_loader.dir/src/roadclassifier.cpp.o \
   CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o \
+  CMakeFiles/osm_loader.dir/src/coordinatetransformer.cpp.o \
   /usr/lib/libgdal.so \
   /usr/lib/libQt6Network.so.6.12.0 \
   /usr/lib/libQt6Sql.so.6.12.0 \
@@ -235,6 +236,8 @@ CMakeFiles/osm_loader.dir/src/roadgraphbuilder.cpp.o:
 CMakeFiles/osm_loader.dir/src/roadclassifier.cpp.o:
 
 CMakeFiles/osm_loader.dir/src/roadgraphwindow.cpp.o:
+
+CMakeFiles/osm_loader.dir/src/coordinatetransformer.cpp.o:
 
 /usr/lib/libgdal.so:
 
