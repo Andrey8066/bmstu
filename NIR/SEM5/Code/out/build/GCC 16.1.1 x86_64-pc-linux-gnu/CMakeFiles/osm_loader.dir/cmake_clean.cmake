@@ -5,6 +5,8 @@ file(REMOVE_RECURSE
   "osm_loader_autogen"
   "CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o"
   "CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o.d"
+  "CMakeFiles/osm_loader.dir/src/coordinatetransformer.cpp.o"
+  "CMakeFiles/osm_loader.dir/src/coordinatetransformer.cpp.o.d"
   "CMakeFiles/osm_loader.dir/src/demreader.cpp.o"
   "CMakeFiles/osm_loader.dir/src/demreader.cpp.o.d"
   "CMakeFiles/osm_loader.dir/src/featuredispatcher.cpp.o"

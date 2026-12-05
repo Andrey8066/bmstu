@@ -39,6 +39,8 @@ add_executable(osm_loader
     src/roadgraphwindow.cpp
     src/roadgraphwindow.hpp
     src/scenedata.hpp
+    src/coordinatetransformer.hpp
+    src/coordinatetransformer.cpp
 )
 
 # Подключение Qt

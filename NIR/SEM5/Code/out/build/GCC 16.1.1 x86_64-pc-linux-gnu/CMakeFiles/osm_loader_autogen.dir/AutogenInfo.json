@@ -648,6 +648,12 @@
 	"HEADERS" : 
 	[
 		[
+			"/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/coordinatetransformer.hpp",
+			"Mu",
+			"UVLADIE3JM/moc_coordinatetransformer.cpp",
+			null
+		],
+		[
 			"/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/demreader.hpp",
 			"Mu",
 			"UVLADIE3JM/moc_demreader.cpp",
@@ -815,6 +821,11 @@
 	"SETTINGS_FILE" : "/home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC 16.1.1 x86_64-pc-linux-gnu/CMakeFiles/osm_loader_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[
+			"/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/coordinatetransformer.cpp",
+			"Mu",
+			null
+		],
 		[
 			"/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/demreader.cpp",
 			"Mu",

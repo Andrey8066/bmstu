@@ -5,6 +5,8 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
   CMakeFiles/4.5.0/CMakeCXXCompiler.cmake \
   CMakeFiles/4.5.0/CMakeSystem.cmake \
   osm_loader_autogen/moc_predefs.h \
+  /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/coordinatetransformer.cpp \
+  /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/coordinatetransformer.hpp \
   /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/demreader.cpp \
   /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/demreader.hpp \
   /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/featuredispatcher.cpp \
@@ -1661,8 +1663,6 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
 
 /usr/lib/cmake/Qt6/QtPublicJsonHelpers.cmake:
 
-/usr/lib/cmake/Qt6/QtPublicGitHelpers.cmake:
-
 /usr/lib/cmake/Qt6/QtPublicFindPackageHelpers.cmake:
 
 /usr/lib/cmake/Qt6Core/Qt6CoreConfigVersion.cmake:
@@ -1695,11 +1695,7 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
 
 /usr/include/wchar.h:
 
-/usr/include/c++/16/pstl/pstl_config.h:
-
-/usr/lib/cmake/Qt6Network/Qt6NetworkConfigVersionImpl.cmake:
-
-/usr/include/bits/types/struct_timeval.h:
+/usr/include/sys/types.h:
 
 /usr/lib/cmake/Qt6/QtPublicSbomPurlHelpers.cmake:
 
@@ -1829,10 +1825,6 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
 
 /usr/include/c++/16/cassert:
 
-/usr/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginAdditionalTargetInfo.cmake:
-
-/usr/include/c++/16/bits/stdexcept_throw.h:
-
 /usr/include/c++/16/bits/shared_ptr_base.h:
 
 /usr/include/bits/stdint-least.h:
@@ -1953,6 +1945,10 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
 
 /usr/include/bits/floatn.h:
 
+/usr/lib/cmake/Qt6/QtPublicGitHelpers.cmake:
+
+/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/coordinatetransformer.cpp:
+
 /usr/lib/cmake/Qt6Sql/Qt6SqlConfigVersion.cmake:
 
 /usr/lib/cmake/Qt6Sql/Qt6QODBCDriverPluginAdditionalTargetInfo.cmake:
@@ -1960,6 +1956,18 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
 /usr/include/c++/16/bits/vector.tcc:
 
 /usr/include/bits/endianness.h:
+
+/usr/include/bits/errno.h:
+
+/usr/lib/cmake/Qt6Gui/Qt6DrmEglServerBufferPluginAdditionalTargetInfo.cmake:
+
+/usr/include/c++/16/bits/atomic_lockfree_defines.h:
+
+/usr/include/qt6/QtCore/qarraydatapointer.h:
+
+/usr/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginConfig.cmake:
+
+/usr/include/bits/cpu-set.h:
 
 /usr/include/bits/uintn-identity.h:
 
@@ -1988,14 +1996,6 @@ osm_loader_autogen/timestamp: /home/andrey/Documents/BMSTU/NIR/SEM5/Code/CMakeLi
 /usr/include/qt6/QtCore/qscopeguard.h:
 
 /usr/include/qt6/QtNetwork/QNetworkReply:
-
-/usr/include/bits/local_lim.h:
-
-/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/roadgraph.hpp:
-
-/usr/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets-relwithdebinfo.cmake:
-
-/usr/include/qt6/QtCore/qtcoreexports.h:
 
 /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/opentopographyloader.hpp:
 
@@ -2089,6 +2089,8 @@ osm_loader_autogen/moc_predefs.h:
 
 /usr/include/qt6/QtCore/qxptype_traits.h:
 
+/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/glwidget.hpp:
+
 /usr/include/c++/16/bits/cpp_type_traits.h:
 
 /usr/lib/cmake/Qt6/Qt6ConfigVersion.cmake:
@@ -2113,6 +2115,14 @@ osm_loader_autogen/moc_predefs.h:
 
 /usr/include/qt6/QtWidgets/qmainwindow.h:
 
+/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/roadgraph.hpp:
+
+/usr/include/bits/local_lim.h:
+
+/usr/lib/cmake/Qt6Gui/Qt6QEglFSEmulatorIntegrationPluginTargets-relwithdebinfo.cmake:
+
+/usr/include/qt6/QtCore/qtcoreexports.h:
+
 /usr/lib/cmake/Qt6Gui/Qt6QEvdevKeyboardPluginTargetsPrecheck.cmake:
 
 /usr/include/bits/wchar.h:
@@ -2135,12 +2145,6 @@ osm_loader_autogen/moc_predefs.h:
 
 /usr/include/c++/16/tr1/ell_integral.tcc:
 
-/usr/include/c++/16/bits/version.h:
-
-/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/main.cpp:
-
-/usr/include/c++/16/bits/shared_ptr_atomic.h:
-
 /usr/include/c++/16/bits/stl_bvector.h:
 
 /usr/include/c++/16/bits/functional_hash.h:
@@ -2161,7 +2165,33 @@ osm_loader_autogen/moc_predefs.h:
 
 /usr/include/ctype.h:
 
-/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/glwidget.hpp:
+/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/coordinatetransformer.hpp:
+
+/usr/include/c++/16/bits/shared_ptr_atomic.h:
+
+/usr/include/c++/16/bits/version.h:
+
+/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/main.cpp:
+
+/usr/include/alloca.h:
+
+/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/geo_utils.hpp:
+
+/usr/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargets.cmake:
+
+/usr/include/bits/timex.h:
+
+/usr/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginTargets-relwithdebinfo.cmake:
+
+/usr/include/qt6/QtCore/QIODevice:
+
+/usr/lib/cmake/Qt6/Qt6VersionlessAliasTargets.cmake:
+
+/usr/include/qt6/QtWidgets/qwidget.h:
+
+/usr/lib/cmake/Qt6Gui/Qt6QMinimalIntegrationPluginAdditionalTargetInfo.cmake:
+
+/usr/include/c++/16/bits/stdexcept_throw.h:
 
 /usr/lib/cmake/Qt6Gui/Qt6QEglFSKmsEglDeviceIntegrationPluginAdditionalTargetInfo.cmake:
 
@@ -2194,22 +2224,6 @@ osm_loader_autogen/moc_predefs.h:
 /usr/lib/cmake/Qt6Network/Qt6QGlibNetworkInformationPluginTargets-relwithdebinfo.cmake:
 
 /usr/include/c++/16/clocale:
-
-/usr/include/alloca.h:
-
-/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/geo_utils.hpp:
-
-/usr/lib/cmake/Qt6OpenGLWidgets/Qt6OpenGLWidgetsTargets.cmake:
-
-/usr/include/bits/timex.h:
-
-/usr/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginTargets-relwithdebinfo.cmake:
-
-/usr/include/qt6/QtCore/QIODevice:
-
-/usr/lib/cmake/Qt6/Qt6VersionlessAliasTargets.cmake:
-
-/usr/include/qt6/QtWidgets/qwidget.h:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h:
 
@@ -2255,6 +2269,24 @@ CMakeFiles/4.5.0/CMakeSystem.cmake:
 
 /usr/include/c++/16/stdexcept:
 
+/usr/include/c++/16/debug/assertions.h:
+
+/usr/include/c++/16/pstl/execution_defs.h:
+
+/usr/include/c++/16/bits/allocator.h:
+
+/usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersionImpl.cmake:
+
+/usr/include/qt6/QtCore/qspan.h:
+
+/usr/include/qt6/QtCore/qtclasshelpermacros.h:
+
+/usr/include/c++/16/x86_64-pc-linux-gnu/bits/atomic_word.h:
+
+/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/osmfeature.hpp:
+
+/usr/include/qt6/QtCore/quuid.h:
+
 /usr/lib/cmake/Qt6Gui/Qt6QWaylandIntegrationPluginTargets.cmake:
 
 /usr/include/bits/pthread_stack_min-dynamic.h:
@@ -2293,26 +2325,6 @@ CMakeFiles/4.5.0/CMakeSystem.cmake:
 
 /home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/osmdataloader.hpp:
 
-/usr/include/bits/errno.h:
-
-/usr/include/c++/16/debug/assertions.h:
-
-/usr/include/c++/16/pstl/execution_defs.h:
-
-/usr/include/c++/16/bits/allocator.h:
-
-/usr/lib/cmake/Qt6GuiTools/Qt6GuiToolsConfigVersionImpl.cmake:
-
-/usr/include/qt6/QtCore/qspan.h:
-
-/usr/include/qt6/QtCore/qtclasshelpermacros.h:
-
-/usr/include/c++/16/x86_64-pc-linux-gnu/bits/atomic_word.h:
-
-/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/osmfeature.hpp:
-
-/usr/include/qt6/QtCore/quuid.h:
-
 /usr/lib/cmake/Qt6Gui/Qt6ShmServerBufferPluginTargetsPrecheck.cmake:
 
 /usr/include/bits/long-double.h:
@@ -2340,6 +2352,24 @@ CMakeFiles/4.5.0/CMakeSystem.cmake:
 /usr/include/qt6/QtCore/q20iterator.h:
 
 /usr/include/features.h:
+
+/usr/include/c++/16/bits/atomic_base.h:
+
+/usr/lib/cmake/Qt6Gui/Qt6QTgaPluginConfig.cmake:
+
+/usr/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginConfig.cmake:
+
+/usr/include/c++/16/bits/new_throw.h:
+
+/usr/include/qt6/QtCore/qcontainertools_impl.h:
+
+/usr/include/qt6/QtNetwork/qnetworkrequest.h:
+
+/usr/include/time.h:
+
+/usr/include/qt6/QtCore/qlocale.h:
+
+/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/projectserializer.cpp:
 
 /usr/include/c++/16/ext/aligned_buffer.h:
 
@@ -2384,6 +2414,12 @@ CMakeFiles/4.5.0/CMakeSystem.cmake:
 /usr/include/bits/stdio_lim.h:
 
 /usr/include/c++/16/bits/locale_classes.tcc:
+
+/usr/lib/cmake/Qt6Network/Qt6NetworkConfigVersionImpl.cmake:
+
+/usr/include/bits/types/struct_timeval.h:
+
+/usr/include/c++/16/pstl/pstl_config.h:
 
 /usr/include/bits/time64.h:
 
@@ -2570,28 +2606,6 @@ CMakeFiles/4.5.0/CMakeSystem.cmake:
 /usr/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake:
 
 /usr/include/qt6/QtCore/QTimer:
-
-/usr/include/c++/16/bits/atomic_base.h:
-
-/usr/lib/cmake/Qt6Gui/Qt6QTgaPluginConfig.cmake:
-
-/usr/lib/cmake/Qt6Gui/Qt6QIbusPlatformInputContextPluginConfig.cmake:
-
-/usr/include/c++/16/bits/new_throw.h:
-
-/usr/include/qt6/QtCore/qcontainertools_impl.h:
-
-/usr/include/qt6/QtNetwork/qnetworkrequest.h:
-
-/usr/lib/cmake/Qt6Gui/Qt6QMinimalEglIntegrationPluginConfig.cmake:
-
-/usr/include/bits/cpu-set.h:
-
-/usr/lib/cmake/Qt6Gui/Qt6DrmEglServerBufferPluginAdditionalTargetInfo.cmake:
-
-/usr/include/c++/16/bits/atomic_lockfree_defines.h:
-
-/usr/include/qt6/QtCore/qarraydatapointer.h:
 
 /usr/lib/cmake/Qt6/Qt6Config.cmake:
 
@@ -3156,11 +3170,3 @@ CMakeFiles/4.5.0/CMakeCXXCompiler.cmake:
 /usr/include/string.h:
 
 /usr/include/sys/cdefs.h:
-
-/usr/include/sys/types.h:
-
-/usr/include/qt6/QtCore/qlocale.h:
-
-/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/projectserializer.cpp:
-
-/usr/include/time.h:

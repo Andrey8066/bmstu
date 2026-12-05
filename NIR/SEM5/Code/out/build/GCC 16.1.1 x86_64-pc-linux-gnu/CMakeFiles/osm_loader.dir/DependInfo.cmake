@@ -10,6 +10,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "osm_loader_autogen/timestamp" "custom" "osm_loader_autogen/deps"
   "/home/andrey/Documents/BMSTU/NIR/SEM5/Code/out/build/GCC 16.1.1 x86_64-pc-linux-gnu/osm_loader_autogen/mocs_compilation.cpp" "CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/osm_loader.dir/osm_loader_autogen/mocs_compilation.cpp.o.d"
+  "/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/coordinatetransformer.cpp" "CMakeFiles/osm_loader.dir/src/coordinatetransformer.cpp.o" "gcc" "CMakeFiles/osm_loader.dir/src/coordinatetransformer.cpp.o.d"
   "/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/demreader.cpp" "CMakeFiles/osm_loader.dir/src/demreader.cpp.o" "gcc" "CMakeFiles/osm_loader.dir/src/demreader.cpp.o.d"
   "/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/featuredispatcher.cpp" "CMakeFiles/osm_loader.dir/src/featuredispatcher.cpp.o" "gcc" "CMakeFiles/osm_loader.dir/src/featuredispatcher.cpp.o.d"
   "/home/andrey/Documents/BMSTU/NIR/SEM5/Code/src/glwidget.cpp" "CMakeFiles/osm_loader.dir/src/glwidget.cpp.o" "gcc" "CMakeFiles/osm_loader.dir/src/glwidget.cpp.o.d"
