@@ -309,6 +309,92 @@ void GLWidget::addAmenityAreaFeature(const OSMFeature &feature) {
   addFeature(feature);
 }
 
+void GLWidget::addTrafficSignalFeature(const OSMFeature &feature) {
+  addFeature(feature);
+}
+
+void GLWidget::appendTrafficSignal(const OSMFeature &feature,
+                                   float heightOffset) {
+  if (feature.getGeometry().isEmpty())
+    return;
+
+  ScenePoint point;
+
+  if (!coordinateTransformer.geoToScene(feature.getGeometry().first(), point)) {
+    return;
+  }
+
+  const float metersToScene = coordinateTransformer.metersToScene();
+
+  if (metersToScene <= 0.0f)
+    return;
+
+  const QVector2D center = point.position;
+  const float y = point.groundY + heightOffset;
+
+  // Размеры условного обозначения в метрах.
+  constexpr float bodyLengthMeters = 1.8f;
+  constexpr float bodyWidthMeters = 0.8f;
+  constexpr float signalRadiusMeters = 0.22f;
+
+  const float halfLength = bodyLengthMeters * metersToScene * 0.5f;
+  const float halfWidth = bodyWidthMeters * metersToScene * 0.5f;
+  const float radius = signalRadiusMeters * metersToScene;
+
+  // Тёмный корпус светофора.
+  const QVector2D a(center.x() - halfLength, center.y() - halfWidth);
+  const QVector2D b(center.x() + halfLength, center.y() - halfWidth);
+  const QVector2D c(center.x() + halfLength, center.y() + halfWidth);
+  const QVector2D d(center.x() - halfLength, center.y() + halfWidth);
+
+  constexpr float bodyR = 0.12f;
+  constexpr float bodyG = 0.13f;
+  constexpr float bodyB = 0.15f;
+
+  addVertex(featureVertices, a, y, bodyR, bodyG, bodyB);
+  addVertex(featureVertices, b, y, bodyR, bodyG, bodyB);
+  addVertex(featureVertices, c, y, bodyR, bodyG, bodyB);
+
+  addVertex(featureVertices, a, y, bodyR, bodyG, bodyB);
+  addVertex(featureVertices, c, y, bodyR, bodyG, bodyB);
+  addVertex(featureVertices, d, y, bodyR, bodyG, bodyB);
+
+  // Рисование круглого сигнала при помощи треугольного веера.
+  auto appendCircle = [&](const QVector2D &circleCenter, float r, float red,
+                          float green, float blue) {
+    constexpr int segments = 16;
+
+    for (int i = 0; i < segments; ++i) {
+      const float angle1 = 2.0f * static_cast<float>(M_PI) * i / segments;
+
+      const float angle2 = 2.0f * static_cast<float>(M_PI) * (i + 1) / segments;
+
+      const QVector2D p1(circleCenter.x() + std::cos(angle1) * r,
+                         circleCenter.y() + std::sin(angle1) * r);
+
+      const QVector2D p2(circleCenter.x() + std::cos(angle2) * r,
+                         circleCenter.y() + std::sin(angle2) * r);
+
+      addVertex(featureVertices, circleCenter, y + 0.001f, red, green, blue);
+
+      addVertex(featureVertices, p1, y + 0.001f, red, green, blue);
+
+      addVertex(featureVertices, p2, y + 0.001f, red, green, blue);
+    }
+  };
+
+  const float signalOffset = bodyLengthMeters * metersToScene / 3.0f;
+
+  // Красный, жёлтый и зелёный сигналы.
+  appendCircle(center + QVector2D(-signalOffset, 0.0f), radius, 1.0f, 0.05f,
+               0.05f);
+
+  appendCircle(center, radius, 1.0f, 0.75f, 0.05f);
+
+  appendCircle(center + QVector2D(signalOffset, 0.0f), radius, 0.05f, 0.85f,
+               0.15f);
+}
+
 // -----------------------------------------------------------------------------
 // Terrain mesh
 // -----------------------------------------------------------------------------

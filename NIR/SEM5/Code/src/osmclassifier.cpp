@@ -1,4 +1,5 @@
 #include "osmclassifier.hpp"
+#include "osmfeature.hpp"
 
 OSMFeatureType OSMClassifier::classify(const QJsonObject &tags) {
   OSMFeatureType type = OSMFeatureType::Unknown;
@@ -9,8 +10,13 @@ OSMFeatureType OSMClassifier::classify(const QJsonObject &tags) {
 
   // Дороги
   if (tags.contains("highway")) {
-
-    type |= OSMFeatureType::Road;
+    if (tags.value("highway").toString() == "speed_camera")
+      type |= OSMFeatureType::Unknown;
+    if (tags.value("highway").toString() == "traffic_signals" ||
+        tags.value("highway").toString() == "crossing")
+      type |= OSMFeatureType::TrafficSignal;
+    else
+      type |= OSMFeatureType::Road;
   }
 
   // Пешеходные дороги

@@ -54,6 +54,11 @@ void FeatureDispatcher::dispatch(const OSMFeature &feature) {
   if (feature.hasType(OSMFeatureType::Amenity)) {
     dispatchAmenity(feature);
   }
+
+  // Светофоры
+  if (feature.hasType(OSMFeatureType::TrafficSignal)) {
+    dispatchTrafficSignal(feature);
+  }
 }
 
 void FeatureDispatcher::dispatchAll(const QVector<OSMFeature> &features) {
@@ -102,4 +107,9 @@ void FeatureDispatcher::dispatchAmenity(const OSMFeature &feature) {
     m_widget->addAmenityPointFeature(feature);
   else if (feature.getGeometryType() == OSMGeometryType::Polygon)
     m_widget->addAmenityAreaFeature(feature);
+}
+
+void FeatureDispatcher::dispatchTrafficSignal(const OSMFeature &feature) {
+  if (feature.getGeometryType() == OSMGeometryType::Point)
+    m_widget->addTrafficSignalFeature(feature);
 }

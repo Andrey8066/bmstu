@@ -22,4 +22,5 @@ private:
   void dispatchLanduse(const OSMFeature &feature);
   void dispatchRailway(const OSMFeature &feature);
   void dispatchAmenity(const OSMFeature &feature);
+  void dispatchTrafficSignal(const OSMFeature &feature);
 };

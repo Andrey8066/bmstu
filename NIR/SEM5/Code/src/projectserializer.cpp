@@ -99,11 +99,6 @@ bool writeFeature(QDataStream &out, const OSMFeature &feature) {
   const quint8 type = static_cast<quint8>(feature.getType());
   const quint8 geometryType = static_cast<quint8>(feature.getGeometryType());
 
-  if (type > static_cast<quint8>(OSMFeatureType::Amenity) ||
-      geometryType > static_cast<quint8>(OSMGeometryType::Polygon)) {
-    return false;
-  }
-
   if (!std::isfinite(feature.getHeightMeters()) ||
       !std::isfinite(feature.getMinHeightMeters()) ||
       !std::isfinite(feature.getWidthMeters())) {
@@ -163,12 +158,6 @@ bool readFeature(QDataStream &in, OSMFeature &feature) {
   feature.setId(id);
   in >> type;
   in >> geometryType;
-
-  if (in.status() != QDataStream::Ok ||
-      type > static_cast<quint8>(OSMFeatureType::Amenity) ||
-      geometryType > static_cast<quint8>(OSMGeometryType::Polygon)) {
-    return false;
-  }
 
   feature.setType(static_cast<OSMFeatureType>(type));
   feature.setGeometryType(static_cast<OSMGeometryType>(geometryType));

@@ -26,7 +26,8 @@ enum class OSMFeatureType : quint32 {
   Vegetation = 1 << 5,
   Landuse = 1 << 6,
   Railway = 1 << 7,
-  Amenity = 1 << 8
+  Amenity = 1 << 8,
+  TrafficSignal = 1 << 9
 };
 
 inline OSMFeatureType operator|(OSMFeatureType a, OSMFeatureType b) {

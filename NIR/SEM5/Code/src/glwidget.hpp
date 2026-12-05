@@ -36,6 +36,7 @@ public:
   void addRailwayFeature(const OSMFeature &feature);
   void addAmenityPointFeature(const OSMFeature &feature);
   void addAmenityAreaFeature(const OSMFeature &feature);
+  void addTrafficSignalFeature(const OSMFeature &feature);
 
   const DEMData &getDEM() const;
   const QVector<OSMFeature> &getFeatures() const;
@@ -78,6 +79,8 @@ private:
   void appendLine(const OSMFeature &, float widthMeters, float heightOffset);
   void appendPoint(const OSMFeature &, float sizeMeters,
                    float heightOffset = 0.0f);
+  void appendTrafficSignal(const OSMFeature &feature,
+                           float heightOffset = 0.003f);
   void uploadTerrainBuffer();
   void uploadFeatureBuffer();
   void addFeature(const OSMFeature &);
