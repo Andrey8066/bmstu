@@ -5,8 +5,6 @@
 #include "osmfeature.hpp"
 
 #include <QVector>
-
-// Хранилище исходных данных сцены.
 struct SceneData {
   DEMData dem;
   QVector<OSMFeature> features;
