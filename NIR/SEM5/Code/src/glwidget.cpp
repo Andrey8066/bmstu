@@ -1266,7 +1266,7 @@ void GLWidget::rebuildFeatureMesh() {
   int other = 0;
 
   for (const OSMFeature &feature : sceneData->features) {
-    if (feature.getGeometry().isEmpty())
+    if (feature.getGeometry().isEmpty() || feature.getTag("layer").toInt() < 0)
       continue;
 
     // Здания

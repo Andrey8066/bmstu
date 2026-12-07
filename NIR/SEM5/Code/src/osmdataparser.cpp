@@ -472,6 +472,12 @@ QVector<OSMFeature> OSMDataParser::parse(const QJsonArray &elements) {
       if (highway == "steps")
         feature.setColors(Colors(0.5f, 0, 0, 0.5f, 0, 0));
     }
+
+    if (feature.hasType(OSMFeatureType::Railway)) {
+      feature.setWidthMeters(parseRoadWidth(feature.getTags()));
+      feature.setColors(Colors(0, 0.5f, 0, 0.5f, 0.5f, 0.5f));
+    }
+
     if (feature.hasType(OSMFeatureType::Water)) {
       feature.setColors(Colors(0, 0, 0.5f, 0, 0, 0.5f));
       if (feature.isTagsContains("width")) {

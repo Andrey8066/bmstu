@@ -249,6 +249,7 @@ QString OSMDataLoader::buildOverpassQuery(const int &timeout,
                   nwr["building"]({{bbox}});
                   nwr["building:part"]({{bbox}});
                   nwr["highway"]({{bbox}});
+                  nwr["railway"]({{bbox}});
                   nwr["bridge"]({{bbox}});
                   
 
