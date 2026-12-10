@@ -1,0 +1,58 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+
+package "Модель сцены и преобразование координат" {
+  class SceneData {
+    +dem: DEMData
+    +features: QVector<OSMFeature>
+    +clear(): void
+    +hasDEM(): bool
+    +hasFeatures(): bool
+  }
+  struct DEMData {
+    +width: int
+    +height: int
+    +elevation: vector<float>
+    +geoTransform: double[6]
+    +projectionWkt: QString
+    +minElevation: float
+    +maxElevation: float
+  }
+  class OSMFeature
+  struct GeoPoint {
+    +lat: double
+    +lon: double
+  }
+  class CoordinateTransformer {
+    +setDEM(dem): void
+    +isValid(): bool
+    +calculateTerrainSize(): TerrainSize
+    +geoToPixel(point, pixelX, pixelY): bool
+    +pixelToGeo(pixelX, pixelY, point): bool
+    +pixelToScene(pixelX, pixelY, position): bool
+    +sceneToPixel(position, pixelX, pixelY): bool
+    +sampleElevation(pixelX, pixelY, elevation): bool
+    +groundHeightAtScene(position, groundY): bool
+    +geoToScene(point, result): bool
+    {static} +geoDistanceMeters(a, b): double
+    -dem_: DEMData*
+  }
+  struct ScenePoint {
+    +position: QVector2D
+    +groundY: float
+  }
+  struct TerrainSize {
+    +width: float
+    +height: float
+  }
+}
+
+SceneData *-- DEMData
+SceneData *-- "0..*" OSMFeature
+OSMFeature ..> GeoPoint : геометрия
+CoordinateTransformer --> DEMData : использует (не владеет)
+CoordinateTransformer ..> GeoPoint
+CoordinateTransformer ..> ScenePoint : вычисляет
+CoordinateTransformer ..> TerrainSize : вычисляет
+@enduml

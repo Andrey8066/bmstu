@@ -1,0 +1,69 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+
+package "Анализ дорожной сети" {
+  class RoadClassifier {
+    +classify(features): QVector<ClassifiedRoad>
+    -classifyFeature(feature, lanes): RoadCategory
+    -getLanes(tags): int
+  }
+  class "RoadClassifier::ClassifiedRoad" as ClassifiedRoad {
+    +feature: OSMFeature
+    +category: RoadCategory
+    +lanes: int
+  }
+  class RoadGraphBuilder {
+    +build(roads): RoadGraph
+    -getOrCreateNode(graph, point, layer): quint32
+    -calculateDistance(a, b): double
+    -getLayer(tags): int
+    -processFeature(graph, road): void
+  }
+  class RoadGraph {
+    +nodes: QVector<RoadNode>
+    +edges: QVector<RoadEdge>
+    +clear(): void
+    +addNode(lat, lon): quint32
+    +addEdge(from, to, length): quint32
+    +nodeCount(): int
+    +edgeCount(): int
+    +getEdges(nodeId): QVector<quint32>
+  }
+  struct RoadNode {
+    +id: quint32
+    +lat: double
+    +lon: double
+    +edges: QVector<quint32>
+  }
+  struct RoadEdge {
+    +id: quint32
+    +from: quint32
+    +to: quint32
+    +featureId: qint64
+    +length: double
+    +highway: QString
+    +name: QString
+    +category: RoadCategory
+    +lanes: int
+  }
+  class RoadGraphWindow {
+    +RoadGraphWindow(graph)
+    -drawGraph(graph): void
+    #eventFilter(watched, event): bool
+  }
+  class OSMFeature
+  enum RoadCategory
+}
+
+RoadClassifier ..> OSMFeature : анализирует
+RoadClassifier ..> ClassifiedRoad : формирует
+ClassifiedRoad *-- OSMFeature
+ClassifiedRoad ..> RoadCategory
+RoadGraphBuilder ..> ClassifiedRoad : обрабатывает
+RoadGraphBuilder ..> RoadGraph : строит
+RoadGraph *-- "0..*" RoadNode
+RoadGraph *-- "0..*" RoadEdge
+RoadEdge ..> RoadCategory
+RoadGraphWindow --> RoadGraph : отображает
+@enduml

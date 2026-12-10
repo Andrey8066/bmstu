@@ -1,0 +1,52 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+
+package "Трёхмерная визуализация" {
+  class GLWidget {
+    +setSceneData(data): void
+    +updateScene(): void
+    +addBuildingFeature(feature): void
+    +addRoadFeature(feature): void
+    +addWaterAreaFeature(feature): void
+    +addVegetationAreaFeature(feature): void
+    +addRailwayFeature(feature): void
+    +addAmenityPointFeature(feature): void
+    +getDEM(): DEMData
+    +getFeatures(): QVector<OSMFeature>
+    +setVerticalScale(value): void
+    +setHighlightedFeatures(ids): void
+    #initializeGL(): void
+    #resizeGL(width, height): void
+    #paintGL(): void
+    -rebuildMesh(): void
+    -rebuildFeatureMesh(): void
+    -uploadTerrainBuffer(): void
+    -uploadFeatureBuffer(): void
+  }
+  class FeatureDispatcher {
+    +dispatch(feature): void
+    +dispatchAll(features): void
+    -dispatchBuilding(feature): void
+    -dispatchRoad(feature): void
+    -dispatchWater(feature): void
+    -dispatchVegetation(feature): void
+    -dispatchLanduse(feature): void
+    -dispatchRailway(feature): void
+    -dispatchAmenity(feature): void
+    -dispatchTrafficSignal(feature): void
+    -m_widget: GLWidget*
+  }
+  class CoordinateTransformer
+  class SceneData
+  class OSMFeature
+  struct DEMData
+}
+
+GLWidget --> SceneData : получает указатель на данные
+GLWidget *-- CoordinateTransformer
+GLWidget ..> OSMFeature : строит геометрию
+GLWidget ..> DEMData : рельеф
+FeatureDispatcher --> GLWidget : передаёт объекты
+FeatureDispatcher ..> OSMFeature
+@enduml

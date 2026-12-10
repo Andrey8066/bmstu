@@ -1,0 +1,40 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+
+package "Загрузка и обработка геоданных" {
+  class OSMDataLoader {
+    +fetchOSMData(queryType, timeout, area): QByteArray
+    +buildOverpassQuery(timeout, queryType): QString
+    +saveToJSONFile(data, filename): QString
+    +setArea(area): void
+    +dataLoaded(rawJSON, queryType)
+    +errorOccurred(errorMessage)
+  }
+  class OpenTopographyLoader {
+    +downloadDEM(south, north, west, east, outputFile): void
+    +downloadFinished(fileName)
+    +downloadError(message)
+    +downloadProgress(received, total)
+  }
+  class OSMDataParser {
+    {static} +parse(elements): QVector<OSMFeature>
+    {static} +loadFile(fileName, out, error): bool
+  }
+  class OSMClassifier {
+    {static} +classify(tags): OSMFeatureType
+  }
+  class DEMReader {
+    {static} +loadDem(fileName, out): bool
+  }
+  class OSMFeature
+  struct DEMData
+}
+
+OSMDataParser ..> OSMClassifier : классифицирует теги
+OSMDataParser ..> OSMFeature : формирует объекты
+OSMClassifier ..> OSMFeatureType
+DEMReader ..> DEMData : заполняет
+OSMDataLoader ..> OSMDataParser : передаёт JSON для разбора
+OpenTopographyLoader ..> DEMReader : загруженный файл читается через
+@enduml
