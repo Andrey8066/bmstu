@@ -1,0 +1,15 @@
+:root { --ink:#172638; --muted:#64748b; --accent:#45c2a8; }
+body { background:#f4f6f9; color:#172638; font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif; }
+.topbar { background:#172638; }
+.brand-ai { color:#45c2a8; }
+.hero { background:linear-gradient(120deg,#172638,#263f58); color:#fff; }
+.hero p { color:#d5e0e9; max-width:650px; }
+.eyebrow { color:#65d5bb; letter-spacing:.14em; font-size:.72rem; font-weight:700; }
+.news-card { background:#fff; border:1px solid #e6ebf0; box-shadow:0 5px 18px rgba(23,38,56,.04); }
+.source { color:#64748b; font-size:.82rem; font-weight:650; }
+.score { background:#e5f7f2; color:#087b63; padding:.35rem .65rem; border-radius:999px; font-size:.78rem; font-weight:700; }
+.news-title { color:#172638; text-decoration:none; }
+.news-title:hover,.read-more { color:#087b63; }
+.read-more { text-decoration:none; font-weight:650; }
+.empty-state { background:#fff; border:1px dashed #cbd5e1; }
+.article-content { line-height:1.8; }

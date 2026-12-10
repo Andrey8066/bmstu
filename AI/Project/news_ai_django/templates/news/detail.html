@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title }} — NEWS.AI{% endblock %}
+{% block content %}
+<a href="/" class="text-decoration-none text-secondary">← Вернуться к ленте</a>
+<article class="news-card p-4 p-md-5 rounded-4 mt-3">
+  <div class="source mb-3">{{ article.source.name }} · {{ article.get_category_display }} · {{ article.published_at|date:"d.m.Y H:i" }}</div>
+  <h1 class="display-6 fw-bold">{{ article.title }}</h1>
+  <div class="score my-3 d-inline-block">Приоритет {{ article.score|floatformat:0 }}/100</div>
+  {% if article.summary %}<p class="lead mt-3">{{ article.summary }}</p>{% endif %}
+  {% if article.content %}<div class="article-content">{{ article.content|linebreaks }}</div>{% endif %}
+  <a class="btn btn-dark mt-3" href="{{ article.url }}" target="_blank" rel="noopener noreferrer">Открыть оригинал ↗</a>
+  <hr class="my-4">
+  <h2 class="h5">Оцените эту новость</h2>
+  <form method="post" action="{% url 'feedback' article.pk %}" class="d-flex gap-2">{% csrf_token %}
+    <button class="btn btn-outline-success" name="rating" value="yes">Интересно</button>
+    <button class="btn btn-outline-secondary" name="rating" value="no">Неинтересно</button>
+  </form>
+</article>
+{% endblock %}
