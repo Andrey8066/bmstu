@@ -1928,8 +1928,8 @@
     },
     {
         "id": 2360708060,
-        "lat": 55.766971,
-        "lon": 37.679791,
+        "lat": 55.7669865,
+        "lon": 37.6797898,
         "tags": {
             "railway": "tram_level_crossing"
         },
@@ -2702,8 +2702,8 @@
     },
     {
         "id": 3011922651,
-        "lat": 55.7664106,
-        "lon": 37.6798034,
+        "lat": 55.7664239,
+        "lon": 37.6798011,
         "tags": {
             "crossing": "uncontrolled",
             "highway": "crossing"
@@ -2712,8 +2712,8 @@
     },
     {
         "id": 3011922652,
-        "lat": 55.7669716,
-        "lon": 37.6796967,
+        "lat": 55.7669868,
+        "lon": 37.6796925,
         "tags": {
             "crossing": "uncontrolled",
             "crossing:island": "no",
@@ -2924,8 +2924,8 @@
     },
     {
         "id": 3150279218,
-        "lat": 55.7669038,
-        "lon": 37.676974,
+        "lat": 55.7669043,
+        "lon": 37.6769739,
         "tags": {
             "crossing": "uncontrolled",
             "highway": "crossing"
@@ -2945,8 +2945,8 @@
     },
     {
         "id": 3150279225,
-        "lat": 55.7669706,
-        "lon": 37.6771007,
+        "lat": 55.7669863,
+        "lon": 37.677102,
         "tags": {
             "crossing": "uncontrolled",
             "highway": "crossing"
@@ -3201,15 +3201,6 @@
         "type": "node"
     },
     {
-        "id": 3527774915,
-        "lat": 55.7739429,
-        "lon": 37.6698963,
-        "tags": {
-            "man_made": "chimney"
-        },
-        "type": "node"
-    },
-    {
         "id": 3554368571,
         "lat": 55.7724944,
         "lon": 37.6941896,
@@ -3228,15 +3219,6 @@
             "crossing:island": "no",
             "highway": "crossing",
             "tactile_paving": "no"
-        },
-        "type": "node"
-    },
-    {
-        "id": 3658510477,
-        "lat": 55.773471,
-        "lon": 37.6802113,
-        "tags": {
-            "man_made": "mast"
         },
         "type": "node"
     },
@@ -3630,58 +3612,11 @@
         "type": "node"
     },
     {
-        "id": 4599059658,
-        "lat": 55.7697569,
-        "lon": 37.6915571,
-        "tags": {
-            "man_made": "street_cabinet"
-        },
-        "type": "node"
-    },
-    {
         "id": 4599059659,
         "lat": 55.7697735,
         "lon": 37.6915356,
         "tags": {
             "highway": "street_lamp"
-        },
-        "type": "node"
-    },
-    {
-        "id": 4599059660,
-        "lat": 55.7732028,
-        "lon": 37.6866459,
-        "tags": {
-            "man_made": "street_cabinet"
-        },
-        "type": "node"
-    },
-    {
-        "id": 4634875151,
-        "lat": 55.7675162,
-        "lon": 37.6909536,
-        "tags": {
-            "man_made": "tower"
-        },
-        "type": "node"
-    },
-    {
-        "id": 4672978981,
-        "lat": 55.7755919,
-        "lon": 37.6803682,
-        "tags": {
-            "flag:type": "national",
-            "man_made": "flagpole"
-        },
-        "type": "node"
-    },
-    {
-        "id": 4672978982,
-        "lat": 55.7755751,
-        "lon": 37.6803127,
-        "tags": {
-            "flag:type": "national",
-            "man_made": "flagpole"
         },
         "type": "node"
     },
@@ -3768,402 +3703,12 @@
         "type": "node"
     },
     {
-        "id": 5247269131,
-        "lat": 55.7715159,
-        "lon": 37.67867,
-        "tags": {
-            "camera:direction": "0",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "check_date": "2024-07-09",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247269132,
-        "lat": 55.7715033,
-        "lon": 37.6786538,
-        "tags": {
-            "camera:direction": "240",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "check_date": "2024-07-09",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "area"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247274979,
-        "lat": 55.7717382,
-        "lon": 37.6786057,
-        "tags": {
-            "camera:direction": "150",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "check_date": "2024-07-09",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247274980,
-        "lat": 55.7716391,
-        "lon": 37.6786688,
-        "tags": {
-            "camera:direction": "360",
-            "camera:mount": "wall",
-            "camera:type": "dome",
-            "check_date": "2024-07-09",
-            "height": "6",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247276737,
-        "lat": 55.7719677,
-        "lon": 37.6782215,
-        "tags": {
-            "camera:direction": "80",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4.5",
-            "man_made": "surveillance",
-            "surveillance": "outdoor",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247278785,
-        "lat": 55.7729009,
-        "lon": 37.6783102,
-        "tags": {
-            "camera:direction": "0",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4.5",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247279712,
-        "lat": 55.772986,
-        "lon": 37.6782851,
-        "tags": {
-            "camera:direction": "150",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4.5",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247279713,
-        "lat": 55.7729885,
-        "lon": 37.6782793,
-        "tags": {
-            "camera:direction": "290",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4.5",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247279714,
-        "lat": 55.7729883,
-        "lon": 37.6782785,
-        "tags": {
-            "camera:direction": "250",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "check_date": "2023-02-15",
-            "height": "4.5",
-            "man_made": "surveillance",
-            "surveillance": "outdoor",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247287878,
-        "lat": 55.7728075,
-        "lon": 37.6774667,
-        "tags": {
-            "camera:direction": "25",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "5",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247287879,
-        "lat": 55.7728074,
-        "lon": 37.6774662,
-        "tags": {
-            "camera:direction": "75",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4.5",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5247289137,
-        "lat": 55.7727713,
-        "lon": 37.6773366,
-        "tags": {
-            "camera:angle": "60",
-            "camera:direction": "260",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "5",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "entrance"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5248991409,
-        "lat": 55.772363,
-        "lon": 37.678348,
-        "tags": {
-            "camera:direction": "45",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4.5",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5248993765,
-        "lat": 55.772448,
-        "lon": 37.6780841,
-        "tags": {
-            "camera:direction": "100",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5248999700,
-        "lat": 55.7724772,
-        "lon": 37.6776496,
-        "tags": {
-            "camera:direction": "360",
-            "camera:mount": "wall",
-            "camera:type": "dome",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5248999701,
-        "lat": 55.7725023,
-        "lon": 37.6772754,
-        "tags": {
-            "camera:direction": "360",
-            "camera:mount": "wall",
-            "camera:type": "dome",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5248999702,
-        "lat": 55.7724759,
-        "lon": 37.6766655,
-        "tags": {
-            "camera:angle": "30",
-            "camera:direction": "315",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5249000683,
-        "lat": 55.7725641,
-        "lon": 37.6764449,
-        "tags": {
-            "camera:direction": "360",
-            "camera:mount": "wall",
-            "camera:type": "dome",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5249004969,
-        "lat": 55.7731746,
-        "lon": 37.6789698,
-        "tags": {
-            "camera:angle": "45",
-            "camera:direction": "45",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "2.5",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5249020009,
-        "lat": 55.7735044,
-        "lon": 37.6790598,
-        "tags": {
-            "camera:angle": "30",
-            "camera:direction": "225",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "entrance"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5249111965,
-        "lat": 55.7732098,
-        "lon": 37.6782946,
-        "tags": {
-            "camera:angle": "30",
-            "camera:direction": "100",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "entrance"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5249111966,
-        "lat": 55.7732193,
-        "lon": 37.6783021,
-        "tags": {
-            "camera:angle": "30",
-            "camera:direction": "135",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "entrance"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5249111967,
-        "lat": 55.7732212,
-        "lon": 37.6783015,
-        "tags": {
-            "camera:angle": "15",
-            "camera:direction": "0",
-            "camera:mount": "wall",
-            "camera:type": "fixed",
-            "height": "4",
-            "man_made": "surveillance",
-            "surveillance": "public",
-            "surveillance:type": "camera",
-            "surveillance:zone": "street"
-        },
-        "type": "node"
-    },
-    {
         "id": 5318447361,
         "lat": 55.7692459,
         "lon": 37.6922967,
         "tags": {
             "crossing": "traffic_signals",
             "highway": "crossing"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5576654591,
-        "lat": 55.7714588,
-        "lon": 37.6786141,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "tower:type": "communication"
         },
         "type": "node"
     },
@@ -4224,17 +3769,6 @@
         "tags": {
             "crossing": "uncontrolled",
             "highway": "crossing"
-        },
-        "type": "node"
-    },
-    {
-        "id": 5609868902,
-        "lat": 55.7598318,
-        "lon": 37.6829355,
-        "tags": {
-            "man_made": "tower",
-            "operator": "Tele2 и Мегафон",
-            "tower:type": "communication"
         },
         "type": "node"
     },
@@ -4389,18 +3923,6 @@
         "lon": 37.6852445,
         "tags": {
             "highway": "give_way"
-        },
-        "type": "node"
-    },
-    {
-        "id": 6603814986,
-        "lat": 55.771545,
-        "lon": 37.6834621,
-        "tags": {
-            "access": "yes",
-            "barrier": "planter",
-            "man_made": "planter",
-            "motor_vehicle": "no"
         },
         "type": "node"
     },
@@ -4618,17 +4140,6 @@
         "type": "node"
     },
     {
-        "id": 7738161540,
-        "lat": 55.7744595,
-        "lon": 37.6679684,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "tower:type": "communication"
-        },
-        "type": "node"
-    },
-    {
         "id": 7743184166,
         "lat": 55.759873,
         "lon": 37.6728869,
@@ -4649,55 +4160,11 @@
         "type": "node"
     },
     {
-        "id": 7757502489,
-        "lat": 55.7695329,
-        "lon": 37.6691003,
-        "tags": {
-            "man_made": "street_cabinet"
-        },
-        "type": "node"
-    },
-    {
-        "id": 7757502507,
-        "lat": 55.7692741,
-        "lon": 37.6686014,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "material": "steel",
-            "tower:construction": "freestanding",
-            "tower:type": "communication"
-        },
-        "type": "node"
-    },
-    {
         "id": 7757502511,
         "lat": 55.769056,
         "lon": 37.6675192,
         "tags": {
             "highway": "traffic_mirror"
-        },
-        "type": "node"
-    },
-    {
-        "id": 7783724823,
-        "lat": 55.7683588,
-        "lon": 37.6768659,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "tower:type": "communication"
-        },
-        "type": "node"
-    },
-    {
-        "id": 7783724831,
-        "lat": 55.7682182,
-        "lon": 37.6742033,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "tower:type": "communication"
         },
         "type": "node"
     },
@@ -5054,19 +4521,6 @@
         "type": "node"
     },
     {
-        "id": 9107622239,
-        "lat": 55.7668614,
-        "lon": 37.696723,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "material": "steel",
-            "tower:construction": "freestanding",
-            "tower:type": "communication"
-        },
-        "type": "node"
-    },
-    {
         "id": 9250737219,
         "lat": 55.7703743,
         "lon": 37.6846541,
@@ -5126,8 +4580,8 @@
     },
     {
         "id": 9504534002,
-        "lat": 55.7664082,
-        "lon": 37.6799036,
+        "lat": 55.7664227,
+        "lon": 37.6799004,
         "tags": {
             "railway": "tram_level_crossing"
         },
@@ -5330,15 +4784,6 @@
         "tags": {
             "crossing": "uncontrolled",
             "highway": "crossing"
-        },
-        "type": "node"
-    },
-    {
-        "id": 9849757571,
-        "lat": 55.7695426,
-        "lon": 37.683009,
-        "tags": {
-            "man_made": "chimney"
         },
         "type": "node"
     },
@@ -6228,15 +5673,6 @@
         "type": "node"
     },
     {
-        "id": 11874661666,
-        "lat": 55.7642237,
-        "lon": 37.6713788,
-        "tags": {
-            "man_made": "cross"
-        },
-        "type": "node"
-    },
-    {
         "id": 11971531463,
         "lat": 55.7750493,
         "lon": 37.6845453,
@@ -6416,28 +5852,6 @@
         "type": "node"
     },
     {
-        "id": 12745518248,
-        "lat": 55.7726616,
-        "lon": 37.6935756,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "tower:type": "communication"
-        },
-        "type": "node"
-    },
-    {
-        "id": 12745518250,
-        "lat": 55.7724633,
-        "lon": 37.6939895,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "tower:type": "communication"
-        },
-        "type": "node"
-    },
-    {
         "id": 12745540588,
         "lat": 55.7734859,
         "lon": 37.6914705,
@@ -6609,17 +6023,6 @@
         "type": "node"
     },
     {
-        "id": 12902915251,
-        "lat": 55.7588723,
-        "lon": 37.6846648,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "tower:type": "communication"
-        },
-        "type": "node"
-    },
-    {
         "id": 12909812992,
         "lat": 55.7583655,
         "lon": 37.6704004,
@@ -6668,17 +6071,6 @@
         "type": "node"
     },
     {
-        "id": 12909833543,
-        "lat": 55.7588753,
-        "lon": 37.6705707,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "tower:type": "communication"
-        },
-        "type": "node"
-    },
-    {
         "id": 12911508105,
         "lat": 55.7605999,
         "lon": 37.6840584,
@@ -6695,17 +6087,6 @@
         "tags": {
             "crossing": "traffic_signals",
             "highway": "crossing"
-        },
-        "type": "node"
-    },
-    {
-        "id": 12911511112,
-        "lat": 55.7680301,
-        "lon": 37.6889023,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "man_made": "mast",
-            "tower:type": "communication"
         },
         "type": "node"
     },
@@ -6845,15 +6226,6 @@
         "type": "node"
     },
     {
-        "id": 13316933420,
-        "lat": 55.7671064,
-        "lon": 37.672104,
-        "tags": {
-            "man_made": "charge_point"
-        },
-        "type": "node"
-    },
-    {
         "id": 13316933428,
         "lat": 55.7643489,
         "lon": 37.6715233,
@@ -6892,15 +6264,6 @@
             "crossing": "uncontrolled",
             "crossing:markings": "yes",
             "highway": "crossing"
-        },
-        "type": "node"
-    },
-    {
-        "id": 13328908963,
-        "lat": 55.774834,
-        "lon": 37.689294,
-        "tags": {
-            "man_made": "chimney"
         },
         "type": "node"
     },
@@ -6975,8 +6338,8 @@
     },
     {
         "id": 13725188934,
-        "lat": 55.7666067,
-        "lon": 37.6798656,
+        "lat": 55.7666853,
+        "lon": 37.6798499,
         "tags": {
             "name": "Денисовский переулок",
             "public_transport": "stop_position",
@@ -7084,8 +6447,8 @@
     },
     {
         "id": 13928463755,
-        "lat": 55.7664403,
-        "lon": 37.6769548,
+        "lat": 55.7664594,
+        "lon": 37.6769603,
         "tags": {
             "crossing": "uncontrolled",
             "highway": "crossing"
@@ -7180,15 +6543,6 @@
             "lamp:count": "2",
             "lamp_mount": "side",
             "support": "pole"
-        },
-        "type": "node"
-    },
-    {
-        "id": 14002643849,
-        "lat": 55.7747141,
-        "lon": 37.6769838,
-        "tags": {
-            "man_made": "ventilation_shaft"
         },
         "type": "node"
     },
@@ -7302,19 +6656,6 @@
         "type": "node"
     },
     {
-        "id": 14100940728,
-        "lat": 55.7658837,
-        "lon": 37.6703439,
-        "tags": {
-            "communication:mobile_phone": "yes",
-            "emergency": "siren",
-            "man_made": "mast",
-            "siren:purpose": "civil_defense",
-            "tower:type": "communication"
-        },
-        "type": "node"
-    },
-    {
         "id": 14100940731,
         "lat": 55.7657797,
         "lon": 37.6703046,
@@ -7332,32 +6673,6 @@
         "tags": {
             "crossing": "uncontrolled",
             "highway": "crossing"
-        },
-        "type": "node"
-    },
-    {
-        "id": 14100940735,
-        "lat": 55.7658195,
-        "lon": 37.670311,
-        "tags": {
-            "inlet": "grate",
-            "man_made": "manhole",
-            "manhole": "drain",
-            "material": "metal",
-            "shape": "rectangular"
-        },
-        "type": "node"
-    },
-    {
-        "id": 14105820914,
-        "lat": 55.7658739,
-        "lon": 37.6705061,
-        "tags": {
-            "inlet": "grate",
-            "man_made": "manhole",
-            "manhole": "drain",
-            "material": "metal",
-            "shape": "rectangular"
         },
         "type": "node"
     },
@@ -7531,17 +6846,6 @@
         "tags": {
             "highway": "street_lamp",
             "lamp_mount": "straight_mast"
-        },
-        "type": "node"
-    },
-    {
-        "id": 14279696369,
-        "lat": 55.7651744,
-        "lon": 37.6854899,
-        "tags": {
-            "location": "roof",
-            "man_made": "antenna",
-            "material": "metal"
         },
         "type": "node"
     },
@@ -8184,6 +7488,25 @@
         "type": "node"
     },
     {
+        "id": 14483238830,
+        "lat": 55.7668687,
+        "lon": 37.6769615,
+        "tags": {
+            "highway": "give_way"
+        },
+        "type": "node"
+    },
+    {
+        "id": 14483241915,
+        "lat": 55.7669869,
+        "lon": 37.6796441,
+        "tags": {
+            "direction": "forward",
+            "highway": "give_way"
+        },
+        "type": "node"
+    },
+    {
         "bounds": {
             "maxlat": 55.7591522,
             "maxlon": 37.6822024,
@@ -8687,8 +8010,8 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7669716,
-            "maxlon": 37.679815,
+            "maxlat": 55.7669889,
+            "maxlon": 37.6798103,
             "minlat": 55.7662962,
             "minlon": 37.6732677
         },
@@ -8738,28 +8061,44 @@
                 "lon": 37.6768615
             },
             {
-                "lat": 55.7669692,
+                "lat": 55.7669798,
                 "lon": 37.67699
             },
             {
-                "lat": 55.7669706,
-                "lon": 37.6771007
+                "lat": 55.7669863,
+                "lon": 37.677102
             },
             {
-                "lat": 55.7669692,
-                "lon": 37.6790426
+                "lat": 55.7669866,
+                "lon": 37.6773602
             },
             {
-                "lat": 55.7669716,
-                "lon": 37.6796967
+                "lat": 55.7669871,
+                "lon": 37.6777506
             },
             {
-                "lat": 55.766971,
-                "lon": 37.679791
+                "lat": 55.7669881,
+                "lon": 37.6784318
             },
             {
-                "lat": 55.7669711,
-                "lon": 37.679815
+                "lat": 55.7669889,
+                "lon": 37.6790411
+            },
+            {
+                "lat": 55.7669869,
+                "lon": 37.6796441
+            },
+            {
+                "lat": 55.7669868,
+                "lon": 37.6796925
+            },
+            {
+                "lat": 55.7669865,
+                "lon": 37.6797898
+            },
+            {
+                "lat": 55.7669863,
+                "lon": 37.6798103
             }
         ],
         "id": 23426988,
@@ -8777,7 +8116,11 @@
             3150279224,
             271879845,
             3150279225,
+            14483241916,
+            14483238836,
+            14483238842,
             9504533980,
+            14483241915,
             3011922652,
             2360708060,
             271879826
@@ -11165,7 +10508,7 @@
         "bounds": {
             "maxlat": 55.7684563,
             "maxlon": 37.6770024,
-            "minlat": 55.7669692,
+            "minlat": 55.7669798,
             "minlon": 37.6769705
         },
         "geometry": [
@@ -11190,7 +10533,7 @@
                 "lon": 37.6770024
             },
             {
-                "lat": 55.7669692,
+                "lat": 55.7669798,
                 "lon": 37.67699
             }
         ],
@@ -13132,43 +12475,55 @@
     },
     {
         "bounds": {
-            "maxlat": 55.766442,
-            "maxlon": 37.6799339,
-            "minlat": 55.7664079,
-            "minlon": 37.6768119
+            "maxlat": 55.7664612,
+            "maxlon": 37.6799316,
+            "minlat": 55.7664223,
+            "minlon": 37.6768186
         },
         "geometry": [
             {
-                "lat": 55.7664079,
-                "lon": 37.6799339
+                "lat": 55.7664223,
+                "lon": 37.6799316
             },
             {
-                "lat": 55.7664082,
-                "lon": 37.6799036
+                "lat": 55.7664227,
+                "lon": 37.6799004
             },
             {
-                "lat": 55.7664106,
-                "lon": 37.6798034
-            },
-            {
-                "lat": 55.7664165,
-                "lon": 37.6790977
-            },
-            {
-                "lat": 55.7664222,
-                "lon": 37.6784654
+                "lat": 55.7664239,
+                "lon": 37.6798011
             },
             {
                 "lat": 55.7664327,
-                "lon": 37.6775824
+                "lon": 37.6790983
             },
             {
-                "lat": 55.7664403,
-                "lon": 37.6769548
+                "lat": 55.766433,
+                "lon": 37.6790678
             },
             {
-                "lat": 55.766442,
-                "lon": 37.6768119
+                "lat": 55.7664402,
+                "lon": 37.6784987
+            },
+            {
+                "lat": 55.7664406,
+                "lon": 37.6784661
+            },
+            {
+                "lat": 55.7664516,
+                "lon": 37.6775831
+            },
+            {
+                "lat": 55.7664561,
+                "lon": 37.6772272
+            },
+            {
+                "lat": 55.7664594,
+                "lon": 37.6769603
+            },
+            {
+                "lat": 55.7664612,
+                "lon": 37.6768186
             }
         ],
         "id": 30471591,
@@ -13177,14 +12532,18 @@
             9504534002,
             3011922651,
             10230257250,
+            14483238888,
+            14483238895,
             9526600846,
             13928528714,
+            14483241901,
             13928463755,
-            336204792
+            14483241902
         ],
         "tags": {
             "highway": "residential",
             "lanes": "1",
+            "maxspeed": "40",
             "name": "Гарднеровский переулок",
             "name:uk": "Гарднерівський провулок",
             "oneway": "yes",
@@ -18852,16 +18211,16 @@
                 "lon": 37.6799413
             },
             {
-                "lat": 55.7664079,
-                "lon": 37.6799339
+                "lat": 55.7664223,
+                "lon": 37.6799316
             },
             {
                 "lat": 55.7666933,
                 "lon": 37.6798761
             },
             {
-                "lat": 55.7669711,
-                "lon": 37.679815
+                "lat": 55.7669863,
+                "lon": 37.6798103
             },
             {
                 "lat": 55.7671535,
@@ -42528,7 +41887,7 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7669692,
+            "maxlat": 55.7669798,
             "maxlon": 37.67699,
             "minlat": 55.7658059,
             "minlon": 37.6765758
@@ -42543,19 +41902,27 @@
                 "lon": 37.6766636
             },
             {
-                "lat": 55.766442,
-                "lon": 37.6768119
-            },
-            {
                 "lat": 55.7664491,
                 "lon": 37.6768144
             },
             {
-                "lat": 55.7669038,
-                "lon": 37.676974
+                "lat": 55.7664612,
+                "lon": 37.6768186
             },
             {
-                "lat": 55.7669692,
+                "lat": 55.7668267,
+                "lon": 37.6769469
+            },
+            {
+                "lat": 55.7668687,
+                "lon": 37.6769615
+            },
+            {
+                "lat": 55.7669043,
+                "lon": 37.6769739
+            },
+            {
+                "lat": 55.7669798,
                 "lon": 37.67699
             }
         ],
@@ -42563,8 +41930,10 @@
         "nodes": [
             304550498,
             11906966413,
-            336204792,
             11906966402,
+            14483241902,
+            14483241914,
+            14483238830,
             3150279218,
             271879845
         ],
@@ -66095,47 +65464,62 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7666058,
-            "maxlon": 37.6784287,
-            "minlat": 55.7664785,
-            "minlon": 37.678149
+            "maxlat": 55.7666012,
+            "maxlon": 37.6784433,
+            "minlat": 55.7664862,
+            "minlon": 37.6781278
         },
         "geometry": [
             {
-                "lat": 55.7666058,
-                "lon": 37.6781516
+                "lat": 55.7666012,
+                "lon": 37.6781296
             },
             {
-                "lat": 55.7665066,
-                "lon": 37.6781495
+                "lat": 55.7664877,
+                "lon": 37.6781278
             },
             {
-                "lat": 55.7664803,
-                "lon": 37.678149
+                "lat": 55.7664862,
+                "lon": 37.678416
             },
             {
-                "lat": 55.7664785,
-                "lon": 37.6784261
+                "lat": 55.7665309,
+                "lon": 37.6784167
             },
             {
-                "lat": 55.7666039,
-                "lon": 37.6784287
+                "lat": 55.7665308,
+                "lon": 37.678443
             },
             {
-                "lat": 55.766605,
-                "lon": 37.6782683
+                "lat": 55.7665519,
+                "lon": 37.6784433
             },
             {
-                "lat": 55.7666058,
-                "lon": 37.6781516
+                "lat": 55.766552,
+                "lon": 37.6784174
+            },
+            {
+                "lat": 55.7665998,
+                "lon": 37.6784181
+            },
+            {
+                "lat": 55.7666004,
+                "lon": 37.6782811
+            },
+            {
+                "lat": 55.7666012,
+                "lon": 37.6781296
             }
         ],
         "id": 131175172,
         "nodes": [
             1444247821,
-            1444247817,
             1444247813,
             1444247812,
+            14483241930,
+            14483241929,
+            14483241928,
+            14483241931,
             1444247819,
             1444247820,
             1444247821
@@ -66156,63 +65540,98 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7669085,
-            "maxlon": 37.6781516,
-            "minlat": 55.7665066,
-            "minlon": 37.6771953
+            "maxlat": 55.7669096,
+            "maxlon": 37.6781296,
+            "minlat": 55.7664877,
+            "minlon": 37.6770982
         },
         "geometry": [
             {
-                "lat": 55.7666058,
-                "lon": 37.6781516
+                "lat": 55.7666012,
+                "lon": 37.6781296
             },
             {
-                "lat": 55.7665066,
-                "lon": 37.6781495
+                "lat": 55.7664877,
+                "lon": 37.6781278
             },
             {
-                "lat": 55.7665128,
-                "lon": 37.6771953
+                "lat": 55.7664997,
+                "lon": 37.6772274
+            },
+            {
+                "lat": 55.7665015,
+                "lon": 37.6770982
+            },
+            {
+                "lat": 55.7666034,
+                "lon": 37.6771315
             },
             {
                 "lat": 55.766632,
                 "lon": 37.6771978
             },
             {
-                "lat": 55.766628,
-                "lon": 37.6778136
+                "lat": 55.7666318,
+                "lon": 37.6772314
             },
             {
-                "lat": 55.7669085,
+                "lat": 55.7666315,
+                "lon": 37.6772676
+            },
+            {
+                "lat": 55.7666651,
+                "lon": 37.6772683
+            },
+            {
+                "lat": 55.7666619,
+                "lon": 37.6777672
+            },
+            {
+                "lat": 55.7666096,
+                "lon": 37.6777662
+            },
+            {
+                "lat": 55.7666093,
+                "lon": 37.6778133
+            },
+            {
+                "lat": 55.7669096,
                 "lon": 37.6778194
             },
             {
-                "lat": 55.7669066,
-                "lon": 37.6781176
+                "lat": 55.7669087,
+                "lon": 37.6781174
             },
             {
                 "lat": 55.7668403,
-                "lon": 37.6781162
+                "lon": 37.6781164
             },
             {
                 "lat": 55.7668404,
-                "lon": 37.6780907
+                "lon": 37.6780908
             },
             {
-                "lat": 55.7666062,
-                "lon": 37.6780859
+                "lat": 55.7666014,
+                "lon": 37.6780871
             },
             {
-                "lat": 55.7666058,
-                "lon": 37.6781516
+                "lat": 55.7666012,
+                "lon": 37.6781296
             }
         ],
         "id": 131175173,
         "nodes": [
             1444247821,
-            1444247817,
-            1444247818,
+            1444247813,
+            14483241904,
+            1444247814,
+            14483241927,
             1444247824,
+            14483241905,
+            14483241924,
+            14483241923,
+            14483241926,
+            14483241925,
             1444247823,
             5240078592,
             5240078576,
@@ -66224,7 +65643,7 @@
         "tags": {
             "addr:housenumber": "30 с1",
             "addr:street": "Денисовский переулок",
-            "building": "yes",
+            "building": "commercial",
             "building:levels": "3"
         },
         "type": "way"
@@ -66763,15 +66182,15 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7669094,
-            "maxlon": 37.6772765,
-            "minlat": 55.7664811,
-            "minlon": 37.6769288
+            "maxlat": 55.7669111,
+            "maxlon": 37.6772878,
+            "minlat": 55.7665015,
+            "minlon": 37.6769368
         },
         "geometry": [
             {
-                "lat": 55.7669094,
-                "lon": 37.6772765
+                "lat": 55.7669092,
+                "lon": 37.6772878
             },
             {
                 "lat": 55.7668028,
@@ -66782,24 +66201,24 @@
                 "lon": 37.6771978
             },
             {
-                "lat": 55.7665128,
-                "lon": 37.6771953
+                "lat": 55.7666034,
+                "lon": 37.6771315
             },
             {
-                "lat": 55.7664811,
-                "lon": 37.6771746
+                "lat": 55.7665015,
+                "lon": 37.6770982
             },
             {
-                "lat": 55.7664946,
-                "lon": 37.6769288
+                "lat": 55.7665172,
+                "lon": 37.6769368
             },
             {
-                "lat": 55.7669094,
-                "lon": 37.6770427
+                "lat": 55.7669111,
+                "lon": 37.6770561
             },
             {
-                "lat": 55.7669094,
-                "lon": 37.6772765
+                "lat": 55.7669092,
+                "lon": 37.6772878
             }
         ],
         "id": 131175190,
@@ -66807,7 +66226,7 @@
             1444247832,
             1444247829,
             1444247824,
-            1444247818,
+            14483241927,
             1444247814,
             1444247815,
             1444247831,
@@ -67069,31 +66488,39 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7666896,
-            "maxlon": 37.6794059,
-            "minlat": 55.7664689,
-            "minlon": 37.6791464
+            "maxlat": 55.7666932,
+            "maxlon": 37.6794017,
+            "minlat": 55.7664804,
+            "minlon": 37.6791137
         },
         "geometry": [
             {
-                "lat": 55.7666859,
-                "lon": 37.6791464
+                "lat": 55.7666932,
+                "lon": 37.6791171
             },
             {
-                "lat": 55.7664689,
-                "lon": 37.6791566
+                "lat": 55.7664818,
+                "lon": 37.6791137
             },
             {
-                "lat": 55.7664726,
-                "lon": 37.6794059
+                "lat": 55.7664804,
+                "lon": 37.6794006
             },
             {
-                "lat": 55.7666896,
-                "lon": 37.6793957
+                "lat": 55.7665443,
+                "lon": 37.6794017
             },
             {
-                "lat": 55.7666859,
-                "lon": 37.6791464
+                "lat": 55.7665445,
+                "lon": 37.6793466
+            },
+            {
+                "lat": 55.7666921,
+                "lon": 37.679349
+            },
+            {
+                "lat": 55.7666932,
+                "lon": 37.6791171
             }
         ],
         "id": 131175197,
@@ -67101,6 +66528,8 @@
             1444247826,
             1444247810,
             1444247811,
+            14483241947,
+            14483241948,
             1444247827,
             1444247826
         ],
@@ -78630,84 +78059,6 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7696806,
-            "maxlon": 37.6924825,
-            "minlat": 55.7693066,
-            "minlon": 37.6918266
-        },
-        "geometry": [
-            {
-                "lat": 55.7695279,
-                "lon": 37.6918266
-            },
-            {
-                "lat": 55.7693066,
-                "lon": 37.6921828
-            },
-            {
-                "lat": 55.7693205,
-                "lon": 37.6922101
-            },
-            {
-                "lat": 55.7693974,
-                "lon": 37.6923609
-            },
-            {
-                "lat": 55.7694477,
-                "lon": 37.6924598
-            },
-            {
-                "lat": 55.7694593,
-                "lon": 37.6924825
-            },
-            {
-                "lat": 55.7696806,
-                "lon": 37.6921263
-            },
-            {
-                "lat": 55.7696696,
-                "lon": 37.6921047
-            },
-            {
-                "lat": 55.7696078,
-                "lon": 37.6919834
-            },
-            {
-                "lat": 55.7695412,
-                "lon": 37.6918526
-            },
-            {
-                "lat": 55.7695279,
-                "lon": 37.6918266
-            }
-        ],
-        "id": 160151800,
-        "nodes": [
-            1722219975,
-            1722219960,
-            2989473657,
-            1273174466,
-            2989473659,
-            1722219971,
-            1722219977,
-            3152439021,
-            1273174452,
-            2989473662,
-            1722219975
-        ],
-        "tags": {
-            "bridge:structure": "humpback",
-            "layer": "1",
-            "man_made": "bridge",
-            "name": "Госпитальный мост",
-            "name:ru": "Госпитальный мост",
-            "wikidata": "Q4146383",
-            "wikipedia": "ru:Госпитальный мост"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
             "maxlat": 55.7598111,
             "maxlon": 37.6849344,
             "minlat": 55.7590512,
@@ -87088,63 +86439,6 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7672848,
-            "maxlon": 37.6690501,
-            "minlat": 55.7668062,
-            "minlon": 37.6684646
-        },
-        "geometry": [
-            {
-                "lat": 55.7668062,
-                "lon": 37.668491
-            },
-            {
-                "lat": 55.766881,
-                "lon": 37.6684646
-            },
-            {
-                "lat": 55.7669018,
-                "lon": 37.6684664
-            },
-            {
-                "lat": 55.7669209,
-                "lon": 37.6684868
-            },
-            {
-                "lat": 55.7669295,
-                "lon": 37.6685027
-            },
-            {
-                "lat": 55.767128,
-                "lon": 37.6688713
-            },
-            {
-                "lat": 55.7671596,
-                "lon": 37.6688176
-            },
-            {
-                "lat": 55.7672848,
-                "lon": 37.6690501
-            }
-        ],
-        "id": 178154890,
-        "nodes": [
-            1885291534,
-            1885291548,
-            1885291554,
-            1885291559,
-            1885291561,
-            1885291752,
-            1885291781,
-            1885291888
-        ],
-        "tags": {
-            "man_made": "pipeline"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
             "maxlat": 55.7654128,
             "maxlon": 37.6664948,
             "minlat": 55.765351,
@@ -94041,16 +93335,16 @@
                 "lon": 37.6797567
             },
             {
-                "lat": 55.766971,
-                "lon": 37.679791
+                "lat": 55.7669865,
+                "lon": 37.6797898
             },
             {
-                "lat": 55.7666067,
-                "lon": 37.6798656
+                "lat": 55.7666853,
+                "lon": 37.6798499
             },
             {
-                "lat": 55.7664082,
-                "lon": 37.6799036
+                "lat": 55.7664227,
+                "lon": 37.6799004
             },
             {
                 "lat": 55.7663804,
@@ -105158,75 +104452,100 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7669373,
-            "maxlon": 37.6797975,
-            "minlat": 55.766437,
-            "minlon": 37.6769003
+            "maxlat": 55.7669338,
+            "maxlon": 37.6797941,
+            "minlat": 55.7664676,
+            "minlon": 37.6769217
         },
         "geometry": [
             {
-                "lat": 55.7664501,
-                "lon": 37.6797975
+                "lat": 55.7664676,
+                "lon": 37.6797941
             },
             {
-                "lat": 55.766437,
-                "lon": 37.6797292
+                "lat": 55.7664705,
+                "lon": 37.6794616
             },
             {
-                "lat": 55.7664661,
-                "lon": 37.6769612
+                "lat": 55.7664739,
+                "lon": 37.6790684
             },
             {
-                "lat": 55.7664662,
-                "lon": 37.6769456
+                "lat": 55.7664788,
+                "lon": 37.6784993
             },
             {
-                "lat": 55.7664688,
-                "lon": 37.6769261
+                "lat": 55.7664897,
+                "lon": 37.6772274
             },
             {
-                "lat": 55.7664758,
-                "lon": 37.6769103
+                "lat": 55.7664907,
+                "lon": 37.6771094
             },
             {
-                "lat": 55.7664859,
-                "lon": 37.6769011
+                "lat": 55.7665005,
+                "lon": 37.6769712
             },
             {
-                "lat": 55.7664972,
-                "lon": 37.6769003
+                "lat": 55.7665056,
+                "lon": 37.6769307
             },
             {
-                "lat": 55.7669061,
-                "lon": 37.6770282
+                "lat": 55.7665081,
+                "lon": 37.6769252
             },
             {
-                "lat": 55.7669347,
-                "lon": 37.6770897
+                "lat": 55.7665116,
+                "lon": 37.676922
             },
             {
-                "lat": 55.7669373,
-                "lon": 37.6797021
+                "lat": 55.7665155,
+                "lon": 37.6769217
             },
             {
-                "lat": 55.7664501,
-                "lon": 37.6797975
+                "lat": 55.7669072,
+                "lon": 37.6770409
+            },
+            {
+                "lat": 55.7669206,
+                "lon": 37.6770537
+            },
+            {
+                "lat": 55.7669338,
+                "lon": 37.6770878
+            },
+            {
+                "lat": 55.7669314,
+                "lon": 37.6777494
+            },
+            {
+                "lat": 55.766929,
+                "lon": 37.678431
+            },
+            {
+                "lat": 55.7669244,
+                "lon": 37.6797047
             }
         ],
         "id": 309473793,
         "nodes": [
             10230257262,
-            13928463757,
+            14483238881,
+            14483238829,
+            14483238894,
+            14483241903,
+            14483241912,
             13928528766,
-            13928528771,
             13928528770,
             10230257263,
             13928528769,
             13928528768,
             10230257264,
+            14483241918,
             10230257265,
-            10230257266,
-            10230257262
+            14483238837,
+            14483238843,
+            10230257266
         ],
         "tags": {
             "footway": "sidewalk",
@@ -125402,35 +124721,6 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7621933,
-            "maxlon": 37.69033,
-            "minlat": 55.7621209,
-            "minlon": 37.6902495
-        },
-        "geometry": [
-            {
-                "lat": 55.7621209,
-                "lon": 37.6902495
-            },
-            {
-                "lat": 55.7621933,
-                "lon": 37.69033
-            }
-        ],
-        "id": 460179222,
-        "nodes": [
-            4558557450,
-            4558557449
-        ],
-        "tags": {
-            "location": "overground",
-            "man_made": "pipeline",
-            "substance": "water"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
             "maxlat": 55.7629433,
             "maxlon": 37.693164,
             "minlat": 55.7626038,
@@ -131868,35 +131158,6 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7624491,
-            "maxlon": 37.6799846,
-            "minlat": 55.7624247,
-            "minlon": 37.6797267
-        },
-        "geometry": [
-            {
-                "lat": 55.7624247,
-                "lon": 37.6799846
-            },
-            {
-                "lat": 55.7624491,
-                "lon": 37.6797267
-            }
-        ],
-        "id": 481075438,
-        "nodes": [
-            4740186330,
-            4740186329
-        ],
-        "tags": {
-            "layer": "1",
-            "location": "overhead",
-            "man_made": "pipeline"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
             "maxlat": 55.7614087,
             "maxlon": 37.6801058,
             "minlat": 55.7611244,
@@ -132603,124 +131864,6 @@
         "tags": {
             "highway": "service",
             "surface": "asphalt"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7625903,
-            "maxlon": 37.6863629,
-            "minlat": 55.7617642,
-            "minlon": 37.6843836
-        },
-        "geometry": [
-            {
-                "lat": 55.7617642,
-                "lon": 37.6861548
-            },
-            {
-                "lat": 55.7617742,
-                "lon": 37.6861664
-            },
-            {
-                "lat": 55.7618151,
-                "lon": 37.6862135
-            },
-            {
-                "lat": 55.761847,
-                "lon": 37.6862502
-            },
-            {
-                "lat": 55.7618586,
-                "lon": 37.6862635
-            },
-            {
-                "lat": 55.761871,
-                "lon": 37.6862778
-            },
-            {
-                "lat": 55.7619024,
-                "lon": 37.6863139
-            },
-            {
-                "lat": 55.7619333,
-                "lon": 37.6863494
-            },
-            {
-                "lat": 55.761945,
-                "lon": 37.6863629
-            },
-            {
-                "lat": 55.7625903,
-                "lon": 37.6845917
-            },
-            {
-                "lat": 55.7625785,
-                "lon": 37.6845782
-            },
-            {
-                "lat": 55.7625477,
-                "lon": 37.6845427
-            },
-            {
-                "lat": 55.7625092,
-                "lon": 37.6844984
-            },
-            {
-                "lat": 55.7624964,
-                "lon": 37.6844837
-            },
-            {
-                "lat": 55.7624846,
-                "lon": 37.6844701
-            },
-            {
-                "lat": 55.7624604,
-                "lon": 37.6844423
-            },
-            {
-                "lat": 55.7624195,
-                "lon": 37.6843952
-            },
-            {
-                "lat": 55.7624094,
-                "lon": 37.6843836
-            },
-            {
-                "lat": 55.7617642,
-                "lon": 37.6861548
-            }
-        ],
-        "id": 486562967,
-        "nodes": [
-            4791561954,
-            2989466810,
-            301358639,
-            1507754847,
-            14423429059,
-            1507754850,
-            250728696,
-            2989466816,
-            4791561953,
-            4791561952,
-            2989466820,
-            885938303,
-            2360761255,
-            14423429060,
-            2360761253,
-            885938312,
-            2989466818,
-            4791561951,
-            4791561954
-        ],
-        "tags": {
-            "bridge:structure": "arch",
-            "layer": "1",
-            "man_made": "bridge",
-            "name": "Лефортовский мост",
-            "start_date": "1777",
-            "wikidata": "Q4260386",
-            "wikipedia": "ru:Лефортовский мост"
         },
         "type": "way"
     },
@@ -136055,63 +135198,6 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7592169,
-            "maxlon": 37.6782555,
-            "minlat": 55.7589756,
-            "minlon": 37.6781707
-        },
-        "geometry": [
-            {
-                "lat": 55.7592162,
-                "lon": 37.6782183
-            },
-            {
-                "lat": 55.7592153,
-                "lon": 37.6782555
-            },
-            {
-                "lat": 55.7589756,
-                "lon": 37.6782365
-            },
-            {
-                "lat": 55.7589765,
-                "lon": 37.6781993
-            },
-            {
-                "lat": 55.7589772,
-                "lon": 37.6781707
-            },
-            {
-                "lat": 55.7592169,
-                "lon": 37.6781897
-            },
-            {
-                "lat": 55.7592162,
-                "lon": 37.6782183
-            }
-        ],
-        "id": 538142200,
-        "nodes": [
-            4331542639,
-            5209570348,
-            5209570347,
-            4331542636,
-            5209570346,
-            5209570345,
-            4331542639
-        ],
-        "tags": {
-            "bridge:structure": "humpback",
-            "layer": "1",
-            "man_made": "bridge",
-            "name": "Салтыковский мост",
-            "wikidata": "Q4406080",
-            "wikipedia": "ru:Салтыковский мост"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
             "maxlat": 55.7757979,
             "maxlon": 37.6767993,
             "minlat": 55.7756981,
@@ -136372,49 +135458,59 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7669066,
-            "maxlon": 37.6782745,
-            "minlat": 55.766605,
-            "minlon": 37.6780859
+            "maxlat": 55.7669087,
+            "maxlon": 37.6782858,
+            "minlat": 55.7666004,
+            "minlon": 37.6780871
         },
         "geometry": [
             {
-                "lat": 55.7669066,
-                "lon": 37.6781176
+                "lat": 55.7669087,
+                "lon": 37.6781174
             },
             {
-                "lat": 55.7669056,
-                "lon": 37.6782745
+                "lat": 55.7669083,
+                "lon": 37.6781984
             },
             {
-                "lat": 55.766605,
-                "lon": 37.6782683
+                "lat": 55.7669079,
+                "lon": 37.6782858
             },
             {
-                "lat": 55.7666058,
-                "lon": 37.6781516
+                "lat": 55.766643,
+                "lon": 37.6782817
             },
             {
-                "lat": 55.7666062,
-                "lon": 37.6780859
+                "lat": 55.7666004,
+                "lon": 37.6782811
+            },
+            {
+                "lat": 55.7666012,
+                "lon": 37.6781296
+            },
+            {
+                "lat": 55.7666014,
+                "lon": 37.6780871
             },
             {
                 "lat": 55.7668404,
-                "lon": 37.6780907
+                "lon": 37.6780908
             },
             {
                 "lat": 55.7668403,
-                "lon": 37.6781162
+                "lon": 37.6781164
             },
             {
-                "lat": 55.7669066,
-                "lon": 37.6781176
+                "lat": 55.7669087,
+                "lon": 37.6781174
             }
         ],
         "id": 541958498,
         "nodes": [
             5240078576,
+            14483238838,
             1444247830,
+            14483238841,
             1444247820,
             1444247821,
             5240078579,
@@ -136437,39 +135533,39 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7669101,
-            "maxlon": 37.6776992,
-            "minlat": 55.7667958,
-            "minlon": 37.6774134
+            "maxlat": 55.7669105,
+            "maxlon": 37.677697,
+            "minlat": 55.7668025,
+            "minlon": 37.6774141
         },
         "geometry": [
             {
-                "lat": 55.7669095,
-                "lon": 37.6774134
+                "lat": 55.7669103,
+                "lon": 37.6774141
             },
             {
-                "lat": 55.7669101,
-                "lon": 37.6776986
+                "lat": 55.7669105,
+                "lon": 37.6776968
             },
             {
-                "lat": 55.7668216,
-                "lon": 37.6776992
+                "lat": 55.7668335,
+                "lon": 37.677697
             },
             {
-                "lat": 55.7668214,
+                "lat": 55.7668334,
                 "lon": 37.6776351
             },
             {
-                "lat": 55.7667963,
-                "lon": 37.6776353
+                "lat": 55.7668027,
+                "lon": 37.6776352
             },
             {
-                "lat": 55.7667958,
-                "lon": 37.6774142
+                "lat": 55.7668025,
+                "lon": 37.6774145
             },
             {
-                "lat": 55.7669095,
-                "lon": 37.6774134
+                "lat": 55.7669103,
+                "lon": 37.6774141
             }
         ],
         "id": 541958499,
@@ -136485,37 +135581,42 @@
         "tags": {
             "addr:housenumber": "30 с2",
             "addr:street": "Денисовский переулок",
-            "building": "yes"
+            "building": "commercial",
+            "building:levels": "2"
         },
         "type": "way"
     },
     {
         "bounds": {
-            "maxlat": 55.7669094,
-            "maxlon": 37.6774123,
-            "minlat": 55.766748,
+            "maxlat": 55.7669103,
+            "maxlon": 37.6774145,
+            "minlat": 55.7667594,
             "minlon": 37.6772511
         },
         "geometry": [
             {
-                "lat": 55.7669091,
-                "lon": 37.6774111
+                "lat": 55.7669103,
+                "lon": 37.6774141
             },
             {
-                "lat": 55.766748,
-                "lon": 37.6774123
+                "lat": 55.7668025,
+                "lon": 37.6774145
             },
             {
-                "lat": 55.7667484,
-                "lon": 37.6773344
+                "lat": 55.7667594,
+                "lon": 37.6774125
             },
             {
-                "lat": 55.7667686,
-                "lon": 37.6773347
+                "lat": 55.7667598,
+                "lon": 37.6773346
             },
             {
-                "lat": 55.7667688,
-                "lon": 37.6772832
+                "lat": 55.766782,
+                "lon": 37.6773349
+            },
+            {
+                "lat": 55.7667822,
+                "lon": 37.6772834
             },
             {
                 "lat": 55.7668026,
@@ -136526,17 +135627,18 @@
                 "lon": 37.6772511
             },
             {
-                "lat": 55.7669094,
-                "lon": 37.6772765
+                "lat": 55.7669092,
+                "lon": 37.6772878
             },
             {
-                "lat": 55.7669091,
-                "lon": 37.6774111
+                "lat": 55.7669103,
+                "lon": 37.6774141
             }
         ],
         "id": 541958500,
         "nodes": [
-            9950027267,
+            5240078591,
+            5240078585,
             5240078589,
             5240078586,
             5240078587,
@@ -136544,7 +135646,7 @@
             5240078590,
             1444247829,
             1444247832,
-            9950027267
+            5240078591
         ],
         "tags": {
             "addr:housenumber": "30 с3",
@@ -157494,33 +156596,6 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7665691,
-            "maxlon": 37.6880832,
-            "minlat": 55.7665117,
-            "minlon": 37.6880317
-        },
-        "geometry": [
-            {
-                "lat": 55.7665691,
-                "lon": 37.6880832
-            },
-            {
-                "lat": 55.7665117,
-                "lon": 37.6880317
-            }
-        ],
-        "id": 956541888,
-        "nodes": [
-            8852590286,
-            8852590285
-        ],
-        "tags": {
-            "man_made": "pier"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
             "maxlat": 55.7664849,
             "maxlon": 37.6880448,
             "minlat": 55.7664645,
@@ -158066,38 +157141,6 @@
             "highway": "footway",
             "lit": "yes",
             "surface": "asphalt"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7589159,
-            "maxlon": 37.6712721,
-            "minlat": 55.7587619,
-            "minlon": 37.6710135
-        },
-        "geometry": [
-            {
-                "lat": 55.7587619,
-                "lon": 37.6710135
-            },
-            {
-                "lat": 55.7588431,
-                "lon": 37.67115
-            },
-            {
-                "lat": 55.7589159,
-                "lon": 37.6712721
-            }
-        ],
-        "id": 956541895,
-        "nodes": [
-            266723286,
-            11966131267,
-            266723287
-        ],
-        "tags": {
-            "man_made": "pier"
         },
         "type": "way"
     },
@@ -161201,8 +160244,8 @@
     {
         "bounds": {
             "maxlat": 55.7672436,
-            "maxlon": 37.6790426,
-            "minlat": 55.7669692,
+            "maxlon": 37.6790411,
+            "minlat": 55.7669889,
             "minlon": 37.6790211
         },
         "geometry": [
@@ -161211,12 +160254,12 @@
                 "lon": 37.6790211
             },
             {
-                "lat": 55.7670177,
-                "lon": 37.6790388
+                "lat": 55.7670229,
+                "lon": 37.6790384
             },
             {
-                "lat": 55.7669692,
-                "lon": 37.6790426
+                "lat": 55.7669889,
+                "lon": 37.6790411
             }
         ],
         "id": 1031132024,
@@ -161727,35 +160770,35 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7665616,
-            "maxlon": 37.6787173,
-            "minlat": 55.7664755,
-            "minlon": 37.6785384
+            "maxlat": 55.7665627,
+            "maxlon": 37.6787217,
+            "minlat": 55.7664849,
+            "minlon": 37.6785639
         },
         "geometry": [
             {
-                "lat": 55.7665585,
-                "lon": 37.6787173
+                "lat": 55.7665607,
+                "lon": 37.6787217
             },
             {
-                "lat": 55.7664755,
-                "lon": 37.6787127
+                "lat": 55.7664849,
+                "lon": 37.6787186
             },
             {
-                "lat": 55.7664786,
-                "lon": 37.6785384
+                "lat": 55.7664868,
+                "lon": 37.6785639
             },
             {
-                "lat": 55.7665616,
-                "lon": 37.678543
+                "lat": 55.7665627,
+                "lon": 37.6785669
             },
             {
-                "lat": 55.7665593,
-                "lon": 37.6786722
+                "lat": 55.7665618,
+                "lon": 37.6786395
             },
             {
-                "lat": 55.7665585,
-                "lon": 37.6787173
+                "lat": 55.7665607,
+                "lon": 37.6787217
             }
         ],
         "id": 1034107315,
@@ -161783,7 +160826,7 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7664327,
+            "maxlat": 55.7664516,
             "maxlon": 37.6783781,
             "minlat": 55.7659191,
             "minlon": 37.6771456
@@ -161834,8 +160877,8 @@
                 "lon": 37.6775811
             },
             {
-                "lat": 55.7664327,
-                "lon": 37.6775824
+                "lat": 55.7664516,
+                "lon": 37.6775831
             }
         ],
         "id": 1034107316,
@@ -161862,7 +160905,7 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7664222,
+            "maxlat": 55.7664406,
             "maxlon": 37.678549,
             "minlat": 55.7656172,
             "minlon": 37.6783328
@@ -161909,8 +160952,8 @@
                 "lon": 37.6784719
             },
             {
-                "lat": 55.7664222,
-                "lon": 37.6784654
+                "lat": 55.7664406,
+                "lon": 37.6784661
             }
         ],
         "id": 1034107317,
@@ -164710,53 +163753,6 @@
         "tags": {
             "highway": "footway",
             "surface": "asphalt"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7704034,
-            "maxlon": 37.674342,
-            "minlat": 55.7692134,
-            "minlon": 37.6728822
-        },
-        "geometry": [
-            {
-                "lat": 55.7704034,
-                "lon": 37.6728822
-            },
-            {
-                "lat": 55.7702344,
-                "lon": 37.6731706
-            },
-            {
-                "lat": 55.7699372,
-                "lon": 37.6733167
-            },
-            {
-                "lat": 55.7698089,
-                "lon": 37.6735072
-            },
-            {
-                "lat": 55.7692134,
-                "lon": 37.6738744
-            },
-            {
-                "lat": 55.7693042,
-                "lon": 37.674342
-            }
-        ],
-        "id": 1056359674,
-        "nodes": [
-            9706543733,
-            9706543734,
-            9706543726,
-            9706543727,
-            9706543728,
-            9706543735
-        ],
-        "tags": {
-            "man_made": "embankment"
         },
         "type": "way"
     },
@@ -171386,19 +170382,19 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7669061,
-            "maxlon": 37.6770282,
+            "maxlat": 55.7669072,
+            "maxlon": 37.6770409,
             "minlat": 55.7668984,
             "minlon": 37.6768423
         },
         "geometry": [
             {
-                "lat": 55.7669061,
-                "lon": 37.6770282
+                "lat": 55.7669072,
+                "lon": 37.6770409
             },
             {
-                "lat": 55.7669038,
-                "lon": 37.676974
+                "lat": 55.7669043,
+                "lon": 37.6769739
             },
             {
                 "lat": 55.7668984,
@@ -171420,23 +170416,23 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7670041,
-            "maxlon": 37.6771111,
-            "minlat": 55.7669347,
-            "minlon": 37.6770897
+            "maxlat": 55.7670184,
+            "maxlon": 37.6771098,
+            "minlat": 55.7669338,
+            "minlon": 37.6770878
         },
         "geometry": [
             {
-                "lat": 55.7670041,
-                "lon": 37.6771111
+                "lat": 55.7670184,
+                "lon": 37.6771098
             },
             {
-                "lat": 55.7669706,
-                "lon": 37.6771007
+                "lat": 55.7669863,
+                "lon": 37.677102
             },
             {
-                "lat": 55.7669347,
-                "lon": 37.6770897
+                "lat": 55.7669338,
+                "lon": 37.6770878
             }
         ],
         "id": 1118562305,
@@ -171454,15 +170450,15 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7664165,
+            "maxlat": 55.7664327,
             "maxlon": 37.6793067,
             "minlat": 55.7656945,
-            "minlon": 37.6790977
+            "minlon": 37.6790983
         },
         "geometry": [
             {
-                "lat": 55.7664165,
-                "lon": 37.6790977
+                "lat": 55.7664327,
+                "lon": 37.6790983
             },
             {
                 "lat": 55.7663817,
@@ -171691,19 +170687,19 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7664501,
+            "maxlat": 55.7664426,
             "maxlon": 37.6798049,
             "minlat": 55.7663994,
-            "minlon": 37.6797975
+            "minlon": 37.6797982
         },
         "geometry": [
             {
-                "lat": 55.7664501,
-                "lon": 37.6797975
+                "lat": 55.7664426,
+                "lon": 37.6797982
             },
             {
-                "lat": 55.7664106,
-                "lon": 37.6798034
+                "lat": 55.7664239,
+                "lon": 37.6798011
             },
             {
                 "lat": 55.7663994,
@@ -171712,7 +170708,7 @@
         ],
         "id": 1118562310,
         "nodes": [
-            10230257262,
+            14483241945,
             3011922651,
             13928463756
         ],
@@ -171727,8 +170723,8 @@
     {
         "bounds": {
             "maxlat": 55.7670257,
-            "maxlon": 37.6797021,
-            "minlat": 55.7669373,
+            "maxlon": 37.6796965,
+            "minlat": 55.7669645,
             "minlon": 37.6796856
         },
         "geometry": [
@@ -171737,19 +170733,19 @@
                 "lon": 37.6796856
             },
             {
-                "lat": 55.7669716,
-                "lon": 37.6796967
+                "lat": 55.7669868,
+                "lon": 37.6796925
             },
             {
-                "lat": 55.7669373,
-                "lon": 37.6797021
+                "lat": 55.7669645,
+                "lon": 37.6796965
             }
         ],
         "id": 1118562311,
         "nodes": [
             10230257267,
             3011922652,
-            10230257266
+            14483241936
         ],
         "tags": {
             "footway": "crossing",
@@ -171843,7 +170839,7 @@
         "bounds": {
             "maxlat": 55.7685613,
             "maxlon": 37.6796856,
-            "minlat": 55.7670041,
+            "minlat": 55.7670184,
             "minlon": 37.6770383
         },
         "geometry": [
@@ -171872,12 +170868,12 @@
                 "lon": 37.6770638
             },
             {
-                "lat": 55.7670041,
-                "lon": 37.6771111
+                "lat": 55.7670184,
+                "lon": 37.6771098
             },
             {
-                "lat": 55.7670177,
-                "lon": 37.6790388
+                "lat": 55.7670229,
+                "lon": 37.6790384
             },
             {
                 "lat": 55.7670257,
@@ -172076,72 +171072,6 @@
             "highway": "service",
             "living_street": "yes",
             "surface": "asphalt"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7680285,
-            "maxlon": 37.680961,
-            "minlat": 55.7675962,
-            "minlon": 37.680552
-        },
-        "geometry": [
-            {
-                "lat": 55.7680285,
-                "lon": 37.6807572
-            },
-            {
-                "lat": 55.7679727,
-                "lon": 37.6808296
-            },
-            {
-                "lat": 55.7676196,
-                "lon": 37.680961
-            },
-            {
-                "lat": 55.7675962,
-                "lon": 37.680552
-            }
-        ],
-        "id": 1120561935,
-        "nodes": [
-            10248863347,
-            10248863346,
-            10248863345,
-            10248863343
-        ],
-        "tags": {
-            "location": "overhead",
-            "man_made": "pipeline"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7683273,
-            "maxlon": 37.6807572,
-            "minlat": 55.7680285,
-            "minlon": 37.6807076
-        },
-        "geometry": [
-            {
-                "lat": 55.7683273,
-                "lon": 37.6807076
-            },
-            {
-                "lat": 55.7680285,
-                "lon": 37.6807572
-            }
-        ],
-        "id": 1120561936,
-        "nodes": [
-            10248863348,
-            10248863347
-        ],
-        "tags": {
-            "location": "overground",
-            "man_made": "pipeline"
         },
         "type": "way"
     },
@@ -177625,135 +176555,6 @@
             "footway": "crossing",
             "highway": "footway",
             "surface": "asphalt"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7613965,
-            "maxlon": 37.6848419,
-            "minlat": 55.7597425,
-            "minlon": 37.6842856
-        },
-        "geometry": [
-            {
-                "lat": 55.7597425,
-                "lon": 37.6843607
-            },
-            {
-                "lat": 55.759784,
-                "lon": 37.6847497
-            },
-            {
-                "lat": 55.7599621,
-                "lon": 37.6846987
-            },
-            {
-                "lat": 55.7601122,
-                "lon": 37.6846813
-            },
-            {
-                "lat": 55.7602707,
-                "lon": 37.6846665
-            },
-            {
-                "lat": 55.7604208,
-                "lon": 37.6846665
-            },
-            {
-                "lat": 55.7605566,
-                "lon": 37.6846712
-            },
-            {
-                "lat": 55.760613,
-                "lon": 37.6846759
-            },
-            {
-                "lat": 55.7607521,
-                "lon": 37.684696
-            },
-            {
-                "lat": 55.7610403,
-                "lon": 37.6847617
-            },
-            {
-                "lat": 55.7612841,
-                "lon": 37.6848154
-            },
-            {
-                "lat": 55.7613755,
-                "lon": 37.6848419
-            },
-            {
-                "lat": 55.7613965,
-                "lon": 37.6845083
-            },
-            {
-                "lat": 55.7610585,
-                "lon": 37.6844251
-            },
-            {
-                "lat": 55.7607498,
-                "lon": 37.6843527
-            },
-            {
-                "lat": 55.7606191,
-                "lon": 37.6843266
-            },
-            {
-                "lat": 55.760565,
-                "lon": 37.6843239
-            },
-            {
-                "lat": 55.7604186,
-                "lon": 37.6843098
-            },
-            {
-                "lat": 55.7602714,
-                "lon": 37.6843111
-            },
-            {
-                "lat": 55.7601364,
-                "lon": 37.6842977
-            },
-            {
-                "lat": 55.7600005,
-                "lon": 37.6842856
-            },
-            {
-                "lat": 55.7597425,
-                "lon": 37.6843607
-            }
-        ],
-        "id": 1169646356,
-        "nodes": [
-            10875823842,
-            10875823841,
-            10875823840,
-            10875823839,
-            10875823826,
-            10875823838,
-            10875823845,
-            10875823846,
-            10875823837,
-            10875823836,
-            10875823835,
-            10875823834,
-            10875823833,
-            10875823832,
-            10875823831,
-            10875823844,
-            10875823843,
-            10875823827,
-            10875823830,
-            10875823829,
-            10875823828,
-            10875823842
-        ],
-        "tags": {
-            "layer": "1",
-            "man_made": "bridge",
-            "name": "Новолефортовский мост"
         },
         "type": "way"
     },
@@ -183916,65 +182717,50 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7669096,
-            "maxlon": 37.6788472,
-            "minlat": 55.7665578,
-            "minlon": 37.6785968
+            "maxlat": 55.7668247,
+            "maxlon": 37.6787321,
+            "minlat": 55.7665607,
+            "minlon": 37.6786395
         },
         "geometry": [
             {
-                "lat": 55.7665578,
-                "lon": 37.6787614
+                "lat": 55.7665607,
+                "lon": 37.6787217
             },
             {
-                "lat": 55.7665585,
-                "lon": 37.6787173
+                "lat": 55.7665618,
+                "lon": 37.6786395
             },
             {
-                "lat": 55.7665593,
-                "lon": 37.6786722
+                "lat": 55.7667605,
+                "lon": 37.6786474
             },
             {
-                "lat": 55.7667588,
-                "lon": 37.6786832
+                "lat": 55.7667602,
+                "lon": 37.6786727
             },
             {
-                "lat": 55.7667603,
-                "lon": 37.6785968
+                "lat": 55.7668247,
+                "lon": 37.6786753
             },
             {
-                "lat": 55.7669096,
-                "lon": 37.678605
+                "lat": 55.766824,
+                "lon": 37.6787321
             },
             {
-                "lat": 55.7669054,
-                "lon": 37.6788472
-            },
-            {
-                "lat": 55.7667533,
-                "lon": 37.6788388
-            },
-            {
-                "lat": 55.7667544,
-                "lon": 37.6787722
-            },
-            {
-                "lat": 55.7665578,
-                "lon": 37.6787614
+                "lat": 55.7665607,
+                "lon": 37.6787217
             }
         ],
         "id": 1228626947,
         "nodes": [
-            11394041474,
             9526600842,
             11394040767,
             11394041471,
             11394040768,
             11394041472,
             11394041473,
-            11394041469,
-            11394041470,
-            11394041474
+            9526600842
         ],
         "tags": {
             "addr:housenumber": "3 с2",
@@ -199417,49 +198203,6 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7715902,
-            "maxlon": 37.6946076,
-            "minlat": 55.771428,
-            "minlon": 37.6939979
-        },
-        "geometry": [
-            {
-                "lat": 55.7715001,
-                "lon": 37.6939979
-            },
-            {
-                "lat": 55.7715902,
-                "lon": 37.6940482
-            },
-            {
-                "lat": 55.7715191,
-                "lon": 37.6946076
-            },
-            {
-                "lat": 55.771428,
-                "lon": 37.6945581
-            },
-            {
-                "lat": 55.7715001,
-                "lon": 37.6939979
-            }
-        ],
-        "id": 1443094586,
-        "nodes": [
-            12170656521,
-            13241563998,
-            13241563999,
-            12170669813,
-            12170656521
-        ],
-        "tags": {
-            "layer": "1",
-            "man_made": "bridge"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
             "maxlat": 55.7679903,
             "maxlon": 37.6664277,
             "minlat": 55.7678606,
@@ -204112,8 +202855,8 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7664661,
-            "maxlon": 37.6769612,
+            "maxlat": 55.7665005,
+            "maxlon": 37.6769712,
             "minlat": 55.7664077,
             "minlon": 37.6769467
         },
@@ -204123,18 +202866,23 @@
                 "lon": 37.6769467
             },
             {
-                "lat": 55.7664403,
-                "lon": 37.6769548
+                "lat": 55.7664594,
+                "lon": 37.6769603
             },
             {
-                "lat": 55.7664661,
-                "lon": 37.6769612
+                "lat": 55.7664953,
+                "lon": 37.6769698
+            },
+            {
+                "lat": 55.7665005,
+                "lon": 37.6769712
             }
         ],
         "id": 1528444083,
         "nodes": [
             13928528767,
             13928463755,
+            14483241907,
             13928528766
         ],
         "tags": {
@@ -204596,132 +203344,6 @@
         ],
         "tags": {
             "building": "yes"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7740143,
-            "maxlon": 37.6855626,
-            "minlat": 55.7739903,
-            "minlon": 37.6855186
-        },
-        "geometry": [
-            {
-                "lat": 55.7740033,
-                "lon": 37.6855186
-            },
-            {
-                "lat": 55.7740143,
-                "lon": 37.6855427
-            },
-            {
-                "lat": 55.7740011,
-                "lon": 37.6855626
-            },
-            {
-                "lat": 55.7739903,
-                "lon": 37.6855387
-            },
-            {
-                "lat": 55.7740033,
-                "lon": 37.6855186
-            }
-        ],
-        "id": 1536630494,
-        "nodes": [
-            13998407797,
-            13998407798,
-            13998407799,
-            13998407800,
-            13998407797
-        ],
-        "tags": {
-            "man_made": "ventilation_shaft"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7739579,
-            "maxlon": 37.6854542,
-            "minlat": 55.7739334,
-            "minlon": 37.6854096
-        },
-        "geometry": [
-            {
-                "lat": 55.7739466,
-                "lon": 37.6854096
-            },
-            {
-                "lat": 55.7739579,
-                "lon": 37.6854344
-            },
-            {
-                "lat": 55.7739445,
-                "lon": 37.6854542
-            },
-            {
-                "lat": 55.7739334,
-                "lon": 37.6854291
-            },
-            {
-                "lat": 55.7739466,
-                "lon": 37.6854096
-            }
-        ],
-        "id": 1536630495,
-        "nodes": [
-            13998437201,
-            13998437202,
-            13998437203,
-            13998437204,
-            13998437201
-        ],
-        "tags": {
-            "man_made": "ventilation_shaft"
-        },
-        "type": "way"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7739417,
-            "maxlon": 37.6854166,
-            "minlat": 55.7739171,
-            "minlon": 37.6853722
-        },
-        "geometry": [
-            {
-                "lat": 55.7739417,
-                "lon": 37.6853978
-            },
-            {
-                "lat": 55.773928,
-                "lon": 37.6854166
-            },
-            {
-                "lat": 55.7739171,
-                "lon": 37.6853902
-            },
-            {
-                "lat": 55.7739305,
-                "lon": 37.6853722
-            },
-            {
-                "lat": 55.7739417,
-                "lon": 37.6853978
-            }
-        ],
-        "id": 1536630496,
-        "nodes": [
-            13998437205,
-            13998437206,
-            13998437207,
-            13998437208,
-            13998437205
-        ],
-        "tags": {
-            "man_made": "ventilation_shaft"
         },
         "type": "way"
     },
@@ -211194,7 +209816,7 @@
             "highway": "secondary",
             "lanes": "1",
             "lit": "yes",
-            "maxspeed": "RU:urban",
+            "maxspeed": "50",
             "name": "Красноказарменная улица",
             "name:etymology:wikidata": "Q131263",
             "name:ru": "Красноказарменная улица",
@@ -213143,7 +211765,7 @@
             "highway": "secondary",
             "lanes": "2",
             "lit": "yes",
-            "maxspeed": "RU:urban",
+            "maxspeed": "50",
             "name": "Красноказарменная улица",
             "name:etymology:wikidata": "Q131263",
             "name:ru": "Красноказарменная улица",
@@ -214440,6 +213062,390 @@
             "crossing:markings": "zebra",
             "footway": "crossing",
             "highway": "footway"
+        },
+        "type": "way"
+    },
+    {
+        "bounds": {
+            "maxlat": 55.766643,
+            "maxlon": 37.6784458,
+            "minlat": 55.7665996,
+            "minlon": 37.6782811
+        },
+        "geometry": [
+            {
+                "lat": 55.7666004,
+                "lon": 37.6782811
+            },
+            {
+                "lat": 55.766643,
+                "lon": 37.6782817
+            },
+            {
+                "lat": 55.7666422,
+                "lon": 37.6784458
+            },
+            {
+                "lat": 55.7665996,
+                "lon": 37.6784451
+            },
+            {
+                "lat": 55.7665998,
+                "lon": 37.6784181
+            },
+            {
+                "lat": 55.7666004,
+                "lon": 37.6782811
+            }
+        ],
+        "id": 1593608649,
+        "nodes": [
+            1444247820,
+            14483238841,
+            14483238840,
+            14483238839,
+            1444247819,
+            1444247820
+        ],
+        "tags": {
+            "addr:housenumber": "30 с9",
+            "addr:street": "Денисовский переулок",
+            "building": "yes",
+            "building:levels": "1"
+        },
+        "type": "way"
+    },
+    {
+        "bounds": {
+            "maxlat": 55.7667212,
+            "maxlon": 37.6797464,
+            "minlat": 55.7667067,
+            "minlon": 37.6793463
+        },
+        "geometry": [
+            {
+                "lat": 55.7667212,
+                "lon": 37.6793463
+            },
+            {
+                "lat": 55.7667067,
+                "lon": 37.6794147
+            },
+            {
+                "lat": 55.7667112,
+                "lon": 37.6797464
+            }
+        ],
+        "id": 1593608651,
+        "nodes": [
+            14483238886,
+            14483238878,
+            14483238877
+        ],
+        "tags": {
+            "highway": "footway",
+            "surface": "asphalt"
+        },
+        "type": "way"
+    },
+    {
+        "bounds": {
+            "maxlat": 55.7666803,
+            "maxlon": 37.6797525,
+            "minlat": 55.7664705,
+            "minlon": 37.6794616
+        },
+        "geometry": [
+            {
+                "lat": 55.7664705,
+                "lon": 37.6794616
+            },
+            {
+                "lat": 55.7666803,
+                "lon": 37.6797525
+            }
+        ],
+        "id": 1593608652,
+        "nodes": [
+            14483238881,
+            14483238880
+        ],
+        "tags": {
+            "highway": "footway",
+            "surface": "asphalt"
+        },
+        "type": "way"
+    },
+    {
+        "bounds": {
+            "maxlat": 55.7667226,
+            "maxlon": 37.6793463,
+            "minlat": 55.766433,
+            "minlon": 37.6790678
+        },
+        "geometry": [
+            {
+                "lat": 55.766433,
+                "lon": 37.6790678
+            },
+            {
+                "lat": 55.7664739,
+                "lon": 37.6790684
+            },
+            {
+                "lat": 55.7667226,
+                "lon": 37.6790724
+            },
+            {
+                "lat": 55.7667212,
+                "lon": 37.6793463
+            }
+        ],
+        "id": 1593608653,
+        "nodes": [
+            14483238888,
+            14483238829,
+            14483238887,
+            14483238886
+        ],
+        "tags": {
+            "highway": "service",
+            "surface": "asphalt"
+        },
+        "type": "way"
+    },
+    {
+        "bounds": {
+            "maxlat": 55.7669881,
+            "maxlon": 37.6785024,
+            "minlat": 55.7664402,
+            "minlon": 37.6784281
+        },
+        "geometry": [
+            {
+                "lat": 55.7664402,
+                "lon": 37.6784987
+            },
+            {
+                "lat": 55.7664788,
+                "lon": 37.6784993
+            },
+            {
+                "lat": 55.7666826,
+                "lon": 37.6785024
+            },
+            {
+                "lat": 55.7667411,
+                "lon": 37.6784281
+            },
+            {
+                "lat": 55.766929,
+                "lon": 37.678431
+            },
+            {
+                "lat": 55.7669881,
+                "lon": 37.6784318
+            }
+        ],
+        "id": 1593608654,
+        "nodes": [
+            14483238895,
+            14483238894,
+            14483238893,
+            14483238892,
+            14483238843,
+            14483238842
+        ],
+        "tags": {
+            "highway": "service",
+            "surface": "asphalt"
+        },
+        "type": "way"
+    },
+    {
+        "bounds": {
+            "maxlat": 55.7669871,
+            "maxlon": 37.6777506,
+            "minlat": 55.7666318,
+            "minlon": 37.6772314
+        },
+        "geometry": [
+            {
+                "lat": 55.7666318,
+                "lon": 37.6772314
+            },
+            {
+                "lat": 55.7666997,
+                "lon": 37.6772526
+            },
+            {
+                "lat": 55.7667112,
+                "lon": 37.6772615
+            },
+            {
+                "lat": 55.7667192,
+                "lon": 37.6772786
+            },
+            {
+                "lat": 55.766722,
+                "lon": 37.6773004
+            },
+            {
+                "lat": 55.7667194,
+                "lon": 37.6776972
+            },
+            {
+                "lat": 55.7667229,
+                "lon": 37.6777212
+            },
+            {
+                "lat": 55.7667326,
+                "lon": 37.6777389
+            },
+            {
+                "lat": 55.766746,
+                "lon": 37.6777456
+            },
+            {
+                "lat": 55.7668719,
+                "lon": 37.6777482
+            },
+            {
+                "lat": 55.7669314,
+                "lon": 37.6777494
+            },
+            {
+                "lat": 55.7669871,
+                "lon": 37.6777506
+            }
+        ],
+        "id": 1593608655,
+        "nodes": [
+            14483241905,
+            14483238891,
+            14483238890,
+            14483238900,
+            14483238889,
+            14483238835,
+            14483238834,
+            14483238899,
+            14483238833,
+            14483238832,
+            14483238837,
+            14483238836
+        ],
+        "tags": {
+            "highway": "service"
+        },
+        "type": "way"
+    },
+    {
+        "bounds": {
+            "maxlat": 55.7664997,
+            "maxlon": 37.6772274,
+            "minlat": 55.7664561,
+            "minlon": 37.6772272
+        },
+        "geometry": [
+            {
+                "lat": 55.7664997,
+                "lon": 37.6772274
+            },
+            {
+                "lat": 55.7664897,
+                "lon": 37.6772274
+            },
+            {
+                "lat": 55.7664561,
+                "lon": 37.6772272
+            }
+        ],
+        "id": 1593608656,
+        "nodes": [
+            14483241904,
+            14483241903,
+            14483241901
+        ],
+        "tags": {
+            "highway": "service"
+        },
+        "type": "way"
+    },
+    {
+        "bounds": {
+            "maxlat": 55.7666318,
+            "maxlon": 37.6772314,
+            "minlat": 55.7664997,
+            "minlon": 37.6772274
+        },
+        "geometry": [
+            {
+                "lat": 55.7666318,
+                "lon": 37.6772314
+            },
+            {
+                "lat": 55.7664997,
+                "lon": 37.6772274
+            }
+        ],
+        "id": 1593608657,
+        "nodes": [
+            14483241905,
+            14483241904
+        ],
+        "tags": {
+            "highway": "service",
+            "tunnel": "building_passage"
+        },
+        "type": "way"
+    },
+    {
+        "bounds": {
+            "maxlat": 55.7669645,
+            "maxlon": 37.6797982,
+            "minlat": 55.7664426,
+            "minlon": 37.6796965
+        },
+        "geometry": [
+            {
+                "lat": 55.7669645,
+                "lon": 37.6796965
+            },
+            {
+                "lat": 55.7669244,
+                "lon": 37.6797047
+            },
+            {
+                "lat": 55.7667112,
+                "lon": 37.6797464
+            },
+            {
+                "lat": 55.7666803,
+                "lon": 37.6797525
+            },
+            {
+                "lat": 55.7664676,
+                "lon": 37.6797941
+            },
+            {
+                "lat": 55.7664426,
+                "lon": 37.6797982
+            }
+        ],
+        "id": 1593608658,
+        "nodes": [
+            14483241936,
+            10230257266,
+            14483238877,
+            14483238880,
+            10230257262,
+            14483241945
+        ],
+        "tags": {
+            "footway": "sidewalk",
+            "highway": "footway",
+            "lit": "yes",
+            "surface": "asphalt"
         },
         "type": "way"
     },
@@ -246827,286 +245833,6 @@
     },
     {
         "bounds": {
-            "maxlat": 55.7680548,
-            "maxlon": 37.6756421,
-            "minlat": 55.7672393,
-            "minlon": 37.6739698
-        },
-        "id": 15451600,
-        "members": [
-            {
-                "geometry": [
-                    {
-                        "lat": 55.767655,
-                        "lon": 37.674083
-                    },
-                    {
-                        "lat": 55.7677065,
-                        "lon": 37.6740134
-                    }
-                ],
-                "ref": 1140749558,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7677615,
-                        "lon": 37.6739698
-                    },
-                    {
-                        "lat": 55.7677065,
-                        "lon": 37.6740134
-                    }
-                ],
-                "ref": 1140749557,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7677615,
-                        "lon": 37.6739698
-                    },
-                    {
-                        "lat": 55.7677861,
-                        "lon": 37.6740891
-                    }
-                ],
-                "ref": 1140749570,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7677861,
-                        "lon": 37.6740891
-                    },
-                    {
-                        "lat": 55.7678505,
-                        "lon": 37.6740639
-                    }
-                ],
-                "ref": 309473839,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7678505,
-                        "lon": 37.6740639
-                    },
-                    {
-                        "lat": 55.7679779,
-                        "lon": 37.6750934
-                    },
-                    {
-                        "lat": 55.7679481,
-                        "lon": 37.675105
-                    },
-                    {
-                        "lat": 55.7679554,
-                        "lon": 37.6751642
-                    }
-                ],
-                "ref": 1140749573,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7679554,
-                        "lon": 37.6751642
-                    },
-                    {
-                        "lat": 55.7679636,
-                        "lon": 37.6752305
-                    }
-                ],
-                "ref": 1140749575,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7679636,
-                        "lon": 37.6752305
-                    },
-                    {
-                        "lat": 55.7680196,
-                        "lon": 37.6752086
-                    },
-                    {
-                        "lat": 55.7680548,
-                        "lon": 37.6754928
-                    },
-                    {
-                        "lat": 55.7678455,
-                        "lon": 37.6755746
-                    },
-                    {
-                        "lat": 55.7676728,
-                        "lon": 37.6756421
-                    },
-                    {
-                        "lat": 55.7676437,
-                        "lon": 37.675407
-                    }
-                ],
-                "ref": 53150972,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7675826,
-                        "lon": 37.6754343
-                    },
-                    {
-                        "lat": 55.7676437,
-                        "lon": 37.675407
-                    }
-                ],
-                "ref": 1140749569,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7672393,
-                        "lon": 37.6751056
-                    },
-                    {
-                        "lat": 55.7673608,
-                        "lon": 37.6755336
-                    },
-                    {
-                        "lat": 55.7675826,
-                        "lon": 37.6754343
-                    }
-                ],
-                "ref": 1140749567,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7672393,
-                        "lon": 37.6751056
-                    },
-                    {
-                        "lat": 55.7672999,
-                        "lon": 37.6746289
-                    }
-                ],
-                "ref": 1140749561,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7672999,
-                        "lon": 37.6746289
-                    },
-                    {
-                        "lat": 55.7673525,
-                        "lon": 37.674597
-                    },
-                    {
-                        "lat": 55.7673405,
-                        "lon": 37.6745343
-                    },
-                    {
-                        "lat": 55.7674376,
-                        "lon": 37.6744754
-                    }
-                ],
-                "ref": 1140749560,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7674376,
-                        "lon": 37.6744754
-                    },
-                    {
-                        "lat": 55.7674918,
-                        "lon": 37.6744426
-                    }
-                ],
-                "ref": 1140749559,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7674749,
-                        "lon": 37.6743594
-                    },
-                    {
-                        "lat": 55.7674819,
-                        "lon": 37.6743937
-                    },
-                    {
-                        "lat": 55.7674918,
-                        "lon": 37.6744426
-                    }
-                ],
-                "ref": 1140749566,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7674749,
-                        "lon": 37.6743594
-                    },
-                    {
-                        "lat": 55.7674534,
-                        "lon": 37.6742622
-                    },
-                    {
-                        "lat": 55.7675319,
-                        "lon": 37.6742143
-                    },
-                    {
-                        "lat": 55.7675758,
-                        "lon": 37.6741309
-                    },
-                    {
-                        "lat": 55.767655,
-                        "lon": 37.674083
-                    }
-                ],
-                "ref": 53150979,
-                "role": "outer",
-                "type": "way"
-            }
-        ],
-        "tags": {
-            "landuse": "industrial",
-            "man_made": "works",
-            "name": "Обувная фабрика \"Заря свободы\"",
-            "type": "multipolygon"
-        },
-        "type": "relation"
-    },
-    {
-        "bounds": {
             "maxlat": 55.7676827,
             "maxlon": 37.6743594,
             "minlat": 55.7674534,
@@ -252354,97 +251080,6 @@
             "addr:street": "Самокатная улица",
             "building": "yes",
             "building:levels": "2",
-            "type": "multipolygon"
-        },
-        "type": "relation"
-    },
-    {
-        "bounds": {
-            "maxlat": 55.7592139,
-            "maxlon": 37.6833788,
-            "minlat": 55.7577903,
-            "minlon": 37.6812975
-        },
-        "id": 17887549,
-        "members": [
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7590926,
-                        "lon": 37.6822627
-                    },
-                    {
-                        "lat": 55.7589403,
-                        "lon": 37.6816812
-                    },
-                    {
-                        "lat": 55.7588658,
-                        "lon": 37.6812975
-                    }
-                ],
-                "ref": 42709714,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7590926,
-                        "lon": 37.6822627
-                    },
-                    {
-                        "lat": 55.7592139,
-                        "lon": 37.6826771
-                    },
-                    {
-                        "lat": 55.7585707,
-                        "lon": 37.6830533
-                    }
-                ],
-                "ref": 297180146,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7585707,
-                        "lon": 37.6830533
-                    },
-                    {
-                        "lat": 55.7580869,
-                        "lon": 37.6833788
-                    },
-                    {
-                        "lat": 55.7577903,
-                        "lon": 37.6820147
-                    }
-                ],
-                "ref": 1304528061,
-                "role": "outer",
-                "type": "way"
-            },
-            {
-                "geometry": [
-                    {
-                        "lat": 55.7577903,
-                        "lon": 37.6820147
-                    },
-                    {
-                        "lat": 55.7588658,
-                        "lon": 37.6812975
-                    }
-                ],
-                "ref": 1304528060,
-                "role": "outer",
-                "type": "way"
-            }
-        ],
-        "tags": {
-            "landuse": "industrial",
-            "man_made": "works",
-            "name": "Завод «Мосштамп»",
-            "name:uk": "Завод «Мосштамп»",
             "type": "multipolygon"
         },
         "type": "relation"

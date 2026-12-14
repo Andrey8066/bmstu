@@ -1,3 +1,5 @@
+```plantuml
+
 @startuml
 skinparam classAttributeIconSize 0
 skinparam packageStyle rectangle
@@ -46,3 +48,4 @@ MainWindow ..> RoadGraphBuilder : построение графа
 MainWindow *-- RoadGraph : хранит построенный граф
 MainWindow ..> RoadGraphWindow : открывает окно графа
 @enduml
+```
