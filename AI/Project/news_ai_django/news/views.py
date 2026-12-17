@@ -37,6 +37,9 @@ def index(request):
         "news/index.html",
         {
             "page_obj": page_obj,
+            "page_numbers": paginator.get_elided_page_range(
+                page_obj.number, on_each_side=2, on_ends=1
+            ),
             "query": query,
             "category": category,
             "categories": Article.CATEGORY_CHOICES,

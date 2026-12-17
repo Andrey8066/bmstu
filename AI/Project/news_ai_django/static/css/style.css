@@ -13,3 +13,10 @@ body { background:#f4f6f9; color:#172638; font-family:Inter,system-ui,-apple-sys
 .read-more { text-decoration:none; font-weight:650; }
 .empty-state { background:#fff; border:1px dashed #cbd5e1; }
 .article-content { line-height:1.8; }
+.pagination {
+  --bs-pagination-color: var(--ink);
+  --bs-pagination-hover-color: #087b63;
+  --bs-pagination-hover-bg: #e5f7f2;
+  --bs-pagination-active-bg: var(--ink);
+  --bs-pagination-active-border-color: var(--ink);
+}
